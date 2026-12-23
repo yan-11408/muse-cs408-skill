@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.0",
-  "scope": "近十年（2018–2027）408 统考真题结构化考点索引（不含题干、选项、答案、解析与图片）",
+  "schema_version": "2.0",
+  "scope": "近十年（2018–2027）408 统考真题完整结构化考点索引（每年 47 题 / 150 分，共 470 题；不含题干、选项、答案、解析与图片）",
   "subjects": {
     "ds": "数据结构",
     "co": "计算机组成原理",
@@ -16,56 +16,63 @@
     2023,
     2024,
     2025,
+    2026,
     2027
   ],
   "year_summary": {
     "2018": {
       "count": 47,
       "total_score": 150,
-      "source": "wangdao_2027_corpus_metadata",
-      "note": "完整 47 题 150 分"
+      "source": "wangdao_2027_corpus_reconciled",
+      "note": "完整 47 题 150 分（王道 2027 语料元数据）"
     },
     "2019": {
       "count": 47,
       "total_score": 150,
-      "source": "wangdao_2027_corpus_metadata",
-      "note": "完整 47 题 150 分"
+      "source": "wangdao_2027_corpus_reconciled",
+      "note": "完整 47 题 150 分（王道 2027 语料元数据）"
     },
     "2020": {
       "count": 47,
       "total_score": 150,
-      "source": "wangdao_2027_corpus_metadata",
-      "note": "完整 47 题 150 分"
+      "source": "wangdao_2027_corpus_reconciled",
+      "note": "完整 47 题 150 分（王道 2027 语料元数据）"
     },
     "2021": {
-      "count": 48,
-      "total_score": 152,
-      "source": "wangdao_2027_corpus_metadata",
-      "note": "语料标注为 48 题（CO 选择多 1 条，历史标注口径）"
+      "count": 47,
+      "total_score": 150,
+      "source": "wangdao_2027_corpus_reconciled",
+      "note": "已对照 neville-studio/408-exam-paper 校平：剔除原语料错标的 2024 伪指令题，重排为标准 47 题（44 题按 CO 45 分权重校准为 10 分，重构版误印 8 分）。"
     },
     "2022": {
       "count": 47,
       "total_score": 150,
-      "source": "wangdao_2027_corpus_metadata",
-      "note": "完整 47 题 150 分"
+      "source": "wangdao_2027_corpus_reconciled",
+      "note": "完整 47 题 150 分（王道 2027 语料元数据）"
     },
     "2023": {
       "count": 47,
       "total_score": 150,
-      "source": "wangdao_2027_corpus_metadata",
-      "note": "完整 47 题 150 分"
+      "source": "wangdao_2027_corpus_reconciled",
+      "note": "完整 47 题 150 分（王道 2027 语料元数据）"
     },
     "2024": {
-      "count": 46,
-      "total_score": 148,
-      "source": "wangdao_2027_corpus_metadata",
-      "note": "语料标注为 46 题（CO 选择缺 1 条，历史标注口径）"
+      "count": 47,
+      "total_score": 150,
+      "source": "wangdao_2027_corpus_reconciled",
+      "note": "已对照 neville-studio/408-exam-paper 校平：补回原语料错标在 2021 的 Q13 伪指令题，并按标准 41–47 题号与分值排列。"
     },
     "2025": {
       "count": 47,
       "total_score": 150,
-      "source": "wangdao_2027_corpus_metadata",
-      "note": "完整 47 题 150 分"
+      "source": "wangdao_2027_corpus_reconciled",
+      "note": "完整 47 题 150 分（王道 2027 语料元数据）"
+    },
+    "2026": {
+      "count": 47,
+      "total_score": 150,
+      "source": "neville-studio_408-exam-paper_rebuild_metadata",
+      "note": "2026 年卷（2025-12-21 开考），基于开源文字重构版逐题提炼结构化元数据，不含题干/选项/答案原文。"
     },
     "2027": {
       "count": 47,
@@ -74,26 +81,15 @@
       "note": "2027 年卷（2026-12-20 开考），基于多源公开回忆校订版提炼元数据，不含题干/答案原文。"
     }
   },
-  "missing_or_partial_years": {
-    "2026": {
-      "status": "partial_unverified",
-      "exam_date": "2025-12-21",
-      "note": "本地权威语料不含 2026 年卷；公开网络多源比对暂无法可靠确认完整 47 题题号↔考点映射，故未计入正式频次统计，待拿到可靠来源后补录。",
-      "unverified_clues": [
-        {
-          "no": 41,
-          "subject": "ds",
-          "topic": "二叉搜索树（BST）差值最小结点（待核）",
-          "status": "pending_verification",
-          "sources": [
-            "https://www.noobdream.com/",
-            "https://www.csdn.net/"
-          ]
-        }
-      ]
-    }
-  },
-  "total_items": 423,
+  "missing_or_partial_years": {},
+  "total_items": 470,
+  "total_score": 1500,
+  "data_notes": [
+    "2018–2025 元数据源自王道 2027 语料标注，并经 neville-studio/408-exam-paper 校平 2021 与 2024 的 1 题错标及大题题号顺序。",
+    "2026 元数据提炼自 neville-studio/408-exam-paper 开源文字重构版（仅保留元数据与原创考法，零原文）。",
+    "2027 元数据提炼自 2026-12-20 考后多源公开回忆校订版（仅保留元数据与原创考法，零原文）。",
+    "2021 年第 44 题（TLB 组相联）在某重构版 PDF 中误标为 8 分（导致总分 148），此处按 408 标准科目权重（CO 45 分）校准为 10 分。"
+  ],
   "items": [
     {
       "year": 2018,
@@ -103,6 +99,7 @@
       "wangdao_section": "3.4 数组和特殊矩阵",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "数组与特殊矩阵压缩",
       "topic": "数组与特殊矩阵压缩存储"
     },
     {
@@ -113,6 +110,7 @@
       "wangdao_section": "3.3 栈和队列的应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "栈与表达式/出栈序列",
       "topic": "栈和队列的应用"
     },
     {
@@ -123,6 +121,7 @@
       "wangdao_section": "5.5 树与二叉树的应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "哈夫曼树与前缀编码",
       "topic": "哈夫曼树与前缀编码"
     },
     {
@@ -133,6 +132,7 @@
       "wangdao_section": "8.4 选择排序",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "内部排序与堆应用",
       "topic": "堆与堆排序"
     },
     {
@@ -143,6 +143,7 @@
       "wangdao_section": "7.4 B 树 和 B+树",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "B 树与 B+ 树",
       "topic": "B 树定义与插入删除"
     },
     {
@@ -153,6 +154,7 @@
       "wangdao_section": "7.5 散列（Hash）表",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "散列表与冲突处理",
       "topic": "散列表与冲突处理"
     },
     {
@@ -163,6 +165,7 @@
       "wangdao_section": "8.2 插入排序",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "内部排序与堆应用",
       "topic": "希尔排序"
     },
     {
@@ -173,6 +176,7 @@
       "wangdao_section": "3.2 队列",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "队列与循环队列设计",
       "topic": "循环队列与队操作"
     },
     {
@@ -183,6 +187,7 @@
       "wangdao_section": "5.2 二叉树的概念",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "二叉树遍历、线索与性质",
       "topic": "完全二叉树性质"
     },
     {
@@ -193,6 +198,7 @@
       "wangdao_section": "7.3 树形查找",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "树形查找（BST/AVL/RBT）",
       "topic": "二叉排序树（BST）"
     },
     {
@@ -203,6 +209,7 @@
       "wangdao_section": "6.4 图的应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "图论：MST/最短路/拓扑/AOE",
       "topic": "拓扑排序与 AOV 网"
     },
     {
@@ -213,6 +220,7 @@
       "wangdao_section": "6.2 总线事务和定时",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "总线指标、仲裁与定时",
       "topic": "总线定时方式"
     },
     {
@@ -223,6 +231,7 @@
       "wangdao_section": "5.6 指令流水线",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "指令流水线、冒险与多核",
       "topic": "指令流水线与冒险"
     },
     {
@@ -233,6 +242,7 @@
       "wangdao_section": "2.2 运算方法和运算电路",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "定点运算电路与标志位",
       "topic": "定点运算电路与标志位"
     },
     {
@@ -243,6 +253,7 @@
       "wangdao_section": "2.1 数制与编码",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "定点数编码、字节序与校验",
       "topic": "定点数编码与数据表示"
     },
     {
@@ -253,6 +264,7 @@
       "wangdao_section": "2.2 运算方法和运算电路",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "定点运算电路与标志位",
       "topic": "定点运算电路与标志位"
     },
     {
@@ -263,6 +275,7 @@
       "wangdao_section": "4.2 寻址方式",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "指令格式、编码与寻址方式",
       "topic": "基址与变址寻址"
     },
     {
@@ -273,6 +286,7 @@
       "wangdao_section": "2.2 运算方法和运算电路",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "定点运算电路与标志位",
       "topic": "加减法溢出与标志位"
     },
     {
@@ -283,6 +297,7 @@
       "wangdao_section": "2.3 浮点数的表示与运算",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "IEEE 754 浮点数表示与运算",
       "topic": "IEEE 754 浮点数表示与运算"
     },
     {
@@ -293,6 +308,7 @@
       "wangdao_section": "2.3 浮点数的表示与运算",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "IEEE 754 浮点数表示与运算",
       "topic": "IEEE 754 浮点数表示与运算"
     },
     {
@@ -303,6 +319,7 @@
       "wangdao_section": "3.2 主存储器",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "主存芯片、交叉编址与扩展",
       "topic": "DRAM 刷新与特性"
     },
     {
@@ -313,6 +330,7 @@
       "wangdao_section": "7.3 I/O 方式",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "I/O 接口与控制方式（查询/中断/DMA）",
       "topic": "中断 I/O 与多重中断"
     },
     {
@@ -323,6 +341,7 @@
       "wangdao_section": "1.2 操作系统发展历程",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "OS 运行环境、双态与内核结构",
       "topic": "OS 发展历程"
     },
     {
@@ -333,6 +352,7 @@
       "wangdao_section": "1.3 操作系统的运行环境",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "OS 运行环境、双态与内核结构",
       "topic": "OS 中断与异常处理"
     },
     {
@@ -343,6 +363,7 @@
       "wangdao_section": "5.3 磁盘和固态硬盘",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "磁盘调度、MBR 与 SSD 管理",
       "topic": "磁盘调度与 SSD 管理"
     },
     {
@@ -353,6 +374,7 @@
       "wangdao_section": "5.3 磁盘和固态硬盘",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "磁盘调度、MBR 与 SSD 管理",
       "topic": "磁盘调度算法与耗时"
     },
     {
@@ -363,6 +385,7 @@
       "wangdao_section": "2.4 死锁",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "死锁与银行家算法",
       "topic": "死锁检测与解除"
     },
     {
@@ -373,6 +396,7 @@
       "wangdao_section": "2.2 CPU 调度",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "CPU 与实时调度算法",
       "topic": "典型 CPU 调度计算"
     },
     {
@@ -383,6 +407,7 @@
       "wangdao_section": "2.3 同步与互斥",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "进程同步互斥与 PV 设计",
       "topic": "同步与互斥机制"
     },
     {
@@ -393,6 +418,7 @@
       "wangdao_section": "2.3 同步与互斥",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "进程同步互斥与 PV 设计",
       "topic": "管程机制"
     },
     {
@@ -403,6 +429,7 @@
       "wangdao_section": "2.3 同步与互斥",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "进程同步互斥与 PV 设计",
       "topic": "同步与互斥机制"
     },
     {
@@ -413,6 +440,7 @@
       "wangdao_section": "2.1 进程与线程简介",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "进程/线程模型、状态与地址空间",
       "topic": "进程状态转换"
     },
     {
@@ -423,6 +451,7 @@
       "wangdao_section": "6.4 电子邮件",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "应用层协议（DNS/HTTP/FTP/邮件）",
       "topic": "电子邮件（SMTP/POP3/IMAP）"
     },
     {
@@ -433,6 +462,7 @@
       "wangdao_section": "2.2 传输介质",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "物理层编码、信道容量与设备",
       "topic": "传输介质特性"
     },
     {
@@ -443,6 +473,7 @@
       "wangdao_section": "6.2 域名系统",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "应用层协议（DNS/HTTP/FTP/邮件）",
       "topic": "DNS 域名解析"
     },
     {
@@ -453,6 +484,7 @@
       "wangdao_section": "5.2 UDP",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "UDP 与传输层端口复用",
       "topic": "UDP 协议与校验和"
     },
     {
@@ -463,6 +495,7 @@
       "wangdao_section": "3.4 流量控制与可靠传输机制",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "ARQ 与滑动窗口流量控制",
       "topic": "停止-等待协议与利用率"
     },
     {
@@ -473,6 +506,7 @@
       "wangdao_section": "3.6 局域网",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "MAC 协议与局域网（以太网/802.11）",
       "topic": "802.11 无线局域网"
     },
     {
@@ -483,6 +517,7 @@
       "wangdao_section": "4.2 IPv4",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "IPv4/CIDR/分片/NAT 与辅助协议",
       "topic": "子网划分与 CIDR 聚合"
     },
     {
@@ -493,6 +528,7 @@
       "wangdao_section": "4.2 IPv4",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "IPv4/CIDR/分片/NAT 与辅助协议",
       "topic": "IPv4、CIDR、分片与 NAT"
     },
     {
@@ -503,6 +539,7 @@
       "wangdao_section": "6.4 图的应用",
       "type": "comp",
       "score": 13,
+      "canonical_topic": "图论：MST/最短路/拓扑/AOE",
       "topic": "最小生成树",
       "pattern": "给定带权无向图，求全部最优生成树方案及最小权值，并判断唯一性。"
     },
@@ -514,6 +551,7 @@
       "wangdao_section": "2.2 线性表的顺序表示",
       "type": "comp",
       "score": 10,
+      "canonical_topic": "线性表与双指针/数组算法",
       "topic": "数组原地/哈希标记",
       "pattern": "在时间尽量高效的约束下找出整数数组中未出现的最小正整数。"
     },
@@ -525,6 +563,7 @@
       "wangdao_section": "3.6 虚拟存储器",
       "type": "comp",
       "score": 14,
+      "canonical_topic": "虚拟存储器与 TLB 联查",
       "topic": "TLB/页表/Cache 联查",
       "pattern": "结合页式虚存与硬件访存框图，分析物理地址位宽、TLB 映射、Cache 组相联与命中判断。"
     },
@@ -536,6 +575,7 @@
       "wangdao_section": "7.3 I/O 方式",
       "type": "comp",
       "score": 9,
+      "canonical_topic": "I/O 接口与控制方式（查询/中断/DMA）",
       "topic": "定时查询与中断 I/O",
       "pattern": "给定主频、CPI 与设备速率，比较定时查询与中断驱动两种 I/O 的 CPU 时间占比。"
     },
@@ -547,6 +587,7 @@
       "wangdao_section": "4.2 目录与文件",
       "type": "comp",
       "score": 8,
+      "canonical_topic": "文件物理结构（inode/FAT）与空闲管理",
       "topic": "混合索引文件系统",
       "pattern": "根据簇大小与直接/多级间接索引项数量，推算最大文件长度、索引节点总数与访盘次数。"
     },
@@ -558,6 +599,7 @@
       "wangdao_section": "3.2 虚拟内存管理",
       "type": "comp",
       "score": 7,
+      "canonical_topic": "页式/段式管理与多级页表",
       "topic": "二级页表地址变换",
       "pattern": "由页目录号与页号拼装虚地址，说明 PDBR/页目录/页表关系与缺页及访存影响。"
     },
@@ -569,6 +611,7 @@
       "wangdao_section": "4.2 IPv4",
       "type": "comp",
       "score": 9,
+      "canonical_topic": "IPv4/CIDR/分片/NAT 与辅助协议",
       "topic": "子网划分与 IP 分片",
       "pattern": "等分子网后计算网络地址、主机范围，并按不同链路 MTU 推导 IP 分片字段。"
     },
@@ -580,6 +623,7 @@
       "wangdao_section": "4.2 串的模式匹配",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "串与 KMP 模式匹配",
       "topic": "KMP next 数组与匹配"
     },
     {
@@ -590,6 +634,7 @@
       "wangdao_section": "8.7 外部排序",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "外部排序与败者树",
       "topic": "外部排序与败者树"
     },
     {
@@ -600,6 +645,7 @@
       "wangdao_section": "1.2 算法和算法评价",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "算法时空复杂度分析",
       "topic": "时间复杂度分析"
     },
     {
@@ -610,6 +656,7 @@
       "wangdao_section": "5.4 树、森林",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "树/森林转换与并查集",
       "topic": "树、森林与二叉树转换"
     },
     {
@@ -620,6 +667,7 @@
       "wangdao_section": "8.3 交换排序",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "内部排序与堆应用",
       "topic": "快速排序"
     },
     {
@@ -630,6 +678,7 @@
       "wangdao_section": "8.6 各种内部排序算法的比较及应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "内部排序与堆应用",
       "topic": "内部排序算法综合比较"
     },
     {
@@ -640,6 +689,7 @@
       "wangdao_section": "5.5 树与二叉树的应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "哈夫曼树与前缀编码",
       "topic": "哈夫曼树与前缀编码"
     },
     {
@@ -650,6 +700,7 @@
       "wangdao_section": "7.5 散列（Hash）表",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "散列表与冲突处理",
       "topic": "散列表与冲突处理"
     },
     {
@@ -660,6 +711,7 @@
       "wangdao_section": "7.3 树形查找",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "树形查找（BST/AVL/RBT）",
       "topic": "平衡二叉树（AVL）"
     },
     {
@@ -670,6 +722,7 @@
       "wangdao_section": "6.4 图的应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "图论：MST/最短路/拓扑/AOE",
       "topic": "AOE 网与关键路径"
     },
     {
@@ -680,6 +733,7 @@
       "wangdao_section": "6.4 图的应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "图论：MST/最短路/拓扑/AOE",
       "topic": "图的应用"
     },
     {
@@ -690,6 +744,7 @@
       "wangdao_section": "3.4 外部存储器",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "外部存储器（磁盘/SSD）",
       "topic": "磁盘结构与存取时间"
     },
     {
@@ -700,6 +755,7 @@
       "wangdao_section": "1.2 计算机系统层次结构",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "系统层次、ISA 与性能指标",
       "topic": "系统层次结构与程序构建"
     },
     {
@@ -710,6 +766,7 @@
       "wangdao_section": "3.6 虚拟存储器",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "虚拟存储器与 TLB 联查",
       "topic": "MMU 检查与缺页异常"
     },
     {
@@ -720,6 +777,7 @@
       "wangdao_section": "5.3 数据通路的功能和基本结构",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "CPU 数据通路与控制器",
       "topic": "数据通路结构与微操作"
     },
     {
@@ -730,6 +788,7 @@
       "wangdao_section": "6.1 总线概述",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "总线指标、仲裁与定时",
       "topic": "总线带宽与猝发传输"
     },
     {
@@ -740,6 +799,7 @@
       "wangdao_section": "5.4 控制器的功能和工作原理",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "CPU 数据通路与控制器",
       "topic": "控制器（硬布线/微程序）"
     },
     {
@@ -750,6 +810,7 @@
       "wangdao_section": "5.6 指令流水线",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "指令流水线、冒险与多核",
       "topic": "流水线冒险与转发"
     },
     {
@@ -760,6 +821,7 @@
       "wangdao_section": "2.1 数制与编码",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "定点数编码、字节序与校验",
       "topic": "定点数编码与数据表示"
     },
     {
@@ -770,6 +832,7 @@
       "wangdao_section": "4.2 寻址方式",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "指令格式、编码与寻址方式",
       "topic": "基址与变址寻址"
     },
     {
@@ -780,6 +843,7 @@
       "wangdao_section": "7.3 I/O 方式",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "I/O 接口与控制方式（查询/中断/DMA）",
       "topic": "中断 I/O 与多重中断"
     },
     {
@@ -790,6 +854,7 @@
       "wangdao_section": "7.3 I/O 方式",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "I/O 接口与控制方式（查询/中断/DMA）",
       "topic": "DMA I/O 方式"
     },
     {
@@ -800,6 +865,7 @@
       "wangdao_section": "4.3 文件系统",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "文件物理结构（inode/FAT）与空闲管理",
       "topic": "FAT 文件分配表"
     },
     {
@@ -810,6 +876,7 @@
       "wangdao_section": "1.3 操作系统的运行环境",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "OS 运行环境、双态与内核结构",
       "topic": "系统调用与态切换"
     },
     {
@@ -820,6 +887,7 @@
       "wangdao_section": "2.4 死锁",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "死锁与银行家算法",
       "topic": "死锁避免与银行家算法"
     },
     {
@@ -830,6 +898,7 @@
       "wangdao_section": "2.2 CPU 调度",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "CPU 与实时调度算法",
       "topic": "典型 CPU 调度计算"
     },
     {
@@ -840,6 +909,7 @@
       "wangdao_section": "3.2 虚拟内存管理",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "虚拟内存、置换算法与 COW",
       "topic": "页面置换算法与缺页率"
     },
     {
@@ -850,6 +920,7 @@
       "wangdao_section": "2.1 进程与线程简介",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "进程/线程模型、状态与地址空间",
       "topic": "进程与线程模型"
     },
     {
@@ -860,6 +931,7 @@
       "wangdao_section": "2.1 进程与线程简介",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "进程/线程模型、状态与地址空间",
       "topic": "线程模型与切换"
     },
     {
@@ -870,6 +942,7 @@
       "wangdao_section": "3.1 内存管理概念",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "页式/段式管理与多级页表",
       "topic": "段式与段页式存储"
     },
     {
@@ -880,6 +953,7 @@
       "wangdao_section": "3.1 内存管理概念",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "页式/段式管理与多级页表",
       "topic": "页式存储与地址变换"
     },
     {
@@ -890,6 +964,7 @@
       "wangdao_section": "3.1 内存管理概念",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "页式/段式管理与多级页表",
       "topic": "内存管理与分页/分段"
     },
     {
@@ -900,6 +975,7 @@
       "wangdao_section": "6.1 网络应用模型",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "应用层协议（DNS/HTTP/FTP/邮件）",
       "topic": "网络应用模型（C/S 与 P2P）"
     },
     {
@@ -910,6 +986,7 @@
       "wangdao_section": "3.4 流量控制与可靠传输机制",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "ARQ 与滑动窗口流量控制",
       "topic": "ARQ 与滑动窗口流量控制"
     },
     {
@@ -920,6 +997,7 @@
       "wangdao_section": "1.2 计算机网络体系结构与参考模型",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "网络体系结构与参考模型",
       "topic": "OSI/TCP-IP 分层模型"
     },
     {
@@ -930,6 +1008,7 @@
       "wangdao_section": "3.6 局域网",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "交换机自学习与 VLAN",
       "topic": "局域网（以太网/802.11/VLAN）"
     },
     {
@@ -940,6 +1019,7 @@
       "wangdao_section": "3.6 局域网",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "交换机自学习与 VLAN",
       "topic": "局域网（以太网/802.11/VLAN）"
     },
     {
@@ -950,6 +1030,7 @@
       "wangdao_section": "5.3 TCP",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "TCP 连接、可靠传输与拥塞控制",
       "topic": "TCP 可靠传输与流量控制"
     },
     {
@@ -960,6 +1041,7 @@
       "wangdao_section": "5.3 TCP",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "TCP 连接、可靠传输与拥塞控制",
       "topic": "TCP 连接管理"
     },
     {
@@ -970,6 +1052,7 @@
       "wangdao_section": "4.2 IPv4",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "IPv4/CIDR/分片/NAT 与辅助协议",
       "topic": "子网划分与 CIDR 聚合"
     },
     {
@@ -980,6 +1063,7 @@
       "wangdao_section": "3.2 队列",
       "type": "comp",
       "score": 13,
+      "canonical_topic": "队列与循环队列设计",
       "topic": "循环链式队列设计",
       "pattern": "设计可动态扩容、释放空间可复用且入出队均为 O(1) 的队列结构与判空判满条件。"
     },
@@ -991,6 +1075,7 @@
       "wangdao_section": "2.3 线性表的链式表示",
       "type": "comp",
       "score": 10,
+      "canonical_topic": "链表操作与原地重排",
       "topic": "单链表原地重排",
       "pattern": "在 O(1) 辅助空间下将单链表前后半段交替重排为首尾交错序列。"
     },
@@ -1002,6 +1087,7 @@
       "wangdao_section": "4.3 程序的机器级代码表示",
       "type": "comp",
       "score": 14,
+      "canonical_topic": "机器级代码与过程调用",
       "topic": "机器级代码与调用栈",
       "pattern": "阅读阶乘函数的汇编片段，分析指令长度、寻址、溢出条件与函数调用栈帧。"
     },
@@ -1013,6 +1099,7 @@
       "wangdao_section": "4.3 程序的机器级代码表示",
       "type": "comp",
       "score": 9,
+      "canonical_topic": "机器级代码与过程调用",
       "topic": "页边界与指令 Cache",
       "pattern": "判断函数代码是否跨页，并计算 4 路组相联指令 Cache 组号、标记与行分布。"
     },
@@ -1024,6 +1111,7 @@
       "wangdao_section": "5.3 磁盘和固态硬盘",
       "type": "comp",
       "score": 8,
+      "canonical_topic": "磁盘调度、MBR 与 SSD 管理",
       "topic": "磁盘容量与调度",
       "pattern": "由 CHS 参数计算磁盘容量，将逻辑簇号换算到物理柱面/磁道/扇区并完成 SSTF 调度。"
     },
@@ -1035,6 +1123,7 @@
       "wangdao_section": "2.3 同步与互斥",
       "type": "comp",
       "score": 7,
+      "canonical_topic": "进程同步互斥与 PV 设计",
       "topic": "哲学家进餐变形 PV",
       "pattern": "含限量共享资源（碗）的哲学家并发问题，用信号量避免死锁。"
     },
@@ -1046,6 +1135,7 @@
       "wangdao_section": "4.7 网络层设备",
       "type": "comp",
       "score": 9,
+      "canonical_topic": "路由算法与协议（RIP/OSPF/BGP）",
       "topic": "网段规划与设备选型",
       "pattern": "分析子网归属，选择交换机/路由器组网并填写路由器接口与默认路由表项。"
     },
@@ -1057,6 +1147,7 @@
       "wangdao_section": "3.4 数组和特殊矩阵",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "数组与特殊矩阵压缩",
       "topic": "数组与特殊矩阵压缩存储"
     },
     {
@@ -1067,6 +1158,7 @@
       "wangdao_section": "5.4 树、森林",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "树/森林转换与并查集",
       "topic": "树、森林与二叉树转换"
     },
     {
@@ -1077,6 +1169,7 @@
       "wangdao_section": "8.4 选择排序",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "内部排序与堆应用",
       "topic": "堆与堆排序"
     },
     {
@@ -1087,6 +1180,7 @@
       "wangdao_section": "8.6 各种内部排序算法的比较及应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "内部排序与堆应用",
       "topic": "内部排序算法综合比较"
     },
     {
@@ -1097,6 +1191,7 @@
       "wangdao_section": "7.4 B 树 和 B+树",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "B 树与 B+ 树",
       "topic": "B 树定义与插入删除"
     },
     {
@@ -1107,6 +1202,7 @@
       "wangdao_section": "5.2 二叉树的概念",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "二叉树遍历、线索与性质",
       "topic": "二叉树存储结构"
     },
     {
@@ -1117,6 +1213,7 @@
       "wangdao_section": "3.1 栈",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "栈与表达式/出栈序列",
       "topic": "栈的性质与出栈序列"
     },
     {
@@ -1127,6 +1224,7 @@
       "wangdao_section": "7.3 树形查找",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "树形查找（BST/AVL/RBT）",
       "topic": "二叉排序树（BST）"
     },
     {
@@ -1137,6 +1235,7 @@
       "wangdao_section": "6.4 图的应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "图论：MST/最短路/拓扑/AOE",
       "topic": "最小生成树算法"
     },
     {
@@ -1147,6 +1246,7 @@
       "wangdao_section": "6.4 图的应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "图论：MST/最短路/拓扑/AOE",
       "topic": "图的应用"
     },
     {
@@ -1157,6 +1257,7 @@
       "wangdao_section": "6.4 图的应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "图论：MST/最短路/拓扑/AOE",
       "topic": "AOE 网与关键路径"
     },
     {
@@ -1167,6 +1268,7 @@
       "wangdao_section": "5.5 异常和中断机制",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "异常与中断机制",
       "topic": "异常分类与处理"
     },
     {
@@ -1177,6 +1279,7 @@
       "wangdao_section": "3.6 虚拟存储器",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "虚拟存储器与 TLB 联查",
       "topic": "TLB 与虚实地址转换"
     },
     {
@@ -1187,6 +1290,7 @@
       "wangdao_section": "6.1 总线概述",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "总线指标、仲裁与定时",
       "topic": "总线带宽与猝发传输"
     },
     {
@@ -1197,6 +1301,7 @@
       "wangdao_section": "5.1 CPU 的功能和基本结构",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "CPU 数据通路与控制器",
       "topic": "CPU 功能与内部寄存器"
     },
     {
@@ -1207,6 +1312,7 @@
       "wangdao_section": "5.6 指令流水线",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "指令流水线、冒险与多核",
       "topic": "流水线性能指标"
     },
     {
@@ -1217,6 +1323,7 @@
       "wangdao_section": "4.2 寻址方式",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "指令格式、编码与寻址方式",
       "topic": "间接寻址"
     },
     {
@@ -1227,6 +1334,7 @@
       "wangdao_section": "2.3 浮点数的表示与运算",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "IEEE 754 浮点数表示与运算",
       "topic": "IEEE 754 浮点数表示与运算"
     },
     {
@@ -1237,6 +1345,7 @@
       "wangdao_section": "2.3 浮点数的表示与运算",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "IEEE 754 浮点数表示与运算",
       "topic": "IEEE 754 浮点数表示与运算"
     },
     {
@@ -1247,6 +1356,7 @@
       "wangdao_section": "7.3 I/O 方式",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "I/O 接口与控制方式（查询/中断/DMA）",
       "topic": "中断 I/O 与多重中断"
     },
     {
@@ -1257,6 +1367,7 @@
       "wangdao_section": "7.3 I/O 方式",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "I/O 接口与控制方式（查询/中断/DMA）",
       "topic": "中断 I/O 与多重中断"
     },
     {
@@ -1267,6 +1378,7 @@
       "wangdao_section": "7.3 I/O 方式",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "I/O 接口与控制方式（查询/中断/DMA）",
       "topic": "DMA I/O 方式"
     },
     {
@@ -1277,6 +1389,7 @@
       "wangdao_section": "1.3 操作系统的运行环境",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "OS 运行环境、双态与内核结构",
       "topic": "OS 中断与异常处理"
     },
     {
@@ -1287,6 +1400,7 @@
       "wangdao_section": "2.4 死锁",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "死锁与银行家算法",
       "topic": "死锁检测与解除"
     },
     {
@@ -1297,6 +1411,7 @@
       "wangdao_section": "5.2 设备独立性软件",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "I/O 软件、驱动与缓冲管理",
       "topic": "设备独立性软件与缓冲"
     },
     {
@@ -1307,6 +1422,7 @@
       "wangdao_section": "2.2 CPU 调度",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "CPU 与实时调度算法",
       "topic": "多级反馈队列调度"
     },
     {
@@ -1317,6 +1433,7 @@
       "wangdao_section": "3.2 虚拟内存管理",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "虚拟内存、置换算法与 COW",
       "topic": "页面置换算法与缺页率"
     },
     {
@@ -1327,6 +1444,7 @@
       "wangdao_section": "2.3 同步与互斥",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "进程同步互斥与 PV 设计",
       "topic": "同步与互斥机制"
     },
     {
@@ -1337,6 +1455,7 @@
       "wangdao_section": "4.2 目录与文件",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "文件目录、共享与保护",
       "topic": "目录结构与索引节点"
     },
     {
@@ -1347,6 +1466,7 @@
       "wangdao_section": "4.2 目录与文件",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "文件目录、共享与保护",
       "topic": "目录、文件共享与保护"
     },
     {
@@ -1357,6 +1477,7 @@
       "wangdao_section": "4.2 目录与文件",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "文件目录、共享与保护",
       "topic": "目录、文件共享与保护"
     },
     {
@@ -1367,6 +1488,7 @@
       "wangdao_section": "2.1 进程与线程简介",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "进程/线程模型、状态与地址空间",
       "topic": "进程与线程模型"
     },
     {
@@ -1377,6 +1499,7 @@
       "wangdao_section": "6.2 域名系统",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "应用层协议（DNS/HTTP/FTP/邮件）",
       "topic": "DNS 域名解析"
     },
     {
@@ -1387,6 +1510,7 @@
       "wangdao_section": "4.1 网络层的功能",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "路由算法与协议（RIP/OSPF/BGP）",
       "topic": "虚电路与数据报"
     },
     {
@@ -1397,6 +1521,7 @@
       "wangdao_section": "4.7 网络层设备",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "路由算法与协议（RIP/OSPF/BGP）",
       "topic": "网络层设备与路由器"
     },
     {
@@ -1407,6 +1532,7 @@
       "wangdao_section": "3.4 流量控制与可靠传输机制",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "ARQ 与滑动窗口流量控制",
       "topic": "停止-等待协议与利用率"
     },
     {
@@ -1417,6 +1543,7 @@
       "wangdao_section": "1.2 计算机网络体系结构与参考模型",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "网络体系结构与参考模型",
       "topic": "网络体系结构与参考模型"
     },
     {
@@ -1427,6 +1554,7 @@
       "wangdao_section": "3.6 局域网",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "MAC 协议与局域网（以太网/802.11）",
       "topic": "802.11 无线局域网"
     },
     {
@@ -1437,6 +1565,7 @@
       "wangdao_section": "5.3 TCP",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "TCP 连接、可靠传输与拥塞控制",
       "topic": "TCP 拥塞控制"
     },
     {
@@ -1447,6 +1576,7 @@
       "wangdao_section": "5.3 TCP",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "TCP 连接、可靠传输与拥塞控制",
       "topic": "TCP 连接管理"
     },
     {
@@ -1457,6 +1587,7 @@
       "wangdao_section": "5.5 树与二叉树的应用",
       "type": "comp",
       "score": 13,
+      "canonical_topic": "哈夫曼树与前缀编码",
       "topic": "前缀编码与哈夫曼树",
       "pattern": "说明不等长前缀编码的二叉树存储、译码过程及判定前缀性的插入约束。"
     },
@@ -1468,6 +1599,7 @@
       "wangdao_section": "2.2 线性表的顺序表示",
       "type": "comp",
       "score": 10,
+      "canonical_topic": "线性表与双指针/数组算法",
       "topic": "三指针有序数组最小距离",
       "pattern": "利用三升序数组单调性推进最小值指针，在 O(n) 时间内求三元组最小距离。"
     },
@@ -1479,6 +1611,7 @@
       "wangdao_section": "2.2 运算方法和运算电路",
       "type": "comp",
       "score": 14,
+      "canonical_topic": "定点运算电路与标志位",
       "topic": "无符号/补码乘法器",
       "pattern": "分析乘法指令底层实现、截断差异、溢出判定与硬件乘法阵列结构。"
     },
@@ -1490,6 +1623,7 @@
       "wangdao_section": "3.5 高速缓冲存储器",
       "type": "comp",
       "score": 9,
+      "canonical_topic": "Cache 映射、替换与缺失率",
       "topic": "Cache 映射与命中率",
       "pattern": "针对指令/数据分离的 8 路组相联 Cache，划分地址并核算数组遍历缺失率。"
     },
@@ -1501,6 +1635,7 @@
       "wangdao_section": "3.2 虚拟内存管理",
       "type": "comp",
       "score": 8,
+      "canonical_topic": "页式/段式管理与多级页表",
       "topic": "二级页表与页面置换",
       "pattern": "结合 10-10-12 虚地址结构核算页表占用、物理页访问及 LRU/Clock 替换结果。"
     },
@@ -1512,6 +1647,7 @@
       "wangdao_section": "2.3 同步与互斥",
       "type": "comp",
       "score": 7,
+      "canonical_topic": "进程同步互斥与 PV 设计",
       "topic": "前趋图同步 PV",
       "pattern": "给出操作依赖 DAG，用最少的初值为 0 的信号量描述完整同步约束。"
     },
@@ -1523,6 +1659,7 @@
       "wangdao_section": "4.2 IPv4",
       "type": "comp",
       "score": 9,
+      "canonical_topic": "IPv4/CIDR/分片/NAT 与辅助协议",
       "topic": "校园网 IP 配置与转发",
       "pattern": "划分私网子网、确定主机/网关地址、NAT 或静态路由及 MAC 封装变化。"
     },
@@ -1534,6 +1671,7 @@
       "wangdao_section": "3.4 数组和特殊矩阵",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "数组与特殊矩阵压缩",
       "topic": "数组与特殊矩阵压缩存储"
     },
     {
@@ -1544,6 +1682,7 @@
       "wangdao_section": "8.5 归并排序、基数排序和计数排序",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "内部排序与堆应用",
       "topic": "基数排序"
     },
     {
@@ -1554,6 +1693,7 @@
       "wangdao_section": "5.4 树、森林",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "树/森林转换与并查集",
       "topic": "树、森林与二叉树转换"
     },
     {
@@ -1564,6 +1704,7 @@
       "wangdao_section": "5.5 树与二叉树的应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "哈夫曼树与前缀编码",
       "topic": "哈夫曼树与前缀编码"
     },
     {
@@ -1574,6 +1715,7 @@
       "wangdao_section": "8.4 选择排序",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "内部排序与堆应用",
       "topic": "堆与堆排序"
     },
     {
@@ -1584,6 +1726,7 @@
       "wangdao_section": "7.4 B 树 和 B+树",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "B 树与 B+ 树",
       "topic": "B 树定义与插入删除"
     },
     {
@@ -1594,6 +1737,7 @@
       "wangdao_section": "3.2 队列",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "队列与循环队列设计",
       "topic": "循环队列与队操作"
     },
     {
@@ -1604,6 +1748,7 @@
       "wangdao_section": "7.3 树形查找",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "树形查找（BST/AVL/RBT）",
       "topic": "平衡二叉树（AVL）"
     },
     {
@@ -1614,6 +1759,7 @@
       "wangdao_section": "2.3 线性表的链式表示",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "链表操作与原地重排",
       "topic": "链表操作与指针特性"
     },
     {
@@ -1624,6 +1770,7 @@
       "wangdao_section": "6.4 图的应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "图论：MST/最短路/拓扑/AOE",
       "topic": "拓扑排序与 AOV 网"
     },
     {
@@ -1634,6 +1781,7 @@
       "wangdao_section": "6.4 图的应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "图论：MST/最短路/拓扑/AOE",
       "topic": "最短路径算法"
     },
     {
@@ -1644,6 +1792,7 @@
       "wangdao_section": "5.5 异常和中断机制",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "异常与中断机制",
       "topic": "异常分类与处理"
     },
     {
@@ -1654,6 +1803,7 @@
       "wangdao_section": "3.3 主存储器与 CPU 的连接",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "主存芯片、交叉编址与扩展",
       "topic": "主存与 CPU 连接及扩展"
     },
     {
@@ -1664,6 +1814,7 @@
       "wangdao_section": "5.3 数据通路的功能和基本结构",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "CPU 数据通路与控制器",
       "topic": "数据通路结构与微操作"
     },
     {
@@ -1674,6 +1825,7 @@
       "wangdao_section": "7.2 I/O 接口",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "I/O 接口与控制方式（查询/中断/DMA）",
       "topic": "I/O 接口与端口编址"
     },
     {
@@ -1684,6 +1836,7 @@
       "wangdao_section": "1.3 计算机的性能指标",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "系统层次、ISA 与性能指标",
       "topic": "性能指标与 CPI 计算"
     },
     {
@@ -1694,6 +1847,7 @@
       "wangdao_section": "6.2 总线事务和定时",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "总线指标、仲裁与定时",
       "topic": "总线事务、仲裁与定时"
     },
     {
@@ -1704,57 +1858,63 @@
       "wangdao_section": "5.4 控制器的功能和工作原理",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "CPU 数据通路与控制器",
       "topic": "微程序控制器"
     },
     {
       "year": 2021,
       "no": 19,
       "subject": "co",
-      "wangdao_chapter": "第5章 中央处理器",
-      "wangdao_section": "5.4 控制器的功能和工作原理",
+      "wangdao_chapter": "第2章 数据的表示和运算",
+      "wangdao_section": "2.1 数制与编码",
       "type": "single_choice",
       "score": 2,
-      "topic": "微程序控制器"
+      "canonical_topic": "定点数编码、字节序与校验",
+      "topic": "定点数编码与范围"
     },
     {
       "year": 2021,
       "no": 20,
       "subject": "co",
-      "wangdao_chapter": "第2章 数据的表示和运算",
-      "wangdao_section": "2.1 数制与编码",
+      "wangdao_chapter": "第3章 存储系统",
+      "wangdao_section": "3.5 高速缓冲存储器",
       "type": "single_choice",
       "score": 2,
-      "topic": "定点数编码与范围"
+      "canonical_topic": "Cache 映射、替换与缺失率",
+      "topic": "Cache 映射、替换与写策略"
     },
     {
       "year": 2021,
       "no": 21,
       "subject": "co",
-      "wangdao_chapter": "第3章 存储系统",
-      "wangdao_section": "3.5 高速缓冲存储器",
+      "wangdao_chapter": "第2章 数据的表示和运算",
+      "wangdao_section": "2.3 浮点数的表示与运算",
       "type": "single_choice",
       "score": 2,
-      "topic": "Cache 映射、替换与写策略"
+      "canonical_topic": "IEEE 754 浮点数表示与运算",
+      "topic": "IEEE 754 浮点数表示与运算"
     },
     {
       "year": 2021,
       "no": 22,
       "subject": "co",
-      "wangdao_chapter": "第2章 数据的表示和运算",
-      "wangdao_section": "2.3 浮点数的表示与运算",
-      "type": "single_choice",
-      "score": 2,
-      "topic": "IEEE 754 浮点数表示与运算"
-    },
-    {
-      "year": 2021,
-      "no": 23,
-      "subject": "co",
       "wangdao_chapter": "第7章 输入、输出系统",
       "wangdao_section": "7.3 I/O 方式",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "I/O 接口与控制方式（查询/中断/DMA）",
       "topic": "中断 I/O 与多重中断"
+    },
+    {
+      "year": 2021,
+      "no": 23,
+      "subject": "os",
+      "wangdao_chapter": "第1章 计算机系统概述",
+      "wangdao_section": "1.3 操作系统的运行环境",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "OS 运行环境、双态与内核结构",
+      "topic": "OS 运行环境与双态切换"
     },
     {
       "year": 2021,
@@ -1764,37 +1924,41 @@
       "wangdao_section": "1.3 操作系统的运行环境",
       "type": "single_choice",
       "score": 2,
-      "topic": "OS 运行环境与双态切换"
+      "canonical_topic": "OS 运行环境、双态与内核结构",
+      "topic": "系统调用与态切换"
     },
     {
       "year": 2021,
       "no": 25,
       "subject": "os",
-      "wangdao_chapter": "第1章 计算机系统概述",
-      "wangdao_section": "1.3 操作系统的运行环境",
+      "wangdao_chapter": "第5章 输入、输出管理",
+      "wangdao_section": "5.3 磁盘和固态硬盘",
       "type": "single_choice",
       "score": 2,
-      "topic": "系统调用与态切换"
+      "canonical_topic": "磁盘调度、MBR 与 SSD 管理",
+      "topic": "磁盘调度算法与耗时"
     },
     {
       "year": 2021,
       "no": 26,
       "subject": "os",
-      "wangdao_chapter": "第5章 输入、输出管理",
-      "wangdao_section": "5.3 磁盘和固态硬盘",
+      "wangdao_chapter": "第2章 进程与线程",
+      "wangdao_section": "2.4 死锁",
       "type": "single_choice",
       "score": 2,
-      "topic": "磁盘调度算法与耗时"
+      "canonical_topic": "死锁与银行家算法",
+      "topic": "死锁与银行家算法"
     },
     {
       "year": 2021,
       "no": 27,
       "subject": "os",
       "wangdao_chapter": "第2章 进程与线程",
-      "wangdao_section": "2.4 死锁",
+      "wangdao_section": "2.2 CPU 调度",
       "type": "single_choice",
       "score": 2,
-      "topic": "死锁与银行家算法"
+      "canonical_topic": "CPU 与实时调度算法",
+      "topic": "典型 CPU 调度计算"
     },
     {
       "year": 2021,
@@ -1804,87 +1968,96 @@
       "wangdao_section": "2.2 CPU 调度",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "CPU 与实时调度算法",
       "topic": "典型 CPU 调度计算"
     },
     {
       "year": 2021,
       "no": 29,
       "subject": "os",
-      "wangdao_chapter": "第2章 进程与线程",
-      "wangdao_section": "2.2 CPU 调度",
+      "wangdao_chapter": "第3章 内存管理",
+      "wangdao_section": "3.2 虚拟内存管理",
       "type": "single_choice",
       "score": 2,
-      "topic": "典型 CPU 调度计算"
+      "canonical_topic": "虚拟内存、置换算法与 COW",
+      "topic": "页面置换算法与缺页率"
     },
     {
       "year": 2021,
       "no": 30,
       "subject": "os",
-      "wangdao_chapter": "第3章 内存管理",
-      "wangdao_section": "3.2 虚拟内存管理",
+      "wangdao_chapter": "第4章 文件管理",
+      "wangdao_section": "4.2 目录与文件",
       "type": "single_choice",
       "score": 2,
-      "topic": "页面置换算法与缺页率"
+      "canonical_topic": "文件目录、共享与保护",
+      "topic": "目录结构与索引节点"
     },
     {
       "year": 2021,
       "no": 31,
       "subject": "os",
-      "wangdao_chapter": "第4章 文件管理",
-      "wangdao_section": "4.2 目录与文件",
+      "wangdao_chapter": "第2章 进程与线程",
+      "wangdao_section": "2.1 进程与线程简介",
       "type": "single_choice",
       "score": 2,
-      "topic": "目录结构与索引节点"
+      "canonical_topic": "进程/线程模型、状态与地址空间",
+      "topic": "进程状态转换"
     },
     {
       "year": 2021,
       "no": 32,
       "subject": "os",
-      "wangdao_chapter": "第2章 进程与线程",
-      "wangdao_section": "2.1 进程与线程简介",
-      "type": "single_choice",
-      "score": 2,
-      "topic": "进程状态转换"
-    },
-    {
-      "year": 2021,
-      "no": 33,
-      "subject": "os",
       "wangdao_chapter": "第3章 内存管理",
       "wangdao_section": "3.1 内存管理概念",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "页式/段式管理与多级页表",
       "topic": "页式存储与地址变换"
     },
     {
       "year": 2021,
-      "no": 34,
+      "no": 33,
       "subject": "cn",
       "wangdao_chapter": "第2章 物理层",
       "wangdao_section": "2.1 通信基础",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "物理层编码、信道容量与设备",
       "topic": "基带编码与调制"
     },
     {
       "year": 2021,
-      "no": 35,
+      "no": 34,
       "subject": "cn",
       "wangdao_chapter": "第4章 网络层",
       "wangdao_section": "4.4 路由算法与路由协议",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "路由算法与协议（RIP/OSPF/BGP）",
       "topic": "RIP 距离向量协议"
     },
     {
       "year": 2021,
-      "no": 36,
+      "no": 35,
       "subject": "cn",
       "wangdao_chapter": "第1章 计算机网络体系结构",
       "wangdao_section": "1.2 计算机网络体系结构与参考模型",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "网络体系结构与参考模型",
       "topic": "OSI/TCP-IP 分层模型"
+    },
+    {
+      "year": 2021,
+      "no": 36,
+      "subject": "cn",
+      "wangdao_chapter": "第5章 传输层",
+      "wangdao_section": "5.3 TCP",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "TCP 连接、可靠传输与拥塞控制",
+      "topic": "TCP 连接管理"
     },
     {
       "year": 2021,
@@ -1894,7 +2067,8 @@
       "wangdao_section": "5.3 TCP",
       "type": "single_choice",
       "score": 2,
-      "topic": "TCP 连接管理"
+      "canonical_topic": "TCP 连接、可靠传输与拥塞控制",
+      "topic": "TCP 首部、连接与拥塞控制"
     },
     {
       "year": 2021,
@@ -1904,17 +2078,19 @@
       "wangdao_section": "5.3 TCP",
       "type": "single_choice",
       "score": 2,
-      "topic": "TCP 首部、连接与拥塞控制"
+      "canonical_topic": "TCP 连接、可靠传输与拥塞控制",
+      "topic": "TCP 可靠传输与流量控制"
     },
     {
       "year": 2021,
       "no": 39,
       "subject": "cn",
-      "wangdao_chapter": "第5章 传输层",
-      "wangdao_section": "5.3 TCP",
+      "wangdao_chapter": "第4章 网络层",
+      "wangdao_section": "4.2 IPv4",
       "type": "single_choice",
       "score": 2,
-      "topic": "TCP 可靠传输与流量控制"
+      "canonical_topic": "IPv4/CIDR/分片/NAT 与辅助协议",
+      "topic": "子网划分与 CIDR 聚合"
     },
     {
       "year": 2021,
@@ -1924,17 +2100,20 @@
       "wangdao_section": "4.2 IPv4",
       "type": "single_choice",
       "score": 2,
-      "topic": "子网划分与 CIDR 聚合"
+      "canonical_topic": "IPv4/CIDR/分片/NAT 与辅助协议",
+      "topic": "IPv4 数据报分片"
     },
     {
       "year": 2021,
       "no": 41,
-      "subject": "cn",
-      "wangdao_chapter": "第4章 网络层",
-      "wangdao_section": "4.2 IPv4",
-      "type": "single_choice",
-      "score": 2,
-      "topic": "IPv4 数据报分片"
+      "subject": "ds",
+      "wangdao_chapter": "第6章 图",
+      "wangdao_section": "6.2 图的存储及基本操作",
+      "type": "comp",
+      "score": 15,
+      "canonical_topic": "图存储、遍历与基本应用",
+      "topic": "欧拉路径奇度判定",
+      "pattern": "基于邻接矩阵统计顶点度数，在规定复杂度内判定无向连通图是否存在欧拉路径。"
     },
     {
       "year": 2021,
@@ -1943,42 +2122,46 @@
       "wangdao_chapter": "第8章 排序",
       "wangdao_section": "8.5 归并排序、基数排序和计数排序",
       "type": "comp",
-      "score": 13,
+      "score": 8,
+      "canonical_topic": "内部排序与堆应用",
       "topic": "计数排序分析与稳定性",
       "pattern": "阅读比较计数排序代码，分析比较次数、稳定性改造与时间/空间复杂度。"
     },
     {
       "year": 2021,
       "no": 43,
-      "subject": "ds",
-      "wangdao_chapter": "第6章 图",
-      "wangdao_section": "6.2 图的存储及基本操作",
-      "type": "comp",
-      "score": 10,
-      "topic": "欧拉路径奇度判定",
-      "pattern": "基于邻接矩阵统计顶点度数，在规定复杂度内判定无向连通图是否存在欧拉路径。"
-    },
-    {
-      "year": 2021,
-      "no": 44,
       "subject": "co",
       "wangdao_chapter": "第4章 指令系统",
       "wangdao_section": "4.2 寻址方式",
       "type": "comp",
-      "score": 14,
+      "score": 13,
+      "canonical_topic": "指令格式、编码与寻址方式",
       "topic": "定长指令格式与寻址",
       "pattern": "解析 16 位 R/I/J 型指令位字段、寄存器个数、立即数范围及相对转移目标计算。"
     },
     {
       "year": 2021,
-      "no": 45,
+      "no": 44,
       "subject": "co",
       "wangdao_chapter": "第3章 存储系统",
       "wangdao_section": "3.6 虚拟存储器",
       "type": "comp",
-      "score": 9,
+      "score": 10,
+      "canonical_topic": "虚拟存储器与 TLB 联查",
       "topic": "TLB 组相联与虚实转换",
       "pattern": "根据虚实地址位宽和页大小划分字段，追踪 2 路组相联 TLB LRU 替换状态。"
+    },
+    {
+      "year": 2021,
+      "no": 45,
+      "subject": "os",
+      "wangdao_chapter": "第2章 进程与线程",
+      "wangdao_section": "2.3 同步与互斥",
+      "type": "comp",
+      "score": 7,
+      "canonical_topic": "进程同步互斥与 PV 设计",
+      "topic": "关中断实现信号量互斥",
+      "pattern": "比较两种开关中断实现 wait/signal 的正确性、并发缺陷与内核态限制。"
     },
     {
       "year": 2021,
@@ -1988,28 +2171,19 @@
       "wangdao_section": "5.3 磁盘和固态硬盘",
       "type": "comp",
       "score": 8,
+      "canonical_topic": "磁盘调度、MBR 与 SSD 管理",
       "topic": "磁盘引导与 MBR 分区",
       "pattern": "说明 MBR、分区引导扇区、操作系统加载顺序及文件系统初始化挂载关系。"
     },
     {
       "year": 2021,
       "no": 47,
-      "subject": "os",
-      "wangdao_chapter": "第2章 进程与线程",
-      "wangdao_section": "2.3 同步与互斥",
-      "type": "comp",
-      "score": 7,
-      "topic": "关中断实现信号量互斥",
-      "pattern": "比较两种开关中断实现 wait/signal 的正确性、并发缺陷与内核态限制。"
-    },
-    {
-      "year": 2021,
-      "no": 48,
       "subject": "cn",
       "wangdao_chapter": "第6章 应用层",
       "wangdao_section": "6.5 万维网",
       "type": "comp",
       "score": 9,
+      "canonical_topic": "IPv4/CIDR/分片/NAT 与辅助协议",
       "topic": "ARP/交换机/HTTP 全流程",
       "pattern": "从空 ARP 表与空交换表出发，逐帧追踪域名解析、TCP 连接、HTTP 请求中的 MAC/IP 变化。"
     },
@@ -2021,6 +2195,7 @@
       "wangdao_section": "1.2 算法和算法评价",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "算法时空复杂度分析",
       "topic": "时间复杂度分析"
     },
     {
@@ -2031,6 +2206,7 @@
       "wangdao_section": "6.1 图的基本概念",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "图存储、遍历与基本应用",
       "topic": "图的基本概念与度性质"
     },
     {
@@ -2041,6 +2217,7 @@
       "wangdao_section": "8.5 归并排序、基数排序和计数排序",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "内部排序与堆应用",
       "topic": "归并排序"
     },
     {
@@ -2051,6 +2228,7 @@
       "wangdao_section": "8.6 各种内部排序算法的比较及应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "内部排序与堆应用",
       "topic": "内部排序算法综合比较"
     },
     {
@@ -2061,6 +2239,7 @@
       "wangdao_section": "5.5 树与二叉树的应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "哈夫曼树与前缀编码",
       "topic": "哈夫曼树与前缀编码"
     },
     {
@@ -2071,6 +2250,7 @@
       "wangdao_section": "7.5 散列（Hash）表",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "散列表与冲突处理",
       "topic": "散列表与冲突处理"
     },
     {
@@ -2081,6 +2261,7 @@
       "wangdao_section": "7.4 B 树 和 B+树",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "B 树与 B+ 树",
       "topic": "B 树定义与插入删除"
     },
     {
@@ -2091,6 +2272,7 @@
       "wangdao_section": "5.2 二叉树的概念",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "二叉树遍历、线索与性质",
       "topic": "二叉树概念与计数性质"
     },
     {
@@ -2101,6 +2283,7 @@
       "wangdao_section": "3.1 栈",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "栈与表达式/出栈序列",
       "topic": "栈的性质与出栈序列"
     },
     {
@@ -2111,6 +2294,7 @@
       "wangdao_section": "5.3 二叉树的遍历和线索二叉树",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "二叉树遍历、线索与性质",
       "topic": "二叉树遍历与序列还原"
     },
     {
@@ -2121,6 +2305,7 @@
       "wangdao_section": "6.4 图的应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "图论：MST/最短路/拓扑/AOE",
       "topic": "AOE 网与关键路径"
     },
     {
@@ -2131,6 +2316,7 @@
       "wangdao_section": "5.7 多处理器的基本概念",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "指令流水线、冒险与多核",
       "topic": "多处理器与硬件多线程"
     },
     {
@@ -2141,6 +2327,7 @@
       "wangdao_section": "1.2 计算机系统层次结构",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "系统层次、ISA 与性能指标",
       "topic": "程序构建四阶段"
     },
     {
@@ -2151,6 +2338,7 @@
       "wangdao_section": "4.1 指令系统",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "指令格式、编码与寻址方式",
       "topic": "指令格式与扩展操作码"
     },
     {
@@ -2161,6 +2349,7 @@
       "wangdao_section": "4.1 指令系统",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "指令格式、编码与寻址方式",
       "topic": "指令格式与扩展操作码"
     },
     {
@@ -2171,6 +2360,7 @@
       "wangdao_section": "3.6 虚拟存储器",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "虚拟存储器与 TLB 联查",
       "topic": "虚拟存储器与 TLB"
     },
     {
@@ -2181,6 +2371,7 @@
       "wangdao_section": "1.3 计算机的性能指标",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "系统层次、ISA 与性能指标",
       "topic": "性能指标与 CPI 计算"
     },
     {
@@ -2191,6 +2382,7 @@
       "wangdao_section": "2.1 数制与编码",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "定点数编码、字节序与校验",
       "topic": "定点数编码与范围"
     },
     {
@@ -2201,6 +2393,7 @@
       "wangdao_section": "3.5 高速缓冲存储器",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "Cache 映射、替换与缺失率",
       "topic": "Cache 映射、替换与写策略"
     },
     {
@@ -2211,6 +2404,7 @@
       "wangdao_section": "3.2 主存储器",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "主存芯片、交叉编址与扩展",
       "topic": "DRAM 刷新与特性"
     },
     {
@@ -2221,6 +2415,7 @@
       "wangdao_section": "2.3 浮点数的表示与运算",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "IEEE 754 浮点数表示与运算",
       "topic": "IEEE 754 浮点数表示与运算"
     },
     {
@@ -2231,6 +2426,7 @@
       "wangdao_section": "7.3 I/O 方式",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "I/O 接口与控制方式（查询/中断/DMA）",
       "topic": "中断 I/O 与多重中断"
     },
     {
@@ -2241,6 +2437,7 @@
       "wangdao_section": "1.2 操作系统发展历程",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "OS 运行环境、双态与内核结构",
       "topic": "OS 发展历程"
     },
     {
@@ -2251,6 +2448,7 @@
       "wangdao_section": "1.6 虚拟机",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "OS 运行环境、双态与内核结构",
       "topic": "虚拟机概念"
     },
     {
@@ -2261,6 +2459,7 @@
       "wangdao_section": "1.3 操作系统的运行环境",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "OS 运行环境、双态与内核结构",
       "topic": "OS 运行环境与双态切换"
     },
     {
@@ -2271,6 +2470,7 @@
       "wangdao_section": "1.3 操作系统的运行环境",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "OS 运行环境、双态与内核结构",
       "topic": "系统调用与态切换"
     },
     {
@@ -2281,6 +2481,7 @@
       "wangdao_section": "5.2 设备独立性软件",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "I/O 软件、驱动与缓冲管理",
       "topic": "设备分配与驱动"
     },
     {
@@ -2291,6 +2492,7 @@
       "wangdao_section": "2.4 死锁",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "死锁与银行家算法",
       "topic": "死锁避免与银行家算法"
     },
     {
@@ -2301,6 +2503,7 @@
       "wangdao_section": "2.2 CPU 调度",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "CPU 与实时调度算法",
       "topic": "典型 CPU 调度计算"
     },
     {
@@ -2311,6 +2514,7 @@
       "wangdao_section": "3.2 虚拟内存管理",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "虚拟内存、置换算法与 COW",
       "topic": "页面置换算法与缺页率"
     },
     {
@@ -2321,6 +2525,7 @@
       "wangdao_section": "3.2 虚拟内存管理",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "虚拟内存、置换算法与 COW",
       "topic": "页面置换算法与缺页率"
     },
     {
@@ -2331,6 +2536,7 @@
       "wangdao_section": "2.1 进程与线程简介",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "进程/线程模型、状态与地址空间",
       "topic": "进程状态转换"
     },
     {
@@ -2341,6 +2547,7 @@
       "wangdao_section": "6.5 万维网",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "应用层协议（DNS/HTTP/FTP/邮件）",
       "topic": "HTTP 与万维网"
     },
     {
@@ -2351,6 +2558,7 @@
       "wangdao_section": "4.1 网络层的功能",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "路由算法与协议（RIP/OSPF/BGP）",
       "topic": "SDN 架构与流表"
     },
     {
@@ -2361,6 +2569,7 @@
       "wangdao_section": "2.1 通信基础",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "物理层编码、信道容量与设备",
       "topic": "基带编码与调制"
     },
     {
@@ -2371,6 +2580,7 @@
       "wangdao_section": "1.2 计算机网络体系结构与参考模型",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "网络体系结构与参考模型",
       "topic": "OSI/TCP-IP 分层模型"
     },
     {
@@ -2381,6 +2591,7 @@
       "wangdao_section": "5.3 TCP",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "TCP 连接、可靠传输与拥塞控制",
       "topic": "TCP 拥塞控制"
     },
     {
@@ -2391,6 +2602,7 @@
       "wangdao_section": "5.3 TCP",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "TCP 连接、可靠传输与拥塞控制",
       "topic": "TCP 连接管理"
     },
     {
@@ -2401,6 +2613,7 @@
       "wangdao_section": "4.2 IPv4",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "IPv4/CIDR/分片/NAT 与辅助协议",
       "topic": "子网划分与 CIDR 聚合"
     },
     {
@@ -2411,6 +2624,7 @@
       "wangdao_section": "4.2 IPv4",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "IPv4/CIDR/分片/NAT 与辅助协议",
       "topic": "子网划分与 CIDR 聚合"
     },
     {
@@ -2421,6 +2635,7 @@
       "wangdao_section": "8.4 选择排序",
       "type": "comp",
       "score": 13,
+      "canonical_topic": "内部排序与堆应用",
       "topic": "海量数据 Top-K 小根/大根堆",
       "pattern": "从大规模数组中选取最小的 10 个数，对比堆维护策略的平均比较次数与复杂度。"
     },
@@ -2432,6 +2647,7 @@
       "wangdao_section": "5.3 二叉树的遍历和线索二叉树",
       "type": "comp",
       "score": 10,
+      "canonical_topic": "二叉树遍历、线索与性质",
       "topic": "顺序存储二叉树判 BST",
       "pattern": "在顺序存储二叉树数组上利用中序有序性或上下界递归判定是否为二叉排序树。"
     },
@@ -2443,6 +2659,7 @@
       "wangdao_section": "5.3 数据通路的功能和基本结构",
       "type": "comp",
       "score": 14,
+      "canonical_topic": "CPU 数据通路与控制器",
       "topic": "单总线 CPU 数据通路",
       "pattern": "结合通用寄存器、ALU、FR 与控制信号图，写出指定指令的数据流向与周期安排。"
     },
@@ -2454,6 +2671,7 @@
       "wangdao_section": "7.3 I/O 方式",
       "type": "comp",
       "score": 9,
+      "canonical_topic": "I/O 接口与控制方式（查询/中断/DMA）",
       "topic": "磁盘参数与传输时间",
       "pattern": "核算双面盘片容量、平均寻道/旋转延迟及整磁道/扇区传输耗时。"
     },
@@ -2465,6 +2683,7 @@
       "wangdao_section": "4.2 目录与文件",
       "type": "comp",
       "score": 8,
+      "canonical_topic": "文件目录、共享与保护",
       "topic": "索引节点与硬链接/目录",
       "pattern": "基于 4KB 块与混合索引节点，核算目录项定位、链接数变化与打开文件读写访盘次数。"
     },
@@ -2476,6 +2695,7 @@
       "wangdao_section": "2.3 同步与互斥",
       "type": "comp",
       "score": 7,
+      "canonical_topic": "进程同步互斥与 PV 设计",
       "topic": "多线程前趋约束 PV",
       "pattern": "双线程各执行一组子操作，按给定偏序关系设置信号量实现零冗余同步。"
     },
@@ -2487,6 +2707,7 @@
       "wangdao_section": "4.2 IPv4",
       "type": "comp",
       "score": 9,
+      "canonical_topic": "IPv4/CIDR/分片/NAT 与辅助协议",
       "topic": "冲突域/广播域与 DHCP",
       "pattern": "结合交换机/集线器/AP 拓扑划定冲突域与广播域，并追踪 DHCP 获取地址的报文。"
     },
@@ -2498,6 +2719,7 @@
       "wangdao_section": "2.2 线性表的顺序表示",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "线性表与双指针/数组算法",
       "topic": "顺序表操作与复杂度"
     },
     {
@@ -2508,6 +2730,7 @@
       "wangdao_section": "3.4 数组和特殊矩阵",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "数组与特殊矩阵压缩",
       "topic": "稀疏矩阵压缩存储"
     },
     {
@@ -2518,6 +2741,7 @@
       "wangdao_section": "8.3 交换排序",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "内部排序与堆应用",
       "topic": "快速排序"
     },
     {
@@ -2528,6 +2752,7 @@
       "wangdao_section": "8.6 各种内部排序算法的比较及应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "内部排序与堆应用",
       "topic": "内部排序算法综合比较"
     },
     {
@@ -2538,6 +2763,7 @@
       "wangdao_section": "5.5 树与二叉树的应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "哈夫曼树与前缀编码",
       "topic": "哈夫曼树与前缀编码"
     },
     {
@@ -2548,6 +2774,7 @@
       "wangdao_section": "7.5 散列（Hash）表",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "散列表与冲突处理",
       "topic": "散列表与冲突处理"
     },
     {
@@ -2558,6 +2785,7 @@
       "wangdao_section": "7.2 顺序查找和折半查找",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "顺序/折半/分块查找",
       "topic": "折半查找与判定树"
     },
     {
@@ -2568,6 +2796,7 @@
       "wangdao_section": "7.4 B 树 和 B+树",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "B 树与 B+ 树",
       "topic": "B 树定义与插入删除"
     },
     {
@@ -2578,6 +2807,7 @@
       "wangdao_section": "2.3 线性表的链式表示",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "链表操作与原地重排",
       "topic": "双向链表操作"
     },
     {
@@ -2588,6 +2818,7 @@
       "wangdao_section": "5.3 二叉树的遍历和线索二叉树",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "二叉树遍历、线索与性质",
       "topic": "二叉树遍历与序列还原"
     },
     {
@@ -2598,6 +2829,7 @@
       "wangdao_section": "6.4 图的应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "图论：MST/最短路/拓扑/AOE",
       "topic": "最短路径算法"
     },
     {
@@ -2608,6 +2840,7 @@
       "wangdao_section": "3.3 主存储器与 CPU 的连接",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "主存芯片、交叉编址与扩展",
       "topic": "主存与 CPU 连接及扩展"
     },
     {
@@ -2618,6 +2851,7 @@
       "wangdao_section": "5.3 数据通路的功能和基本结构",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "CPU 数据通路与控制器",
       "topic": "数据通路结构与微操作"
     },
     {
@@ -2628,6 +2862,7 @@
       "wangdao_section": "1.3 计算机的性能指标",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "系统层次、ISA 与性能指标",
       "topic": "性能指标与 CPI 计算"
     },
     {
@@ -2638,6 +2873,7 @@
       "wangdao_section": "6.2 总线事务和定时",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "总线指标、仲裁与定时",
       "topic": "总线事务、仲裁与定时"
     },
     {
@@ -2648,6 +2884,7 @@
       "wangdao_section": "5.6 指令流水线",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "指令流水线、冒险与多核",
       "topic": "流水线冒险与转发"
     },
     {
@@ -2658,6 +2895,7 @@
       "wangdao_section": "2.2 运算方法和运算电路",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "定点运算电路与标志位",
       "topic": "加减法溢出与标志位"
     },
     {
@@ -2668,6 +2906,7 @@
       "wangdao_section": "4.2 寻址方式",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "指令格式、编码与寻址方式",
       "topic": "指令寻址方式"
     },
     {
@@ -2678,6 +2917,7 @@
       "wangdao_section": "2.3 浮点数的表示与运算",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "IEEE 754 浮点数表示与运算",
       "topic": "IEEE 754 浮点数表示与运算"
     },
     {
@@ -2688,6 +2928,7 @@
       "wangdao_section": "2.3 浮点数的表示与运算",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "IEEE 754 浮点数表示与运算",
       "topic": "IEEE 754 浮点数表示与运算"
     },
     {
@@ -2698,6 +2939,7 @@
       "wangdao_section": "7.3 I/O 方式",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "I/O 接口与控制方式（查询/中断/DMA）",
       "topic": "中断 I/O 与多重中断"
     },
     {
@@ -2708,6 +2950,7 @@
       "wangdao_section": "7.3 I/O 方式",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "I/O 接口与控制方式（查询/中断/DMA）",
       "topic": "I/O 方式（查询/中断/DMA）"
     },
     {
@@ -2718,6 +2961,7 @@
       "wangdao_section": "4.3 文件系统",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "文件物理结构（inode/FAT）与空闲管理",
       "topic": "空闲空间管理"
     },
     {
@@ -2728,6 +2972,7 @@
       "wangdao_section": "1.6 虚拟机",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "OS 运行环境、双态与内核结构",
       "topic": "虚拟机概念"
     },
     {
@@ -2738,6 +2983,7 @@
       "wangdao_section": "1.3 操作系统的运行环境",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "OS 运行环境、双态与内核结构",
       "topic": "OS 中断与异常处理"
     },
     {
@@ -2748,6 +2994,7 @@
       "wangdao_section": "5.2 设备独立性软件",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "I/O 软件、驱动与缓冲管理",
       "topic": "设备分配与驱动"
     },
     {
@@ -2758,6 +3005,7 @@
       "wangdao_section": "2.2 CPU 调度",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "CPU 与实时调度算法",
       "topic": "典型 CPU 调度计算"
     },
     {
@@ -2768,6 +3016,7 @@
       "wangdao_section": "3.2 虚拟内存管理",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "虚拟内存、置换算法与 COW",
       "topic": "虚拟内存与页面置换"
     },
     {
@@ -2778,6 +3027,7 @@
       "wangdao_section": "4.2 目录与文件",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "文件目录、共享与保护",
       "topic": "目录、文件共享与保护"
     },
     {
@@ -2788,6 +3038,7 @@
       "wangdao_section": "2.1 进程与线程简介",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "进程/线程模型、状态与地址空间",
       "topic": "进程与线程模型"
     },
     {
@@ -2798,6 +3049,7 @@
       "wangdao_section": "2.1 进程与线程简介",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "进程/线程模型、状态与地址空间",
       "topic": "进程状态转换"
     },
     {
@@ -2808,6 +3060,7 @@
       "wangdao_section": "3.1 内存管理概念",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "页式/段式管理与多级页表",
       "topic": "内存管理与分页/分段"
     },
     {
@@ -2818,6 +3071,7 @@
       "wangdao_section": "4.3 IPv6",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "IPv6 地址与过渡技术",
       "topic": "IPv6 地址与过渡技术"
     },
     {
@@ -2828,6 +3082,7 @@
       "wangdao_section": "3.3 差错控制",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "组帧、差错控制与广域网 PPP",
       "topic": "CRC 循环冗余校验"
     },
     {
@@ -2838,6 +3093,7 @@
       "wangdao_section": "1.1 计算机网络概述",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "网络性能指标与分组交换时延",
       "topic": "三种交换方式与时延"
     },
     {
@@ -2848,6 +3104,7 @@
       "wangdao_section": "2.1 通信基础",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "物理层编码、信道容量与设备",
       "topic": "基带编码与调制"
     },
     {
@@ -2858,6 +3115,7 @@
       "wangdao_section": "3.4 流量控制与可靠传输机制",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "ARQ 与滑动窗口流量控制",
       "topic": "选择重传（SR）协议"
     },
     {
@@ -2868,6 +3126,7 @@
       "wangdao_section": "3.6 局域网",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "交换机自学习与 VLAN",
       "topic": "局域网（以太网/802.11/VLAN）"
     },
     {
@@ -2878,6 +3137,7 @@
       "wangdao_section": "4.2 IPv4",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "IPv4/CIDR/分片/NAT 与辅助协议",
       "topic": "NAT 网络地址转换"
     },
     {
@@ -2888,6 +3148,7 @@
       "wangdao_section": "4.2 IPv4",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "IPv4/CIDR/分片/NAT 与辅助协议",
       "topic": "子网划分与 CIDR 聚合"
     },
     {
@@ -2898,6 +3159,7 @@
       "wangdao_section": "8.7 外部排序",
       "type": "comp",
       "score": 13,
+      "canonical_topic": "外部排序与败者树",
       "topic": "置换-选择排序",
       "pattern": "给定工作区容量与记录序列，手动模拟生成全部初始归并段并推算极值长度。"
     },
@@ -2909,6 +3171,7 @@
       "wangdao_section": "6.2 图的存储及基本操作",
       "type": "comp",
       "score": 10,
+      "canonical_topic": "图存储、遍历与基本应用",
       "topic": "有向图 K 顶点统计",
       "pattern": "基于邻接矩阵比较每个顶点的出度与入度，输出并计数出度大于入度的顶点。"
     },
@@ -2920,6 +3183,7 @@
       "wangdao_section": "4.3 程序的机器级代码表示",
       "type": "comp",
       "score": 14,
+      "canonical_topic": "机器级代码与过程调用",
       "topic": "机器级代码与二维数组",
       "pattern": "结合汇编指令追踪二维数组行主序访问的地址计算、页故障与指令字节数。"
     },
@@ -2931,6 +3195,7 @@
       "wangdao_section": "3.6 虚拟存储器",
       "type": "comp",
       "score": 9,
+      "canonical_topic": "虚拟存储器与 TLB 联查",
       "topic": "二维数组 Cache 冲突分析",
       "pattern": "对比按行/按列访问在 4 路组相联 Cache 中的地址映射、缺失次数与空间局部性。"
     },
@@ -2942,6 +3207,7 @@
       "wangdao_section": "5.2 设备独立性软件",
       "type": "comp",
       "score": 8,
+      "canonical_topic": "I/O 软件、驱动与缓冲管理",
       "topic": "系统调用与键盘中断时序",
       "pattern": "对进程阻塞、中断响应、内核缓冲读取、唤醒与返回等事件排序并区分用户态/内核态。"
     },
@@ -2953,6 +3219,7 @@
       "wangdao_section": "2.3 同步与互斥",
       "type": "comp",
       "score": 7,
+      "canonical_topic": "进程同步互斥与 PV 设计",
       "topic": "Swap 指令互斥伪代码纠错",
       "pattern": "分析自旋锁交换指令实现临界区的原子性、忙等待与饥饿/错误分支问题。"
     },
@@ -2964,6 +3231,7 @@
       "wangdao_section": "6.3 文件传输协议",
       "type": "comp",
       "score": 9,
+      "canonical_topic": "TCP 连接、可靠传输与拥塞控制",
       "topic": "FTP 与 TCP 拥塞控制",
       "pattern": "结合 MSS、初始阈值与 RTT 计算 TCP 上传文件各轮次序号、确认号、拥塞窗口与总时间。"
     },
@@ -2975,6 +3243,7 @@
       "wangdao_section": "4.2 串的模式匹配",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "串与 KMP 模式匹配",
       "topic": "KMP next 数组与匹配"
     },
     {
@@ -2985,6 +3254,7 @@
       "wangdao_section": "8.7 外部排序",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "外部排序与败者树",
       "topic": "败者树与多路归并"
     },
     {
@@ -2995,6 +3265,7 @@
       "wangdao_section": "3.3 栈和队列的应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "栈与表达式/出栈序列",
       "topic": "栈与表达式求值"
     },
     {
@@ -3005,6 +3276,7 @@
       "wangdao_section": "6.2 图的存储及基本操作",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "图存储、遍历与基本应用",
       "topic": "十字链表与邻接多重表"
     },
     {
@@ -3015,6 +3287,7 @@
       "wangdao_section": "8.3 交换排序",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "内部排序与堆应用",
       "topic": "快速排序"
     },
     {
@@ -3025,6 +3298,7 @@
       "wangdao_section": "8.5 归并排序、基数排序和计数排序",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "内部排序与堆应用",
       "topic": "归并排序"
     },
     {
@@ -3035,6 +3309,7 @@
       "wangdao_section": "8.4 选择排序",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "内部排序与堆应用",
       "topic": "堆与堆排序"
     },
     {
@@ -3045,6 +3320,7 @@
       "wangdao_section": "7.2 顺序查找和折半查找",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "顺序/折半/分块查找",
       "topic": "折半查找与判定树"
     },
     {
@@ -3055,6 +3331,7 @@
       "wangdao_section": "7.3 树形查找",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "树形查找（BST/AVL/RBT）",
       "topic": "树形查找（BST/AVL/RBT）"
     },
     {
@@ -3065,6 +3342,7 @@
       "wangdao_section": "2.3 线性表的链式表示",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "链表操作与原地重排",
       "topic": "链表操作与指针特性"
     },
     {
@@ -3075,6 +3353,7 @@
       "wangdao_section": "5.3 二叉树的遍历和线索二叉树",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "二叉树遍历、线索与性质",
       "topic": "二叉树遍历与序列还原"
     },
     {
@@ -3085,6 +3364,7 @@
       "wangdao_section": "3.6 虚拟存储器",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "虚拟存储器与 TLB 联查",
       "topic": "虚拟存储器与 TLB"
     },
     {
@@ -3095,6 +3375,7 @@
       "wangdao_section": "3.6 虚拟存储器",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "虚拟存储器与 TLB 联查",
       "topic": "TLB 与虚实地址转换"
     },
     {
@@ -3105,6 +3386,7 @@
       "wangdao_section": "3.6 虚拟存储器",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "虚拟存储器与 TLB 联查",
       "topic": "MMU 检查与缺页异常"
     },
     {
@@ -3115,6 +3397,7 @@
       "wangdao_section": "6.1 总线概述",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "总线指标、仲裁与定时",
       "topic": "总线带宽与猝发传输"
     },
     {
@@ -3125,6 +3408,7 @@
       "wangdao_section": "5.6 指令流水线",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "指令流水线、冒险与多核",
       "topic": "流水线冒险与转发"
     },
     {
@@ -3135,6 +3419,7 @@
       "wangdao_section": "2.2 运算方法和运算电路",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "定点运算电路与标志位",
       "topic": "定点运算电路与标志位"
     },
     {
@@ -3145,6 +3430,7 @@
       "wangdao_section": "2.2 运算方法和运算电路",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "定点运算电路与标志位",
       "topic": "定点数乘除法"
     },
     {
@@ -3155,17 +3441,19 @@
       "wangdao_section": "2.3 浮点数的表示与运算",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "IEEE 754 浮点数表示与运算",
       "topic": "IEEE 754 浮点数表示与运算"
     },
     {
       "year": 2024,
       "no": 20,
       "subject": "co",
-      "wangdao_chapter": "第7章 输入、输出系统",
-      "wangdao_section": "7.3 I/O 方式",
+      "wangdao_chapter": "第5章 中央处理器",
+      "wangdao_section": "5.4 控制器的功能和工作原理",
       "type": "single_choice",
       "score": 2,
-      "topic": "中断 I/O 与多重中断"
+      "canonical_topic": "CPU 数据通路与控制器",
+      "topic": "微程序控制器"
     },
     {
       "year": 2024,
@@ -3175,57 +3463,63 @@
       "wangdao_section": "7.3 I/O 方式",
       "type": "single_choice",
       "score": 2,
-      "topic": "DMA I/O 方式"
+      "canonical_topic": "I/O 接口与控制方式（查询/中断/DMA）",
+      "topic": "中断 I/O 与多重中断"
     },
     {
       "year": 2024,
       "no": 22,
-      "subject": "os",
-      "wangdao_chapter": "第4章 文件管理",
-      "wangdao_section": "4.3 文件系统",
+      "subject": "co",
+      "wangdao_chapter": "第7章 输入、输出系统",
+      "wangdao_section": "7.3 I/O 方式",
       "type": "single_choice",
       "score": 2,
-      "topic": "空闲空间管理"
+      "canonical_topic": "I/O 接口与控制方式（查询/中断/DMA）",
+      "topic": "DMA I/O 方式"
     },
     {
       "year": 2024,
       "no": 23,
       "subject": "os",
-      "wangdao_chapter": "第1章 计算机系统概述",
-      "wangdao_section": "1.3 操作系统的运行环境",
+      "wangdao_chapter": "第4章 文件管理",
+      "wangdao_section": "4.3 文件系统",
       "type": "single_choice",
       "score": 2,
-      "topic": "系统调用与态切换"
+      "canonical_topic": "文件物理结构（inode/FAT）与空闲管理",
+      "topic": "空闲空间管理"
     },
     {
       "year": 2024,
       "no": 24,
       "subject": "os",
-      "wangdao_chapter": "第5章 输入、输出管理",
-      "wangdao_section": "5.3 磁盘和固态硬盘",
+      "wangdao_chapter": "第1章 计算机系统概述",
+      "wangdao_section": "1.3 操作系统的运行环境",
       "type": "single_choice",
       "score": 2,
-      "topic": "磁盘调度算法与耗时"
+      "canonical_topic": "OS 运行环境、双态与内核结构",
+      "topic": "系统调用与态切换"
     },
     {
       "year": 2024,
       "no": 25,
       "subject": "os",
       "wangdao_chapter": "第5章 输入、输出管理",
-      "wangdao_section": "5.2 设备独立性软件",
+      "wangdao_section": "5.3 磁盘和固态硬盘",
       "type": "single_choice",
       "score": 2,
-      "topic": "设备独立性软件与缓冲"
+      "canonical_topic": "磁盘调度、MBR 与 SSD 管理",
+      "topic": "磁盘调度算法与耗时"
     },
     {
       "year": 2024,
       "no": 26,
       "subject": "os",
-      "wangdao_chapter": "第2章 进程与线程",
-      "wangdao_section": "2.2 CPU 调度",
+      "wangdao_chapter": "第5章 输入、输出管理",
+      "wangdao_section": "5.2 设备独立性软件",
       "type": "single_choice",
       "score": 2,
-      "topic": "典型 CPU 调度计算"
+      "canonical_topic": "I/O 软件、驱动与缓冲管理",
+      "topic": "设备独立性软件与缓冲"
     },
     {
       "year": 2024,
@@ -3235,138 +3529,151 @@
       "wangdao_section": "2.2 CPU 调度",
       "type": "single_choice",
       "score": 2,
-      "topic": "CPU 调度算法与指标"
+      "canonical_topic": "CPU 与实时调度算法",
+      "topic": "典型 CPU 调度计算"
     },
     {
       "year": 2024,
       "no": 28,
       "subject": "os",
-      "wangdao_chapter": "第4章 文件管理",
-      "wangdao_section": "4.2 目录与文件",
+      "wangdao_chapter": "第2章 进程与线程",
+      "wangdao_section": "2.2 CPU 调度",
       "type": "single_choice",
       "score": 2,
-      "topic": "目录、文件共享与保护"
+      "canonical_topic": "CPU 与实时调度算法",
+      "topic": "CPU 调度算法与指标"
     },
     {
       "year": 2024,
       "no": 29,
       "subject": "os",
-      "wangdao_chapter": "第2章 进程与线程",
-      "wangdao_section": "2.1 进程与线程简介",
+      "wangdao_chapter": "第4章 文件管理",
+      "wangdao_section": "4.2 目录与文件",
       "type": "single_choice",
       "score": 2,
-      "topic": "进程与线程模型"
+      "canonical_topic": "文件目录、共享与保护",
+      "topic": "目录、文件共享与保护"
     },
     {
       "year": 2024,
       "no": 30,
       "subject": "os",
-      "wangdao_chapter": "第3章 内存管理",
-      "wangdao_section": "3.1 内存管理概念",
+      "wangdao_chapter": "第2章 进程与线程",
+      "wangdao_section": "2.1 进程与线程简介",
       "type": "single_choice",
       "score": 2,
-      "topic": "内存管理与分页/分段"
+      "canonical_topic": "进程/线程模型、状态与地址空间",
+      "topic": "进程与线程模型"
     },
     {
       "year": 2024,
       "no": 31,
       "subject": "os",
-      "wangdao_chapter": "第2章 进程与线程",
-      "wangdao_section": "2.1 进程与线程简介",
+      "wangdao_chapter": "第3章 内存管理",
+      "wangdao_section": "3.1 内存管理概念",
       "type": "single_choice",
       "score": 2,
-      "topic": "线程模型与切换"
+      "canonical_topic": "页式/段式管理与多级页表",
+      "topic": "内存管理与分页/分段"
     },
     {
       "year": 2024,
       "no": 32,
-      "subject": "cn",
-      "wangdao_chapter": "第1章 计算机网络体系结构",
-      "wangdao_section": "1.1 计算机网络概述",
+      "subject": "os",
+      "wangdao_chapter": "第2章 进程与线程",
+      "wangdao_section": "2.1 进程与线程简介",
       "type": "single_choice",
       "score": 2,
-      "topic": "三种交换方式与时延"
+      "canonical_topic": "进程/线程模型、状态与地址空间",
+      "topic": "线程模型与切换"
     },
     {
       "year": 2024,
       "no": 33,
       "subject": "cn",
-      "wangdao_chapter": "第5章 传输层",
-      "wangdao_section": "5.2 UDP",
+      "wangdao_chapter": "第1章 计算机网络体系结构",
+      "wangdao_section": "1.1 计算机网络概述",
       "type": "single_choice",
       "score": 2,
-      "topic": "UDP 协议与校验和"
+      "canonical_topic": "网络性能指标与分组交换时延",
+      "topic": "三种交换方式与时延"
     },
     {
       "year": 2024,
       "no": 34,
       "subject": "cn",
-      "wangdao_chapter": "第6章 应用层",
-      "wangdao_section": "6.5 万维网",
+      "wangdao_chapter": "第5章 传输层",
+      "wangdao_section": "5.2 UDP",
       "type": "single_choice",
       "score": 2,
-      "topic": "HTTP 与万维网"
+      "canonical_topic": "UDP 与传输层端口复用",
+      "topic": "UDP 协议与校验和"
     },
     {
       "year": 2024,
       "no": 35,
       "subject": "cn",
-      "wangdao_chapter": "第2章 物理层",
-      "wangdao_section": "2.1 通信基础",
+      "wangdao_chapter": "第6章 应用层",
+      "wangdao_section": "6.5 万维网",
       "type": "single_choice",
       "score": 2,
-      "topic": "基带编码与调制"
+      "canonical_topic": "应用层协议（DNS/HTTP/FTP/邮件）",
+      "topic": "HTTP 与万维网"
     },
     {
       "year": 2024,
       "no": 36,
       "subject": "cn",
-      "wangdao_chapter": "第3章 数据链路层",
-      "wangdao_section": "3.4 流量控制与可靠传输机制",
+      "wangdao_chapter": "第2章 物理层",
+      "wangdao_section": "2.1 通信基础",
       "type": "single_choice",
       "score": 2,
-      "topic": "选择重传（SR）协议"
+      "canonical_topic": "物理层编码、信道容量与设备",
+      "topic": "基带编码与调制"
     },
     {
       "year": 2024,
       "no": 37,
       "subject": "cn",
       "wangdao_chapter": "第3章 数据链路层",
-      "wangdao_section": "3.6 局域网",
+      "wangdao_section": "3.4 流量控制与可靠传输机制",
       "type": "single_choice",
       "score": 2,
-      "topic": "802.11 无线局域网"
+      "canonical_topic": "ARQ 与滑动窗口流量控制",
+      "topic": "选择重传（SR）协议"
     },
     {
       "year": 2024,
       "no": 38,
       "subject": "cn",
-      "wangdao_chapter": "第5章 传输层",
-      "wangdao_section": "5.3 TCP",
+      "wangdao_chapter": "第3章 数据链路层",
+      "wangdao_section": "3.6 局域网",
       "type": "single_choice",
       "score": 2,
-      "topic": "TCP 连接管理"
+      "canonical_topic": "MAC 协议与局域网（以太网/802.11）",
+      "topic": "802.11 无线局域网"
     },
     {
       "year": 2024,
       "no": 39,
       "subject": "cn",
-      "wangdao_chapter": "第4章 网络层",
-      "wangdao_section": "4.2 IPv4",
+      "wangdao_chapter": "第5章 传输层",
+      "wangdao_section": "5.3 TCP",
       "type": "single_choice",
       "score": 2,
-      "topic": "ARP 地址解析"
+      "canonical_topic": "TCP 连接、可靠传输与拥塞控制",
+      "topic": "TCP 连接管理"
     },
     {
       "year": 2024,
       "no": 40,
-      "subject": "ds",
-      "wangdao_chapter": "第7章 查找",
-      "wangdao_section": "7.5 散列（Hash）表",
-      "type": "comp",
-      "score": 13,
-      "topic": "散列表线性探测与 ASL",
-      "pattern": "按给定散列函数与线性探测法构造表，计算查找成功/失败的平均查找长度。"
+      "subject": "cn",
+      "wangdao_chapter": "第4章 网络层",
+      "wangdao_section": "4.2 IPv4",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "IPv4/CIDR/分片/NAT 与辅助协议",
+      "topic": "ARP 地址解析"
     },
     {
       "year": 2024,
@@ -3375,20 +3682,22 @@
       "wangdao_chapter": "第6章 图",
       "wangdao_section": "6.4 图的应用",
       "type": "comp",
-      "score": 10,
+      "score": 13,
+      "canonical_topic": "图论：MST/最短路/拓扑/AOE",
       "topic": "有向图拓扑排序唯一性",
       "pattern": "判断 AOV 网是否存在拓扑序列及拓扑序列是否唯一，给出入度队列实现思想。"
     },
     {
       "year": 2024,
       "no": 42,
-      "subject": "co",
-      "wangdao_chapter": "第4章 指令系统",
-      "wangdao_section": "4.3 程序的机器级代码表示",
+      "subject": "ds",
+      "wangdao_chapter": "第7章 查找",
+      "wangdao_section": "7.5 散列（Hash）表",
       "type": "comp",
-      "score": 14,
-      "topic": "RISC 指令编码与执行",
-      "pattern": "解析 32 位定长 add/slli/lw 编码字段，追踪移位、符号扩展与访存有效地址。"
+      "score": 10,
+      "canonical_topic": "散列表与冲突处理",
+      "topic": "散列表线性探测与 ASL",
+      "pattern": "按给定散列函数与线性探测法构造表，计算查找成功/失败的平均查找长度。"
     },
     {
       "year": 2024,
@@ -3397,40 +3706,56 @@
       "wangdao_chapter": "第4章 指令系统",
       "wangdao_section": "4.3 程序的机器级代码表示",
       "type": "comp",
-      "score": 9,
+      "score": 13,
+      "canonical_topic": "机器级代码与过程调用",
+      "topic": "RISC 指令编码与执行",
+      "pattern": "解析 32 位定长 add/slli/lw 编码字段，追踪移位、符号扩展与访存有效地址。"
+    },
+    {
+      "year": 2024,
+      "no": 44,
+      "subject": "co",
+      "wangdao_chapter": "第4章 指令系统",
+      "wangdao_section": "4.3 程序的机器级代码表示",
+      "type": "comp",
+      "score": 10,
+      "canonical_topic": "机器级代码与过程调用",
       "topic": "机器级代码与数组运算",
       "pattern": "衔接前题指令集，推导循环控制、偏移量更新、标志位与溢出/边界处理。"
     },
     {
       "year": 2024,
-      "no": 44,
+      "no": 45,
       "subject": "os",
       "wangdao_chapter": "第3章 内存管理",
       "wangdao_section": "3.2 虚拟内存管理",
       "type": "comp",
-      "score": 8,
+      "score": 7,
+      "canonical_topic": "虚拟内存、置换算法与 COW",
       "topic": "大页表项与页式虚存",
       "pattern": "结合 4MB 大页单级页表计算虚实地址转换、页表项权限检查与物理地址拼接。"
     },
     {
       "year": 2024,
-      "no": 45,
+      "no": 46,
       "subject": "os",
       "wangdao_chapter": "第2章 进程与线程",
       "wangdao_section": "2.3 同步与互斥",
       "type": "comp",
-      "score": 7,
+      "score": 8,
+      "canonical_topic": "进程同步互斥与 PV 设计",
       "topic": "多操作协作同步 PV",
       "pattern": "围绕单缓冲区读写与转发三类并发操作，用最少信号量保证先写后读再覆盖。"
     },
     {
       "year": 2024,
-      "no": 46,
+      "no": 47,
       "subject": "cn",
       "wangdao_chapter": "第4章 网络层",
       "wangdao_section": "4.4 路由算法与路由协议",
       "type": "comp",
       "score": 9,
+      "canonical_topic": "路由算法与协议（RIP/OSPF/BGP）",
       "topic": "AS 间路由协议 RIP/OSPF/BGP",
       "pattern": "分析多自治系统拓扑下距离向量/链路状态/路径向量协议的报文交换与收敛过程。"
     },
@@ -3442,6 +3767,7 @@
       "wangdao_section": "1.2 算法和算法评价",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "算法时空复杂度分析",
       "topic": "时间复杂度分析"
     },
     {
@@ -3452,6 +3778,7 @@
       "wangdao_section": "3.3 栈和队列的应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "栈与表达式/出栈序列",
       "topic": "栈与括号匹配"
     },
     {
@@ -3462,6 +3789,7 @@
       "wangdao_section": "5.4 树、森林",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "树/森林转换与并查集",
       "topic": "树、森林与二叉树转换"
     },
     {
@@ -3472,6 +3800,7 @@
       "wangdao_section": "8.6 各种内部排序算法的比较及应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "内部排序与堆应用",
       "topic": "内部排序算法综合比较"
     },
     {
@@ -3482,6 +3811,7 @@
       "wangdao_section": "5.5 树与二叉树的应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "哈夫曼树与前缀编码",
       "topic": "哈夫曼树与前缀编码"
     },
     {
@@ -3492,6 +3822,7 @@
       "wangdao_section": "8.6 各种内部排序算法的比较及应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "内部排序与堆应用",
       "topic": "内部排序算法综合比较"
     },
     {
@@ -3502,6 +3833,7 @@
       "wangdao_section": "7.5 散列（Hash）表",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "散列表与冲突处理",
       "topic": "散列表与冲突处理"
     },
     {
@@ -3512,6 +3844,7 @@
       "wangdao_section": "7.4 B 树 和 B+树",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "B 树与 B+ 树",
       "topic": "B 树定义与插入删除"
     },
     {
@@ -3522,6 +3855,7 @@
       "wangdao_section": "7.2 顺序查找和折半查找",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "顺序/折半/分块查找",
       "topic": "分块查找"
     },
     {
@@ -3532,6 +3866,7 @@
       "wangdao_section": "5.2 二叉树的概念",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "二叉树遍历、线索与性质",
       "topic": "二叉树存储结构"
     },
     {
@@ -3542,6 +3877,7 @@
       "wangdao_section": "6.4 图的应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "图论：MST/最短路/拓扑/AOE",
       "topic": "图的应用"
     },
     {
@@ -3552,6 +3888,7 @@
       "wangdao_section": "4.4 CISC 和 RISC 的基本概念",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "指令格式、编码与寻址方式",
       "topic": "CISC 与 RISC 对比"
     },
     {
@@ -3562,6 +3899,7 @@
       "wangdao_section": "4.1 指令系统",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "指令格式、编码与寻址方式",
       "topic": "指令格式与扩展操作码"
     },
     {
@@ -3572,6 +3910,7 @@
       "wangdao_section": "6.1 总线概述",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "总线指标、仲裁与定时",
       "topic": "总线带宽与猝发传输"
     },
     {
@@ -3582,6 +3921,7 @@
       "wangdao_section": "5.6 指令流水线",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "指令流水线、冒险与多核",
       "topic": "流水线性能指标"
     },
     {
@@ -3592,6 +3932,7 @@
       "wangdao_section": "5.6 指令流水线",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "指令流水线、冒险与多核",
       "topic": "指令流水线与冒险"
     },
     {
@@ -3602,6 +3943,7 @@
       "wangdao_section": "2.1 数制与编码",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "定点数编码、字节序与校验",
       "topic": "定点数编码与数据表示"
     },
     {
@@ -3612,6 +3954,7 @@
       "wangdao_section": "2.2 运算方法和运算电路",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "定点运算电路与标志位",
       "topic": "加减法溢出与标志位"
     },
     {
@@ -3622,6 +3965,7 @@
       "wangdao_section": "2.3 浮点数的表示与运算",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "IEEE 754 浮点数表示与运算",
       "topic": "IEEE 754 浮点数表示与运算"
     },
     {
@@ -3632,6 +3976,7 @@
       "wangdao_section": "2.3 浮点数的表示与运算",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "IEEE 754 浮点数表示与运算",
       "topic": "IEEE 754 浮点数表示与运算"
     },
     {
@@ -3642,6 +3987,7 @@
       "wangdao_section": "7.3 I/O 方式",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "I/O 接口与控制方式（查询/中断/DMA）",
       "topic": "DMA I/O 方式"
     },
     {
@@ -3652,6 +3998,7 @@
       "wangdao_section": "7.3 I/O 方式",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "I/O 接口与控制方式（查询/中断/DMA）",
       "topic": "中断 I/O 与多重中断"
     },
     {
@@ -3662,6 +4009,7 @@
       "wangdao_section": "4.3 文件系统",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "文件物理结构（inode/FAT）与空闲管理",
       "topic": "文件物理结构与空闲管理"
     },
     {
@@ -3672,6 +4020,7 @@
       "wangdao_section": "1.6 虚拟机",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "OS 运行环境、双态与内核结构",
       "topic": "虚拟机概念"
     },
     {
@@ -3682,6 +4031,7 @@
       "wangdao_section": "5.3 磁盘和固态硬盘",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "磁盘调度、MBR 与 SSD 管理",
       "topic": "SSD 与磨损均衡"
     },
     {
@@ -3692,6 +4042,7 @@
       "wangdao_section": "2.2 CPU 调度",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "CPU 与实时调度算法",
       "topic": "CPU 调度算法与指标"
     },
     {
@@ -3702,6 +4053,7 @@
       "wangdao_section": "2.2 CPU 调度",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "CPU 与实时调度算法",
       "topic": "CPU 调度算法与指标"
     },
     {
@@ -3712,6 +4064,7 @@
       "wangdao_section": "3.2 虚拟内存管理",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "虚拟内存、置换算法与 COW",
       "topic": "页面置换算法与缺页率"
     },
     {
@@ -3722,6 +4075,7 @@
       "wangdao_section": "3.2 虚拟内存管理",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "虚拟内存、置换算法与 COW",
       "topic": "虚拟内存与页面置换"
     },
     {
@@ -3732,6 +4086,7 @@
       "wangdao_section": "3.2 虚拟内存管理",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "虚拟内存、置换算法与 COW",
       "topic": "虚拟内存与页面置换"
     },
     {
@@ -3742,6 +4097,7 @@
       "wangdao_section": "4.2 目录与文件",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "文件目录、共享与保护",
       "topic": "打开文件表与访问控制"
     },
     {
@@ -3752,6 +4108,7 @@
       "wangdao_section": "4.2 目录与文件",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "文件目录、共享与保护",
       "topic": "目录结构与索引节点"
     },
     {
@@ -3762,6 +4119,7 @@
       "wangdao_section": "3.3 差错控制",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "组帧、差错控制与广域网 PPP",
       "topic": "差错控制（CRC/海明）"
     },
     {
@@ -3772,6 +4130,7 @@
       "wangdao_section": "6.4 电子邮件",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "应用层协议（DNS/HTTP/FTP/邮件）",
       "topic": "电子邮件（SMTP/POP3/IMAP）"
     },
     {
@@ -3782,6 +4141,7 @@
       "wangdao_section": "1.1 计算机网络概述",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "网络性能指标与分组交换时延",
       "topic": "三种交换方式与时延"
     },
     {
@@ -3792,6 +4152,7 @@
       "wangdao_section": "5.2 UDP",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "UDP 与传输层端口复用",
       "topic": "UDP 协议与校验和"
     },
     {
@@ -3802,6 +4163,7 @@
       "wangdao_section": "3.6 局域网",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "交换机自学习与 VLAN",
       "topic": "局域网（以太网/802.11/VLAN）"
     },
     {
@@ -3812,6 +4174,7 @@
       "wangdao_section": "5.3 TCP",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "TCP 连接、可靠传输与拥塞控制",
       "topic": "TCP 拥塞控制"
     },
     {
@@ -3822,6 +4185,7 @@
       "wangdao_section": "5.3 TCP",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "TCP 连接、可靠传输与拥塞控制",
       "topic": "TCP 首部、连接与拥塞控制"
     },
     {
@@ -3832,6 +4196,7 @@
       "wangdao_section": "4.2 IPv4",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "IPv4/CIDR/分片/NAT 与辅助协议",
       "topic": "DHCP 动态地址配置"
     },
     {
@@ -3842,6 +4207,7 @@
       "wangdao_section": "6.4 图的应用",
       "type": "comp",
       "score": 13,
+      "canonical_topic": "图论：MST/最短路/拓扑/AOE",
       "topic": "AOE 网关键路径与工期",
       "pattern": "求工程最短工期、各事件最早/最迟时间、关键活动与压缩工期方案。"
     },
@@ -3853,6 +4219,7 @@
       "wangdao_section": "2.2 线性表的顺序表示",
       "type": "comp",
       "score": 10,
+      "canonical_topic": "线性表与双指针/数组算法",
       "topic": "数组后缀极值乘积",
       "pattern": "维护右侧后缀最大值与最小值，在 O(n) 时间内求每个元素与后续元素的最大乘积。"
     },
@@ -3864,6 +4231,7 @@
       "wangdao_section": "3.6 虚拟存储器",
       "type": "comp",
       "score": 14,
+      "canonical_topic": "虚拟存储器与 TLB 联查",
       "topic": "Cache 缺失率与 AMAT",
       "pattern": "针对 8 路组相联数据 Cache 与数组访存代码，划分地址并计算命中率与平均访存时间。"
     },
@@ -3875,6 +4243,7 @@
       "wangdao_section": "4.3 程序的机器级代码表示",
       "type": "comp",
       "score": 9,
+      "canonical_topic": "机器级代码与过程调用",
       "topic": "机器级代码与补码除法",
       "pattern": "结合汇编与补码恢复/加减交替除法器结构图，推导寄存器变化、符号扩展与异常判定。"
     },
@@ -3886,6 +4255,7 @@
       "wangdao_section": "2.1 进程与线程简介",
       "type": "comp",
       "score": 8,
+      "canonical_topic": "进程/线程模型、状态与地址空间",
       "topic": "进程地址空间与动态内存",
       "pattern": "定位全局变量、局部变量、malloc 堆块、常量与代码段所属虚拟内存区段及增长方向。"
     },
@@ -3897,6 +4267,7 @@
       "wangdao_section": "2.3 同步与互斥",
       "type": "comp",
       "score": 7,
+      "canonical_topic": "进程同步互斥与 PV 设计",
       "topic": "限量工具协作植树 PV",
       "pattern": "三角色多阶段依赖叠加铁锹/水桶单资源互斥与坑位上限，设计无死锁 PV 同步。"
     },
@@ -3908,8 +4279,533 @@
       "wangdao_section": "4.2 IPv4",
       "type": "comp",
       "score": 9,
+      "canonical_topic": "IPv4/CIDR/分片/NAT 与辅助协议",
       "topic": "广域卫星链路 IP 与路由",
       "pattern": "结合低带宽高时延卫星链路配置子网、路由表、MTU/RTT 及协议传输效率分析。"
+    },
+    {
+      "year": 2026,
+      "no": 1,
+      "subject": "ds",
+      "wangdao_chapter": "第2章 线性表",
+      "wangdao_section": "2.2 线性表的顺序表示",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "线性表与双指针/数组算法",
+      "topic": "顺序表头尾插删移动开销"
+    },
+    {
+      "year": 2026,
+      "no": 2,
+      "subject": "ds",
+      "wangdao_chapter": "第2章 线性表",
+      "wangdao_section": "2.3 线性表的链式表示",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "链表操作与原地重排",
+      "topic": "双向链表指针重连改写"
+    },
+    {
+      "year": 2026,
+      "no": 3,
+      "subject": "ds",
+      "wangdao_chapter": "第5章 树与二叉树",
+      "wangdao_section": "5.3 二叉树的遍历和线索二叉树",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "二叉树遍历、线索与性质",
+      "topic": "中序+层序还原后序遍历"
+    },
+    {
+      "year": 2026,
+      "no": 4,
+      "subject": "ds",
+      "wangdao_chapter": "第5章 树与二叉树",
+      "wangdao_section": "5.4 树、森林",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "树/森林转换与并查集",
+      "topic": "森林转二叉树最小高度"
+    },
+    {
+      "year": 2026,
+      "no": 5,
+      "subject": "ds",
+      "wangdao_chapter": "第5章 树与二叉树",
+      "wangdao_section": "5.5 树与二叉树的应用",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "哈夫曼树与前缀编码",
+      "topic": "哈夫曼树构造与同层叶结点"
+    },
+    {
+      "year": 2026,
+      "no": 6,
+      "subject": "ds",
+      "wangdao_chapter": "第6章 图",
+      "wangdao_section": "6.2 图的存储及基本操作",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "图存储、遍历与基本应用",
+      "topic": "邻接表求有向图顶点入度复杂度"
+    },
+    {
+      "year": 2026,
+      "no": 7,
+      "subject": "ds",
+      "wangdao_chapter": "第6章 图",
+      "wangdao_section": "6.3 图的遍历",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "图存储、遍历与基本应用",
+      "topic": "有向图路径字符串与环判定"
+    },
+    {
+      "year": 2026,
+      "no": 8,
+      "subject": "ds",
+      "wangdao_chapter": "第7章 查找",
+      "wangdao_section": "7.3 树形查找",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "树形查找（BST/AVL/RBT）",
+      "topic": "AVL 树左右子树结点数差极值"
+    },
+    {
+      "year": 2026,
+      "no": 9,
+      "subject": "ds",
+      "wangdao_chapter": "第8章 排序",
+      "wangdao_section": "8.2 插入排序",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "内部排序与堆应用",
+      "topic": "直接插入排序比较次数对比"
+    },
+    {
+      "year": 2026,
+      "no": 10,
+      "subject": "ds",
+      "wangdao_chapter": "第8章 排序",
+      "wangdao_section": "8.5 归并排序、基数排序和计数排序",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "内部排序与堆应用",
+      "topic": "多关键字排序与算法稳定性"
+    },
+    {
+      "year": 2026,
+      "no": 11,
+      "subject": "ds",
+      "wangdao_chapter": "第8章 排序",
+      "wangdao_section": "8.7 外部排序",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "外部排序与败者树",
+      "topic": "k 路归并趟数与内存约束"
+    },
+    {
+      "year": 2026,
+      "no": 12,
+      "subject": "co",
+      "wangdao_chapter": "第1章 计算机系统概述",
+      "wangdao_section": "1.2 计算机系统层次结构",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "系统层次、ISA 与性能指标",
+      "topic": "系统层次与 ISA/微架构关系"
+    },
+    {
+      "year": 2026,
+      "no": 13,
+      "subject": "co",
+      "wangdao_chapter": "第2章 数据的表示和运算",
+      "wangdao_section": "2.2 运算方法和运算电路",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "定点运算电路与标志位",
+      "topic": "定点数算术右移与左移"
+    },
+    {
+      "year": 2026,
+      "no": 14,
+      "subject": "co",
+      "wangdao_chapter": "第2章 数据的表示和运算",
+      "wangdao_section": "2.3 浮点数的表示与运算",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "IEEE 754 浮点数表示与运算",
+      "topic": "IEEE 754 就近偶舍入转十六进制"
+    },
+    {
+      "year": 2026,
+      "no": 15,
+      "subject": "co",
+      "wangdao_chapter": "第3章 存储系统",
+      "wangdao_section": "3.2 主存储器",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "主存芯片、交叉编址与扩展",
+      "topic": "8 路低位交叉编址同芯片判断"
+    },
+    {
+      "year": 2026,
+      "no": 16,
+      "subject": "co",
+      "wangdao_chapter": "第1章 计算机系统概述",
+      "wangdao_section": "1.2 计算机系统层次结构",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "系统层次、ISA 与性能指标",
+      "topic": "ISA 与微架构流水技术边界"
+    },
+    {
+      "year": 2026,
+      "no": 17,
+      "subject": "co",
+      "wangdao_chapter": "第4章 指令系统",
+      "wangdao_section": "4.2 寻址方式",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "指令格式、编码与寻址方式",
+      "topic": "跳转/调用/陷阱/返回下条顺序"
+    },
+    {
+      "year": 2026,
+      "no": 18,
+      "subject": "co",
+      "wangdao_chapter": "第3章 存储系统",
+      "wangdao_section": "3.5 高速缓冲存储器",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "Cache 映射、替换与缺失率",
+      "topic": "4 路组相联 Cache 组号计算"
+    },
+    {
+      "year": 2026,
+      "no": 19,
+      "subject": "co",
+      "wangdao_chapter": "第3章 存储系统",
+      "wangdao_section": "3.6 虚拟存储器",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "虚拟存储器与 TLB 联查",
+      "topic": "TLB 组相联与页表同步合法性"
+    },
+    {
+      "year": 2026,
+      "no": 20,
+      "subject": "co",
+      "wangdao_chapter": "第5章 中央处理器",
+      "wangdao_section": "5.3 数据通路的功能和基本结构",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "CPU 数据通路与控制器",
+      "topic": "单/多周期/流水数据通路 CPI"
+    },
+    {
+      "year": 2026,
+      "no": 21,
+      "subject": "co",
+      "wangdao_chapter": "第5章 中央处理器",
+      "wangdao_section": "5.5 异常和中断机制",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "异常与中断机制",
+      "topic": "特权指令与系统调用指令辨析"
+    },
+    {
+      "year": 2026,
+      "no": 22,
+      "subject": "co",
+      "wangdao_chapter": "第7章 输入、输出系统",
+      "wangdao_section": "7.3 I/O 方式",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "I/O 接口与控制方式（查询/中断/DMA）",
+      "topic": "中断响应软硬件分工"
+    },
+    {
+      "year": 2026,
+      "no": 23,
+      "subject": "os",
+      "wangdao_chapter": "第1章 计算机系统概述",
+      "wangdao_section": "1.3 操作系统的运行环境",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "OS 运行环境、双态与内核结构",
+      "topic": "用户态与内核态程序区分"
+    },
+    {
+      "year": 2026,
+      "no": 24,
+      "subject": "os",
+      "wangdao_chapter": "第1章 计算机系统概述",
+      "wangdao_section": "1.3 操作系统的运行环境",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "OS 运行环境、双态与内核结构",
+      "topic": "虚存地址翻译与异常软硬分工"
+    },
+    {
+      "year": 2026,
+      "no": 25,
+      "subject": "os",
+      "wangdao_chapter": "第2章 进程与线程",
+      "wangdao_section": "2.1 进程与线程简介",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "进程/线程模型、状态与地址空间",
+      "topic": "用户级/内核级线程与共享空间"
+    },
+    {
+      "year": 2026,
+      "no": 26,
+      "subject": "os",
+      "wangdao_chapter": "第2章 进程与线程",
+      "wangdao_section": "2.3 同步与互斥",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "进程同步互斥与 PV 设计",
+      "topic": "信号量负值与阻塞/临界区人数"
+    },
+    {
+      "year": 2026,
+      "no": 27,
+      "subject": "os",
+      "wangdao_chapter": "第2章 进程与线程",
+      "wangdao_section": "2.3 同步与互斥",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "进程同步互斥与 PV 设计",
+      "topic": "Bernstein 并发读写无冲突条件"
+    },
+    {
+      "year": 2026,
+      "no": 28,
+      "subject": "os",
+      "wangdao_chapter": "第3章 内存管理",
+      "wangdao_section": "3.1 内存管理概念",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "页式/段式管理与多级页表",
+      "topic": "三级页表末级页表最大页框数"
+    },
+    {
+      "year": 2026,
+      "no": 29,
+      "subject": "os",
+      "wangdao_chapter": "第3章 内存管理",
+      "wangdao_section": "3.2 虚拟内存管理",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "虚拟内存、置换算法与 COW",
+      "topic": "降低平均访存时间的虚存技术"
+    },
+    {
+      "year": 2026,
+      "no": 30,
+      "subject": "os",
+      "wangdao_chapter": "第3章 内存管理",
+      "wangdao_section": "3.1 内存管理概念",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "页式/段式管理与多级页表",
+      "topic": "双进程共享物理页映射特征"
+    },
+    {
+      "year": 2026,
+      "no": 31,
+      "subject": "os",
+      "wangdao_chapter": "第5章 输入、输出管理",
+      "wangdao_section": "5.2 设备独立性软件",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "I/O 软件、驱动与缓冲管理",
+      "topic": "块/字符设备驱动程序差异"
+    },
+    {
+      "year": 2026,
+      "no": 32,
+      "subject": "os",
+      "wangdao_chapter": "第5章 输入、输出管理",
+      "wangdao_section": "5.1 I/O 管理概述",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "I/O 软件、驱动与缓冲管理",
+      "topic": "外设中断处理程序职责范围"
+    },
+    {
+      "year": 2026,
+      "no": 33,
+      "subject": "cn",
+      "wangdao_chapter": "第1章 计算机网络体系结构",
+      "wangdao_section": "1.2 计算机网络体系结构与参考模型",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "网络体系结构与参考模型",
+      "topic": "分层体系结构优势与效率权衡"
+    },
+    {
+      "year": 2026,
+      "no": 34,
+      "subject": "cn",
+      "wangdao_chapter": "第2章 物理层",
+      "wangdao_section": "2.1 通信基础",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "物理层编码、信道容量与设备",
+      "topic": "香农极限速率与最短发送时延"
+    },
+    {
+      "year": 2026,
+      "no": 35,
+      "subject": "cn",
+      "wangdao_chapter": "第3章 数据链路层",
+      "wangdao_section": "3.5 介质访问控制",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "MAC 协议与局域网（以太网/802.11）",
+      "topic": "802.11 CSMA/CA 帧传输耗时"
+    },
+    {
+      "year": 2026,
+      "no": 36,
+      "subject": "cn",
+      "wangdao_chapter": "第3章 数据链路层",
+      "wangdao_section": "3.6 局域网",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "交换机自学习与 VLAN",
+      "topic": "VLAN 隔离广播域与帧接收判定"
+    },
+    {
+      "year": 2026,
+      "no": 37,
+      "subject": "cn",
+      "wangdao_chapter": "第4章 网络层",
+      "wangdao_section": "4.4 路由算法与路由协议",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "路由算法与协议（RIP/OSPF/BGP）",
+      "topic": "链路断开后 OSPF 重算与聚合"
+    },
+    {
+      "year": 2026,
+      "no": 38,
+      "subject": "cn",
+      "wangdao_chapter": "第4章 网络层",
+      "wangdao_section": "4.4 路由算法与路由协议",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "路由算法与协议（RIP/OSPF/BGP）",
+      "topic": "OSPF 划分区域（Area）特性"
+    },
+    {
+      "year": 2026,
+      "no": 39,
+      "subject": "cn",
+      "wangdao_chapter": "第4章 网络层",
+      "wangdao_section": "4.2 IPv4",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "IPv4/CIDR/分片/NAT 与辅助协议",
+      "topic": "CIDR 等分子网与归属子网计算"
+    },
+    {
+      "year": 2026,
+      "no": 40,
+      "subject": "cn",
+      "wangdao_chapter": "第6章 应用层",
+      "wangdao_section": "6.5 万维网",
+      "type": "single_choice",
+      "score": 2,
+      "canonical_topic": "应用层协议（DNS/HTTP/FTP/邮件）",
+      "topic": "HTTP Cookie 典型用途辨析"
+    },
+    {
+      "year": 2026,
+      "no": 41,
+      "subject": "ds",
+      "wangdao_chapter": "第7章 查找",
+      "wangdao_section": "7.3 树形查找",
+      "type": "comp",
+      "score": 13,
+      "canonical_topic": "树形查找（BST/AVL/RBT）",
+      "topic": "BST 差值绝对值最小结点",
+      "pattern": "利用二叉搜索树有序性定向搜索或剪枝中序遍历，找出与目标值最接近的全部结点。"
+    },
+    {
+      "year": 2026,
+      "no": 42,
+      "subject": "ds",
+      "wangdao_chapter": "第3章 栈、队列和数组",
+      "wangdao_section": "3.1 栈",
+      "type": "comp",
+      "score": 10,
+      "canonical_topic": "栈与表达式/出栈序列",
+      "topic": "合法出栈序列与卡特兰递推",
+      "pattern": "判定给定序列合法性、总结禁用三元逆序模式，并推导首出栈为 1/2 时的卡特兰递推。"
+    },
+    {
+      "year": 2026,
+      "no": 43,
+      "subject": "co",
+      "wangdao_chapter": "第4章 指令系统",
+      "wangdao_section": "4.1 指令系统",
+      "type": "comp",
+      "score": 10,
+      "canonical_topic": "指令格式、编码与寻址方式",
+      "topic": "16 位定长指令编码与编程",
+      "pattern": "解析 R/I/M 三型位字段与操作码复用边界，补全算术表达式对应的四条机器指令。"
+    },
+    {
+      "year": 2026,
+      "no": 44,
+      "subject": "co",
+      "wangdao_chapter": "第5章 中央处理器",
+      "wangdao_section": "5.3 数据通路的功能和基本结构",
+      "type": "comp",
+      "score": 13,
+      "canonical_topic": "CPU 数据通路与控制器",
+      "topic": "单周期/多周期数据通路控制信号",
+      "pattern": "结合 16 位数据通路图识别多路选择器、扩展位宽，并写出取指与左移执行周期控制信号。"
+    },
+    {
+      "year": 2026,
+      "no": 45,
+      "subject": "os",
+      "wangdao_chapter": "第2章 进程与线程",
+      "wangdao_section": "2.2 CPU调度",
+      "type": "comp",
+      "score": 7,
+      "canonical_topic": "CPU 与实时调度算法",
+      "topic": "抢占优先级+时间片轮转调度",
+      "pattern": "在离散时钟中断粒度下追踪降优先级抢占调度，统计中断次数、调度次数与首次上 CPU 时刻。"
+    },
+    {
+      "year": 2026,
+      "no": 46,
+      "subject": "os",
+      "wangdao_chapter": "第4章 文件管理",
+      "wangdao_section": "4.3 文件系统",
+      "type": "comp",
+      "score": 8,
+      "canonical_topic": "文件物理结构（inode/FAT）与空闲管理",
+      "topic": "混合索引 inode 与目录删除",
+      "pattern": "定位 inode 所在盘块、计算字节偏移访盘次数与最大文件数，并列出删目录的元数据操作。"
+    },
+    {
+      "year": 2026,
+      "no": 47,
+      "subject": "cn",
+      "wangdao_chapter": "第5章 传输层",
+      "wangdao_section": "5.3 TCP",
+      "type": "comp",
+      "score": 9,
+      "canonical_topic": "TCP 连接、可靠传输与拥塞控制",
+      "topic": "TCP 握手挥手/窗口/时延",
+      "pattern": "围绕算力平台上传文件场景核算三次握手确认号、受限于 rwnd 的发送窗、四次挥手末段字段及总时间。"
     },
     {
       "year": 2027,
@@ -3919,6 +4815,7 @@
       "wangdao_section": "2.2 线性表的顺序表示",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "线性表与双指针/数组算法",
       "topic": "顺序表与链式存储插删开销"
     },
     {
@@ -3929,6 +4826,7 @@
       "wangdao_section": "3.1 栈",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "栈与表达式/出栈序列",
       "topic": "受限出栈状态机模拟"
     },
     {
@@ -3939,6 +4837,7 @@
       "wangdao_section": "5.3 二叉树的遍历和线索二叉树",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "二叉树遍历、线索与性质",
       "topic": "二叉树先序序列与祖先约束"
     },
     {
@@ -3949,6 +4848,7 @@
       "wangdao_section": "6.4 图的应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "图论：MST/最短路/拓扑/AOE",
       "topic": "Dijkstra 最短路径与前驱追踪"
     },
     {
@@ -3959,6 +4859,7 @@
       "wangdao_section": "5.4 树、森林",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "树/森林转换与并查集",
       "topic": "树/森林与二叉树转换及卡特兰数"
     },
     {
@@ -3969,6 +4870,7 @@
       "wangdao_section": "8.4 选择排序",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "内部排序与堆应用",
       "topic": "堆插入上浮最坏比较次数"
     },
     {
@@ -3979,6 +4881,7 @@
       "wangdao_section": "7.2 顺序查找和折半查找",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "顺序/折半/分块查找",
       "topic": "折半查找判定树合法性"
     },
     {
@@ -3989,6 +4892,7 @@
       "wangdao_section": "7.3 树形查找",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "树形查找（BST/AVL/RBT）",
       "topic": "AVL 树删除后 RL 双旋"
     },
     {
@@ -3999,6 +4903,7 @@
       "wangdao_section": "7.3 树形查找",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "树形查找（BST/AVL/RBT）",
       "topic": "红黑树红黑邻接约束"
     },
     {
@@ -4009,6 +4914,7 @@
       "wangdao_section": "8.6 各种内部排序算法的比较及应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "内部排序与堆应用",
       "topic": "稳定性视角下的重排算法选型"
     },
     {
@@ -4019,6 +4925,7 @@
       "wangdao_section": "8.6 各种内部排序算法的比较及应用",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "内部排序与堆应用",
       "topic": "内部排序最好/最坏复杂度"
     },
     {
@@ -4029,6 +4936,7 @@
       "wangdao_section": "1.2 计算机系统层次结构",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "系统层次、ISA 与性能指标",
       "topic": "C 构建四阶段与 ISA 边界"
     },
     {
@@ -4039,6 +4947,7 @@
       "wangdao_section": "1.3 计算机的性能指标",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "系统层次、ISA 与性能指标",
       "topic": "主频、CPI 与指令优化耗时"
     },
     {
@@ -4049,6 +4958,7 @@
       "wangdao_section": "2.1 数制与编码",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "定点数编码、字节序与校验",
       "topic": "无符号转有符号与小端字节序"
     },
     {
@@ -4059,6 +4969,7 @@
       "wangdao_section": "2.2 运算方法和运算电路",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "定点运算电路与标志位",
       "topic": "带符号减法与四标志位分工"
     },
     {
@@ -4069,6 +4980,7 @@
       "wangdao_section": "2.3 浮点数的表示与运算",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "IEEE 754 浮点数表示与运算",
       "topic": "IEEE 754 特殊值 NaN 识别"
     },
     {
@@ -4079,6 +4991,7 @@
       "wangdao_section": "3.2 主存储器",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "主存芯片、交叉编址与扩展",
       "topic": "多体交叉编址与非对齐访存"
     },
     {
@@ -4089,6 +5002,7 @@
       "wangdao_section": "4.2 寻址方式",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "指令格式、编码与寻址方式",
       "topic": "分支相对寻址立即数补码"
     },
     {
@@ -4099,6 +5013,7 @@
       "wangdao_section": "4.3 程序的机器级代码表示",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "机器级代码与过程调用",
       "topic": "过程调用压栈与返回 PC"
     },
     {
@@ -4109,6 +5024,7 @@
       "wangdao_section": "1.2 计算机系统层次结构",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "系统层次、ISA 与性能指标",
       "topic": "ISA 与微体系结构区分"
     },
     {
@@ -4119,6 +5035,7 @@
       "wangdao_section": "5.5 异常和中断机制",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "异常与中断机制",
       "topic": "整数除零异常规范设计"
     },
     {
@@ -4129,6 +5046,7 @@
       "wangdao_section": "5.6 指令流水线",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "指令流水线、冒险与多核",
       "topic": "五段转发流水线数据/控制冒险"
     },
     {
@@ -4139,6 +5057,7 @@
       "wangdao_section": "1.2 操作系统发展历程",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "OS 运行环境、双态与内核结构",
       "topic": "分时操作系统演进脉络"
     },
     {
@@ -4149,6 +5068,7 @@
       "wangdao_section": "1.3 操作系统的运行环境",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "OS 运行环境、双态与内核结构",
       "topic": "中断隐指令与 ISR 分工"
     },
     {
@@ -4159,6 +5079,7 @@
       "wangdao_section": "1.4 操作系统结构",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "OS 运行环境、双态与内核结构",
       "topic": "微内核 IPC 模式切换次数"
     },
     {
@@ -4169,6 +5090,7 @@
       "wangdao_section": "3.2 虚拟内存管理",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "虚拟内存、置换算法与 COW",
       "topic": "写时复制（COW）触发机制"
     },
     {
@@ -4179,6 +5101,7 @@
       "wangdao_section": "2.2 CPU调度",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "CPU 与实时调度算法",
       "topic": "周期实时调度切换开销上限"
     },
     {
@@ -4189,6 +5112,7 @@
       "wangdao_section": "2.1 进程与线程简介",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "进程/线程模型、状态与地址空间",
       "topic": "进程切换与线程切换寄存器差异"
     },
     {
@@ -4199,6 +5123,7 @@
       "wangdao_section": "3.2 虚拟内存管理",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "虚拟内存、置换算法与 COW",
       "topic": "页缓冲队列缩短缺页开销"
     },
     {
@@ -4209,6 +5134,7 @@
       "wangdao_section": "4.2 目录与文件",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "文件目录、共享与保护",
       "topic": "索引节点删文件安全时序"
     },
     {
@@ -4219,6 +5145,7 @@
       "wangdao_section": "4.3 文件系统",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "文件物理结构（inode/FAT）与空闲管理",
       "topic": "FAT32 表项位宽与最大簇数"
     },
     {
@@ -4229,6 +5156,7 @@
       "wangdao_section": "5.2 设备独立性软件",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "I/O 软件、驱动与缓冲管理",
       "topic": "异构协处理器驱动与系统调用"
     },
     {
@@ -4239,6 +5167,7 @@
       "wangdao_section": "1.2 计算机网络体系结构与参考模型",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "网络体系结构与参考模型",
       "topic": "TCP/IP 与 OSI 分层服务边界"
     },
     {
@@ -4249,6 +5178,7 @@
       "wangdao_section": "1.1 计算机网络概述",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "网络性能指标与分组交换时延",
       "topic": "卫星存储转发分组流水线时延"
     },
     {
@@ -4259,6 +5189,7 @@
       "wangdao_section": "3.6 局域网",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "MAC 协议与局域网（以太网/802.11）",
       "topic": "802.11 三地址帧与跨网段 ARP"
     },
     {
@@ -4269,6 +5200,7 @@
       "wangdao_section": "3.4 流量控制与可靠传输机制",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "ARQ 与滑动窗口流量控制",
       "topic": "选择重传（SR）旧帧重传与窗口"
     },
     {
@@ -4279,6 +5211,7 @@
       "wangdao_section": "3.8 数据链路层设备",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "交换机自学习与 VLAN",
       "topic": "交换机自学习过滤与集线器广播"
     },
     {
@@ -4289,6 +5222,7 @@
       "wangdao_section": "5.3 TCP",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "TCP 连接、可靠传输与拥塞控制",
       "topic": "TCP 三次握手与序号消耗规则"
     },
     {
@@ -4299,6 +5233,7 @@
       "wangdao_section": "5.3 TCP",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "TCP 连接、可靠传输与拥塞控制",
       "topic": "TCP 四次挥手确认号与 seq"
     },
     {
@@ -4309,6 +5244,7 @@
       "wangdao_section": "6.2 域名系统",
       "type": "single_choice",
       "score": 2,
+      "canonical_topic": "应用层协议（DNS/HTTP/FTP/邮件）",
       "topic": "DNS over UDP 与 TCP 时延对比"
     },
     {
@@ -4319,6 +5255,7 @@
       "wangdao_section": "2.2 线性表的顺序表示",
       "type": "comp",
       "score": 13,
+      "canonical_topic": "线性表与双指针/数组算法",
       "topic": "滑动窗口最小覆盖子串",
       "pattern": "使用双指针滑动窗口与定长频次数组求满足覆盖约束的最短区间，时间 O(n) 空间 O(1)。"
     },
@@ -4330,6 +5267,7 @@
       "wangdao_section": "6.4 图的应用",
       "type": "comp",
       "score": 10,
+      "canonical_topic": "图论：MST/最短路/拓扑/AOE",
       "topic": "上三角压缩矩阵与 Prim/DFS 树",
       "pattern": "结合对称压缩矩阵下标定位执行 Prim，并判断从哪一顶点 DFS 可重合最多最小生成树边。"
     },
@@ -4341,6 +5279,7 @@
       "wangdao_section": "3.6 虚拟存储器",
       "type": "comp",
       "score": 14,
+      "canonical_topic": "虚拟存储器与 TLB 联查",
       "topic": "TLB/Cache 联动替换与循环合并",
       "pattern": "联合分析虚实地址、4 路组相联冲突抖动、TLB 命中率与循环合并带来的缺失消除。"
     },
@@ -4352,6 +5291,7 @@
       "wangdao_section": "7.3 I/O 方式",
       "type": "comp",
       "score": 9,
+      "canonical_topic": "I/O 接口与控制方式（查询/中断/DMA）",
       "topic": "查询忙等与中断 I/O CPU 占比",
       "pattern": "对比程序查询轮询次数与中断方式下的 CPU 开销占比及额外现场保护成本。"
     },
@@ -4363,6 +5303,7 @@
       "wangdao_section": "3.2 虚拟内存管理",
       "type": "comp",
       "score": 8,
+      "canonical_topic": "虚拟内存、置换算法与 COW",
       "topic": "两级页表自映射与二维数组缺页",
       "pattern": "分析一级页表自映射复用二级页表区时的总占用、表项虚实地址反推与最少缺页数。"
     },
@@ -4374,6 +5315,7 @@
       "wangdao_section": "2.3 同步与互斥",
       "type": "comp",
       "score": 7,
+      "canonical_topic": "进程同步互斥与 PV 设计",
       "topic": "多线程售票原子互斥与终止同步",
       "pattern": "缩小临界区仅保护票数检查与扣减，并用信号量等待全部工作线程结束后输出汇总。"
     },
@@ -4385,6 +5327,7 @@
       "wangdao_section": "4.2 IPv4",
       "type": "comp",
       "score": 9,
+      "canonical_topic": "IPv4/CIDR/分片/NAT 与辅助协议",
       "topic": "CIDR 路由聚合/DHCP/NAT",
       "pattern": "利用最长前缀匹配压缩路由表，划分子网可用地址池并推断 NAT 转换后的源 IP。"
     }
