@@ -1,0 +1,4991 @@
+{
+  "schema_version": "1.0",
+  "note": "统计口径：2018–2025 + 2027 共 9 年（2026 年待补，未计入）。",
+  "subjects": {
+    "ds": [
+      {
+        "topic": "AOE 网关键路径与工期",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 13,
+        "years": [
+          2025
+        ],
+        "refs": [
+          "2025-Q41"
+        ],
+        "chapters": [
+          "第6章 图"
+        ],
+        "sections": [
+          "6.4 图的应用"
+        ]
+      },
+      {
+        "topic": "前缀编码与哈夫曼树",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 13,
+        "years": [
+          2020
+        ],
+        "refs": [
+          "2020-Q41"
+        ],
+        "chapters": [
+          "第5章 树与二叉树"
+        ],
+        "sections": [
+          "5.5 树与二叉树的应用"
+        ]
+      },
+      {
+        "topic": "循环链式队列设计",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 13,
+        "years": [
+          2019
+        ],
+        "refs": [
+          "2019-Q41"
+        ],
+        "chapters": [
+          "第3章 栈、队列和数组"
+        ],
+        "sections": [
+          "3.2 队列"
+        ]
+      },
+      {
+        "topic": "散列表线性探测与 ASL",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 13,
+        "years": [
+          2024
+        ],
+        "refs": [
+          "2024-Q40"
+        ],
+        "chapters": [
+          "第7章 查找"
+        ],
+        "sections": [
+          "7.5 散列（Hash）表"
+        ]
+      },
+      {
+        "topic": "最小生成树",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 13,
+        "years": [
+          2018
+        ],
+        "refs": [
+          "2018-Q41"
+        ],
+        "chapters": [
+          "第6章 图"
+        ],
+        "sections": [
+          "6.4 图的应用"
+        ]
+      },
+      {
+        "topic": "海量数据 Top-K 小根/大根堆",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 13,
+        "years": [
+          2022
+        ],
+        "refs": [
+          "2022-Q41"
+        ],
+        "chapters": [
+          "第8章 排序"
+        ],
+        "sections": [
+          "8.4 选择排序"
+        ]
+      },
+      {
+        "topic": "滑动窗口最小覆盖子串",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 13,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q41"
+        ],
+        "chapters": [
+          "第2章 线性表"
+        ],
+        "sections": [
+          "2.2 线性表的顺序表示"
+        ]
+      },
+      {
+        "topic": "置换-选择排序",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 13,
+        "years": [
+          2023
+        ],
+        "refs": [
+          "2023-Q41"
+        ],
+        "chapters": [
+          "第8章 排序"
+        ],
+        "sections": [
+          "8.7 外部排序"
+        ]
+      },
+      {
+        "topic": "计数排序分析与稳定性",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 13,
+        "years": [
+          2021
+        ],
+        "refs": [
+          "2021-Q42"
+        ],
+        "chapters": [
+          "第8章 排序"
+        ],
+        "sections": [
+          "8.5 归并排序、基数排序和计数排序"
+        ]
+      },
+      {
+        "topic": "B 树定义与插入删除",
+        "count": 6,
+        "choice_count": 6,
+        "comp_count": 0,
+        "total_score": 12,
+        "years": [
+          2018,
+          2020,
+          2021,
+          2022,
+          2023,
+          2025
+        ],
+        "refs": [
+          "2018-Q5",
+          "2020-Q5",
+          "2021-Q6",
+          "2022-Q7",
+          "2023-Q8",
+          "2025-Q8"
+        ],
+        "chapters": [
+          "第7章 查找"
+        ],
+        "sections": [
+          "7.4 B 树 和 B+树"
+        ]
+      },
+      {
+        "topic": "内部排序算法综合比较",
+        "count": 6,
+        "choice_count": 6,
+        "comp_count": 0,
+        "total_score": 12,
+        "years": [
+          2019,
+          2020,
+          2022,
+          2023,
+          2025
+        ],
+        "refs": [
+          "2019-Q6",
+          "2020-Q4",
+          "2022-Q4",
+          "2023-Q4",
+          "2025-Q4",
+          "2025-Q6"
+        ],
+        "chapters": [
+          "第8章 排序"
+        ],
+        "sections": [
+          "8.6 各种内部排序算法的比较及应用"
+        ]
+      },
+      {
+        "topic": "哈夫曼树与前缀编码",
+        "count": 6,
+        "choice_count": 6,
+        "comp_count": 0,
+        "total_score": 12,
+        "years": [
+          2018,
+          2019,
+          2021,
+          2022,
+          2023,
+          2025
+        ],
+        "refs": [
+          "2018-Q3",
+          "2019-Q7",
+          "2021-Q4",
+          "2022-Q5",
+          "2023-Q5",
+          "2025-Q5"
+        ],
+        "chapters": [
+          "第5章 树与二叉树"
+        ],
+        "sections": [
+          "5.5 树与二叉树的应用"
+        ]
+      },
+      {
+        "topic": "散列表与冲突处理",
+        "count": 5,
+        "choice_count": 5,
+        "comp_count": 0,
+        "total_score": 10,
+        "years": [
+          2018,
+          2019,
+          2022,
+          2023,
+          2025
+        ],
+        "refs": [
+          "2018-Q6",
+          "2019-Q8",
+          "2022-Q6",
+          "2023-Q6",
+          "2025-Q7"
+        ],
+        "chapters": [
+          "第7章 查找"
+        ],
+        "sections": [
+          "7.5 散列（Hash）表"
+        ]
+      },
+      {
+        "topic": "三指针有序数组最小距离",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 10,
+        "years": [
+          2020
+        ],
+        "refs": [
+          "2020-Q42"
+        ],
+        "chapters": [
+          "第2章 线性表"
+        ],
+        "sections": [
+          "2.2 线性表的顺序表示"
+        ]
+      },
+      {
+        "topic": "上三角压缩矩阵与 Prim/DFS 树",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 10,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q42"
+        ],
+        "chapters": [
+          "第6章 图"
+        ],
+        "sections": [
+          "6.4 图的应用"
+        ]
+      },
+      {
+        "topic": "单链表原地重排",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 10,
+        "years": [
+          2019
+        ],
+        "refs": [
+          "2019-Q42"
+        ],
+        "chapters": [
+          "第2章 线性表"
+        ],
+        "sections": [
+          "2.3 线性表的链式表示"
+        ]
+      },
+      {
+        "topic": "数组原地/哈希标记",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 10,
+        "years": [
+          2018
+        ],
+        "refs": [
+          "2018-Q42"
+        ],
+        "chapters": [
+          "第2章 线性表"
+        ],
+        "sections": [
+          "2.2 线性表的顺序表示"
+        ]
+      },
+      {
+        "topic": "数组后缀极值乘积",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 10,
+        "years": [
+          2025
+        ],
+        "refs": [
+          "2025-Q42"
+        ],
+        "chapters": [
+          "第2章 线性表"
+        ],
+        "sections": [
+          "2.2 线性表的顺序表示"
+        ]
+      },
+      {
+        "topic": "有向图 K 顶点统计",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 10,
+        "years": [
+          2023
+        ],
+        "refs": [
+          "2023-Q42"
+        ],
+        "chapters": [
+          "第6章 图"
+        ],
+        "sections": [
+          "6.2 图的存储及基本操作"
+        ]
+      },
+      {
+        "topic": "有向图拓扑排序唯一性",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 10,
+        "years": [
+          2024
+        ],
+        "refs": [
+          "2024-Q41"
+        ],
+        "chapters": [
+          "第6章 图"
+        ],
+        "sections": [
+          "6.4 图的应用"
+        ]
+      },
+      {
+        "topic": "欧拉路径奇度判定",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 10,
+        "years": [
+          2021
+        ],
+        "refs": [
+          "2021-Q43"
+        ],
+        "chapters": [
+          "第6章 图"
+        ],
+        "sections": [
+          "6.2 图的存储及基本操作"
+        ]
+      },
+      {
+        "topic": "顺序存储二叉树判 BST",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 10,
+        "years": [
+          2022
+        ],
+        "refs": [
+          "2022-Q42"
+        ],
+        "chapters": [
+          "第5章 树与二叉树"
+        ],
+        "sections": [
+          "5.3 二叉树的遍历和线索二叉树"
+        ]
+      },
+      {
+        "topic": "堆与堆排序",
+        "count": 4,
+        "choice_count": 4,
+        "comp_count": 0,
+        "total_score": 8,
+        "years": [
+          2018,
+          2020,
+          2021,
+          2024
+        ],
+        "refs": [
+          "2018-Q4",
+          "2020-Q3",
+          "2021-Q5",
+          "2024-Q7"
+        ],
+        "chapters": [
+          "第8章 排序"
+        ],
+        "sections": [
+          "8.4 选择排序"
+        ]
+      },
+      {
+        "topic": "树、森林与二叉树转换",
+        "count": 4,
+        "choice_count": 4,
+        "comp_count": 0,
+        "total_score": 8,
+        "years": [
+          2019,
+          2020,
+          2021,
+          2025
+        ],
+        "refs": [
+          "2019-Q4",
+          "2020-Q2",
+          "2021-Q3",
+          "2025-Q3"
+        ],
+        "chapters": [
+          "第5章 树与二叉树"
+        ],
+        "sections": [
+          "5.4 树、森林"
+        ]
+      },
+      {
+        "topic": "AOE 网与关键路径",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2019,
+          2020,
+          2022
+        ],
+        "refs": [
+          "2019-Q10",
+          "2020-Q11",
+          "2022-Q11"
+        ],
+        "chapters": [
+          "第6章 图"
+        ],
+        "sections": [
+          "6.4 图的应用"
+        ]
+      },
+      {
+        "topic": "二叉树遍历与序列还原",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2022,
+          2023,
+          2024
+        ],
+        "refs": [
+          "2022-Q10",
+          "2023-Q10",
+          "2024-Q11"
+        ],
+        "chapters": [
+          "第5章 树与二叉树"
+        ],
+        "sections": [
+          "5.3 二叉树的遍历和线索二叉树"
+        ]
+      },
+      {
+        "topic": "图的应用",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2019,
+          2020,
+          2025
+        ],
+        "refs": [
+          "2019-Q11",
+          "2020-Q10",
+          "2025-Q11"
+        ],
+        "chapters": [
+          "第6章 图"
+        ],
+        "sections": [
+          "6.4 图的应用"
+        ]
+      },
+      {
+        "topic": "快速排序",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2019,
+          2023,
+          2024
+        ],
+        "refs": [
+          "2019-Q5",
+          "2023-Q3",
+          "2024-Q5"
+        ],
+        "chapters": [
+          "第8章 排序"
+        ],
+        "sections": [
+          "8.3 交换排序"
+        ]
+      },
+      {
+        "topic": "数组与特殊矩阵压缩存储",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2018,
+          2020,
+          2021
+        ],
+        "refs": [
+          "2018-Q1",
+          "2020-Q1",
+          "2021-Q1"
+        ],
+        "chapters": [
+          "第3章 栈、队列和数组"
+        ],
+        "sections": [
+          "3.4 数组和特殊矩阵"
+        ]
+      },
+      {
+        "topic": "时间复杂度分析",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2019,
+          2022,
+          2025
+        ],
+        "refs": [
+          "2019-Q3",
+          "2022-Q1",
+          "2025-Q1"
+        ],
+        "chapters": [
+          "第1章 绪论"
+        ],
+        "sections": [
+          "1.2 算法和算法评价"
+        ]
+      },
+      {
+        "topic": "KMP next 数组与匹配",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2019,
+          2024
+        ],
+        "refs": [
+          "2019-Q1",
+          "2024-Q1"
+        ],
+        "chapters": [
+          "第4章 串"
+        ],
+        "sections": [
+          "4.2 串的模式匹配"
+        ]
+      },
+      {
+        "topic": "二叉排序树（BST）",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2018,
+          2020
+        ],
+        "refs": [
+          "2018-Q10",
+          "2020-Q8"
+        ],
+        "chapters": [
+          "第7章 查找"
+        ],
+        "sections": [
+          "7.3 树形查找"
+        ]
+      },
+      {
+        "topic": "二叉树存储结构",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2020,
+          2025
+        ],
+        "refs": [
+          "2020-Q6",
+          "2025-Q10"
+        ],
+        "chapters": [
+          "第5章 树与二叉树"
+        ],
+        "sections": [
+          "5.2 二叉树的概念"
+        ]
+      },
+      {
+        "topic": "平衡二叉树（AVL）",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2019,
+          2021
+        ],
+        "refs": [
+          "2019-Q9",
+          "2021-Q8"
+        ],
+        "chapters": [
+          "第7章 查找"
+        ],
+        "sections": [
+          "7.3 树形查找"
+        ]
+      },
+      {
+        "topic": "归并排序",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2022,
+          2024
+        ],
+        "refs": [
+          "2022-Q3",
+          "2024-Q6"
+        ],
+        "chapters": [
+          "第8章 排序"
+        ],
+        "sections": [
+          "8.5 归并排序、基数排序和计数排序"
+        ]
+      },
+      {
+        "topic": "循环队列与队操作",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2018,
+          2021
+        ],
+        "refs": [
+          "2018-Q8",
+          "2021-Q7"
+        ],
+        "chapters": [
+          "第3章 栈、队列和数组"
+        ],
+        "sections": [
+          "3.2 队列"
+        ]
+      },
+      {
+        "topic": "折半查找与判定树",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2023,
+          2024
+        ],
+        "refs": [
+          "2023-Q7",
+          "2024-Q8"
+        ],
+        "chapters": [
+          "第7章 查找"
+        ],
+        "sections": [
+          "7.2 顺序查找和折半查找"
+        ]
+      },
+      {
+        "topic": "拓扑排序与 AOV 网",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2018,
+          2021
+        ],
+        "refs": [
+          "2018-Q11",
+          "2021-Q10"
+        ],
+        "chapters": [
+          "第6章 图"
+        ],
+        "sections": [
+          "6.4 图的应用"
+        ]
+      },
+      {
+        "topic": "最短路径算法",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2021,
+          2023
+        ],
+        "refs": [
+          "2021-Q11",
+          "2023-Q11"
+        ],
+        "chapters": [
+          "第6章 图"
+        ],
+        "sections": [
+          "6.4 图的应用"
+        ]
+      },
+      {
+        "topic": "栈的性质与出栈序列",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2020,
+          2022
+        ],
+        "refs": [
+          "2020-Q7",
+          "2022-Q9"
+        ],
+        "chapters": [
+          "第3章 栈、队列和数组"
+        ],
+        "sections": [
+          "3.1 栈"
+        ]
+      },
+      {
+        "topic": "链表操作与指针特性",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2021,
+          2024
+        ],
+        "refs": [
+          "2021-Q9",
+          "2024-Q10"
+        ],
+        "chapters": [
+          "第2章 线性表"
+        ],
+        "sections": [
+          "2.3 线性表的链式表示"
+        ]
+      },
+      {
+        "topic": "AVL 树删除后 RL 双旋",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q8"
+        ],
+        "chapters": [
+          "第7章 查找"
+        ],
+        "sections": [
+          "7.3 树形查找"
+        ]
+      },
+      {
+        "topic": "Dijkstra 最短路径与前驱追踪",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q4"
+        ],
+        "chapters": [
+          "第6章 图"
+        ],
+        "sections": [
+          "6.4 图的应用"
+        ]
+      },
+      {
+        "topic": "二叉树先序序列与祖先约束",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q3"
+        ],
+        "chapters": [
+          "第5章 树与二叉树"
+        ],
+        "sections": [
+          "5.3 二叉树的遍历和线索二叉树"
+        ]
+      },
+      {
+        "topic": "二叉树概念与计数性质",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2022
+        ],
+        "refs": [
+          "2022-Q8"
+        ],
+        "chapters": [
+          "第5章 树与二叉树"
+        ],
+        "sections": [
+          "5.2 二叉树的概念"
+        ]
+      },
+      {
+        "topic": "内部排序最好/最坏复杂度",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q11"
+        ],
+        "chapters": [
+          "第8章 排序"
+        ],
+        "sections": [
+          "8.6 各种内部排序算法的比较及应用"
+        ]
+      },
+      {
+        "topic": "分块查找",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2025
+        ],
+        "refs": [
+          "2025-Q9"
+        ],
+        "chapters": [
+          "第7章 查找"
+        ],
+        "sections": [
+          "7.2 顺序查找和折半查找"
+        ]
+      },
+      {
+        "topic": "十字链表与邻接多重表",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2024
+        ],
+        "refs": [
+          "2024-Q4"
+        ],
+        "chapters": [
+          "第6章 图"
+        ],
+        "sections": [
+          "6.2 图的存储及基本操作"
+        ]
+      },
+      {
+        "topic": "双向链表操作",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2023
+        ],
+        "refs": [
+          "2023-Q9"
+        ],
+        "chapters": [
+          "第2章 线性表"
+        ],
+        "sections": [
+          "2.3 线性表的链式表示"
+        ]
+      },
+      {
+        "topic": "受限出栈状态机模拟",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q2"
+        ],
+        "chapters": [
+          "第3章 栈、队列和数组"
+        ],
+        "sections": [
+          "3.1 栈"
+        ]
+      },
+      {
+        "topic": "图的基本概念与度性质",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2022
+        ],
+        "refs": [
+          "2022-Q2"
+        ],
+        "chapters": [
+          "第6章 图"
+        ],
+        "sections": [
+          "6.1 图的基本概念"
+        ]
+      },
+      {
+        "topic": "基数排序",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2021
+        ],
+        "refs": [
+          "2021-Q2"
+        ],
+        "chapters": [
+          "第8章 排序"
+        ],
+        "sections": [
+          "8.5 归并排序、基数排序和计数排序"
+        ]
+      },
+      {
+        "topic": "堆插入上浮最坏比较次数",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q6"
+        ],
+        "chapters": [
+          "第8章 排序"
+        ],
+        "sections": [
+          "8.4 选择排序"
+        ]
+      },
+      {
+        "topic": "外部排序与败者树",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2019
+        ],
+        "refs": [
+          "2019-Q2"
+        ],
+        "chapters": [
+          "第8章 排序"
+        ],
+        "sections": [
+          "8.7 外部排序"
+        ]
+      },
+      {
+        "topic": "完全二叉树性质",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2018
+        ],
+        "refs": [
+          "2018-Q9"
+        ],
+        "chapters": [
+          "第5章 树与二叉树"
+        ],
+        "sections": [
+          "5.2 二叉树的概念"
+        ]
+      },
+      {
+        "topic": "希尔排序",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2018
+        ],
+        "refs": [
+          "2018-Q7"
+        ],
+        "chapters": [
+          "第8章 排序"
+        ],
+        "sections": [
+          "8.2 插入排序"
+        ]
+      },
+      {
+        "topic": "折半查找判定树合法性",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q7"
+        ],
+        "chapters": [
+          "第7章 查找"
+        ],
+        "sections": [
+          "7.2 顺序查找和折半查找"
+        ]
+      },
+      {
+        "topic": "最小生成树算法",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2020
+        ],
+        "refs": [
+          "2020-Q9"
+        ],
+        "chapters": [
+          "第6章 图"
+        ],
+        "sections": [
+          "6.4 图的应用"
+        ]
+      },
+      {
+        "topic": "栈与括号匹配",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2025
+        ],
+        "refs": [
+          "2025-Q2"
+        ],
+        "chapters": [
+          "第3章 栈、队列和数组"
+        ],
+        "sections": [
+          "3.3 栈和队列的应用"
+        ]
+      },
+      {
+        "topic": "栈与表达式求值",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2024
+        ],
+        "refs": [
+          "2024-Q3"
+        ],
+        "chapters": [
+          "第3章 栈、队列和数组"
+        ],
+        "sections": [
+          "3.3 栈和队列的应用"
+        ]
+      },
+      {
+        "topic": "栈和队列的应用",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2018
+        ],
+        "refs": [
+          "2018-Q2"
+        ],
+        "chapters": [
+          "第3章 栈、队列和数组"
+        ],
+        "sections": [
+          "3.3 栈和队列的应用"
+        ]
+      },
+      {
+        "topic": "树/森林与二叉树转换及卡特兰数",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q5"
+        ],
+        "chapters": [
+          "第5章 树与二叉树"
+        ],
+        "sections": [
+          "5.4 树、森林"
+        ]
+      },
+      {
+        "topic": "树形查找（BST/AVL/RBT）",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2024
+        ],
+        "refs": [
+          "2024-Q9"
+        ],
+        "chapters": [
+          "第7章 查找"
+        ],
+        "sections": [
+          "7.3 树形查找"
+        ]
+      },
+      {
+        "topic": "稀疏矩阵压缩存储",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2023
+        ],
+        "refs": [
+          "2023-Q2"
+        ],
+        "chapters": [
+          "第3章 栈、队列和数组"
+        ],
+        "sections": [
+          "3.4 数组和特殊矩阵"
+        ]
+      },
+      {
+        "topic": "稳定性视角下的重排算法选型",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q10"
+        ],
+        "chapters": [
+          "第8章 排序"
+        ],
+        "sections": [
+          "8.6 各种内部排序算法的比较及应用"
+        ]
+      },
+      {
+        "topic": "红黑树红黑邻接约束",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q9"
+        ],
+        "chapters": [
+          "第7章 查找"
+        ],
+        "sections": [
+          "7.3 树形查找"
+        ]
+      },
+      {
+        "topic": "败者树与多路归并",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2024
+        ],
+        "refs": [
+          "2024-Q2"
+        ],
+        "chapters": [
+          "第8章 排序"
+        ],
+        "sections": [
+          "8.7 外部排序"
+        ]
+      },
+      {
+        "topic": "顺序表与链式存储插删开销",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q1"
+        ],
+        "chapters": [
+          "第2章 线性表"
+        ],
+        "sections": [
+          "2.2 线性表的顺序表示"
+        ]
+      },
+      {
+        "topic": "顺序表操作与复杂度",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2023
+        ],
+        "refs": [
+          "2023-Q1"
+        ],
+        "chapters": [
+          "第2章 线性表"
+        ],
+        "sections": [
+          "2.2 线性表的顺序表示"
+        ]
+      }
+    ],
+    "co": [
+      {
+        "topic": "IEEE 754 浮点数表示与运算",
+        "count": 11,
+        "choice_count": 11,
+        "comp_count": 0,
+        "total_score": 22,
+        "years": [
+          2018,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "refs": [
+          "2018-Q19",
+          "2018-Q20",
+          "2020-Q18",
+          "2020-Q19",
+          "2021-Q22",
+          "2022-Q21",
+          "2023-Q19",
+          "2023-Q20",
+          "2024-Q19",
+          "2025-Q19",
+          "2025-Q20"
+        ],
+        "chapters": [
+          "第2章 数据的表示和运算"
+        ],
+        "sections": [
+          "2.3 浮点数的表示与运算"
+        ]
+      },
+      {
+        "topic": "中断 I/O 与多重中断",
+        "count": 9,
+        "choice_count": 9,
+        "comp_count": 0,
+        "total_score": 18,
+        "years": [
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "refs": [
+          "2018-Q22",
+          "2019-Q21",
+          "2020-Q20",
+          "2020-Q21",
+          "2021-Q23",
+          "2022-Q22",
+          "2023-Q21",
+          "2024-Q20",
+          "2025-Q22"
+        ],
+        "chapters": [
+          "第7章 输入、输出系统"
+        ],
+        "sections": [
+          "7.3 I/O 方式"
+        ]
+      },
+      {
+        "topic": "Cache 缺失率与 AMAT",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 14,
+        "years": [
+          2025
+        ],
+        "refs": [
+          "2025-Q43"
+        ],
+        "chapters": [
+          "第3章 存储系统"
+        ],
+        "sections": [
+          "3.6 虚拟存储器"
+        ]
+      },
+      {
+        "topic": "RISC 指令编码与执行",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 14,
+        "years": [
+          2024
+        ],
+        "refs": [
+          "2024-Q42"
+        ],
+        "chapters": [
+          "第4章 指令系统"
+        ],
+        "sections": [
+          "4.3 程序的机器级代码表示"
+        ]
+      },
+      {
+        "topic": "TLB/Cache 联动替换与循环合并",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 14,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q43"
+        ],
+        "chapters": [
+          "第3章 存储系统"
+        ],
+        "sections": [
+          "3.6 虚拟存储器"
+        ]
+      },
+      {
+        "topic": "TLB/页表/Cache 联查",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 14,
+        "years": [
+          2018
+        ],
+        "refs": [
+          "2018-Q43"
+        ],
+        "chapters": [
+          "第3章 存储系统"
+        ],
+        "sections": [
+          "3.6 虚拟存储器"
+        ]
+      },
+      {
+        "topic": "单总线 CPU 数据通路",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 14,
+        "years": [
+          2022
+        ],
+        "refs": [
+          "2022-Q43"
+        ],
+        "chapters": [
+          "第5章 中央处理器"
+        ],
+        "sections": [
+          "5.3 数据通路的功能和基本结构"
+        ]
+      },
+      {
+        "topic": "定长指令格式与寻址",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 14,
+        "years": [
+          2021
+        ],
+        "refs": [
+          "2021-Q44"
+        ],
+        "chapters": [
+          "第4章 指令系统"
+        ],
+        "sections": [
+          "4.2 寻址方式"
+        ]
+      },
+      {
+        "topic": "无符号/补码乘法器",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 14,
+        "years": [
+          2020
+        ],
+        "refs": [
+          "2020-Q43"
+        ],
+        "chapters": [
+          "第2章 数据的表示和运算"
+        ],
+        "sections": [
+          "2.2 运算方法和运算电路"
+        ]
+      },
+      {
+        "topic": "机器级代码与二维数组",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 14,
+        "years": [
+          2023
+        ],
+        "refs": [
+          "2023-Q43"
+        ],
+        "chapters": [
+          "第4章 指令系统"
+        ],
+        "sections": [
+          "4.3 程序的机器级代码表示"
+        ]
+      },
+      {
+        "topic": "机器级代码与调用栈",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 14,
+        "years": [
+          2019
+        ],
+        "refs": [
+          "2019-Q43"
+        ],
+        "chapters": [
+          "第4章 指令系统"
+        ],
+        "sections": [
+          "4.3 程序的机器级代码表示"
+        ]
+      },
+      {
+        "topic": "Cache 映射与命中率",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 9,
+        "years": [
+          2020
+        ],
+        "refs": [
+          "2020-Q44"
+        ],
+        "chapters": [
+          "第3章 存储系统"
+        ],
+        "sections": [
+          "3.5 高速缓冲存储器"
+        ]
+      },
+      {
+        "topic": "TLB 组相联与虚实转换",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 9,
+        "years": [
+          2021
+        ],
+        "refs": [
+          "2021-Q45"
+        ],
+        "chapters": [
+          "第3章 存储系统"
+        ],
+        "sections": [
+          "3.6 虚拟存储器"
+        ]
+      },
+      {
+        "topic": "二维数组 Cache 冲突分析",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 9,
+        "years": [
+          2023
+        ],
+        "refs": [
+          "2023-Q44"
+        ],
+        "chapters": [
+          "第3章 存储系统"
+        ],
+        "sections": [
+          "3.6 虚拟存储器"
+        ]
+      },
+      {
+        "topic": "定时查询与中断 I/O",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 9,
+        "years": [
+          2018
+        ],
+        "refs": [
+          "2018-Q44"
+        ],
+        "chapters": [
+          "第7章 输入、输出系统"
+        ],
+        "sections": [
+          "7.3 I/O 方式"
+        ]
+      },
+      {
+        "topic": "机器级代码与数组运算",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 9,
+        "years": [
+          2024
+        ],
+        "refs": [
+          "2024-Q43"
+        ],
+        "chapters": [
+          "第4章 指令系统"
+        ],
+        "sections": [
+          "4.3 程序的机器级代码表示"
+        ]
+      },
+      {
+        "topic": "机器级代码与补码除法",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 9,
+        "years": [
+          2025
+        ],
+        "refs": [
+          "2025-Q44"
+        ],
+        "chapters": [
+          "第4章 指令系统"
+        ],
+        "sections": [
+          "4.3 程序的机器级代码表示"
+        ]
+      },
+      {
+        "topic": "查询忙等与中断 I/O CPU 占比",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 9,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q44"
+        ],
+        "chapters": [
+          "第7章 输入、输出系统"
+        ],
+        "sections": [
+          "7.3 I/O 方式"
+        ]
+      },
+      {
+        "topic": "磁盘参数与传输时间",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 9,
+        "years": [
+          2022
+        ],
+        "refs": [
+          "2022-Q44"
+        ],
+        "chapters": [
+          "第7章 输入、输出系统"
+        ],
+        "sections": [
+          "7.3 I/O 方式"
+        ]
+      },
+      {
+        "topic": "页边界与指令 Cache",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 9,
+        "years": [
+          2019
+        ],
+        "refs": [
+          "2019-Q44"
+        ],
+        "chapters": [
+          "第4章 指令系统"
+        ],
+        "sections": [
+          "4.3 程序的机器级代码表示"
+        ]
+      },
+      {
+        "topic": "DMA I/O 方式",
+        "count": 4,
+        "choice_count": 4,
+        "comp_count": 0,
+        "total_score": 8,
+        "years": [
+          2019,
+          2020,
+          2024,
+          2025
+        ],
+        "refs": [
+          "2019-Q22",
+          "2020-Q22",
+          "2024-Q21",
+          "2025-Q21"
+        ],
+        "chapters": [
+          "第7章 输入、输出系统"
+        ],
+        "sections": [
+          "7.3 I/O 方式"
+        ]
+      },
+      {
+        "topic": "总线带宽与猝发传输",
+        "count": 4,
+        "choice_count": 4,
+        "comp_count": 0,
+        "total_score": 8,
+        "years": [
+          2019,
+          2020,
+          2024,
+          2025
+        ],
+        "refs": [
+          "2019-Q16",
+          "2020-Q14",
+          "2024-Q15",
+          "2025-Q14"
+        ],
+        "chapters": [
+          "第6章 总线"
+        ],
+        "sections": [
+          "6.1 总线概述"
+        ]
+      },
+      {
+        "topic": "加减法溢出与标志位",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2018,
+          2023,
+          2025
+        ],
+        "refs": [
+          "2018-Q18",
+          "2023-Q17",
+          "2025-Q18"
+        ],
+        "chapters": [
+          "第2章 数据的表示和运算"
+        ],
+        "sections": [
+          "2.2 运算方法和运算电路"
+        ]
+      },
+      {
+        "topic": "定点数编码与数据表示",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2018,
+          2019,
+          2025
+        ],
+        "refs": [
+          "2018-Q15",
+          "2019-Q19",
+          "2025-Q17"
+        ],
+        "chapters": [
+          "第2章 数据的表示和运算"
+        ],
+        "sections": [
+          "2.1 数制与编码"
+        ]
+      },
+      {
+        "topic": "定点运算电路与标志位",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2018,
+          2024
+        ],
+        "refs": [
+          "2018-Q14",
+          "2018-Q16",
+          "2024-Q17"
+        ],
+        "chapters": [
+          "第2章 数据的表示和运算"
+        ],
+        "sections": [
+          "2.2 运算方法和运算电路"
+        ]
+      },
+      {
+        "topic": "性能指标与 CPI 计算",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2021,
+          2022,
+          2023
+        ],
+        "refs": [
+          "2021-Q16",
+          "2022-Q17",
+          "2023-Q14"
+        ],
+        "chapters": [
+          "第1章 计算机系统概述"
+        ],
+        "sections": [
+          "1.3 计算机的性能指标"
+        ]
+      },
+      {
+        "topic": "指令格式与扩展操作码",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2022,
+          2025
+        ],
+        "refs": [
+          "2022-Q14",
+          "2022-Q15",
+          "2025-Q13"
+        ],
+        "chapters": [
+          "第4章 指令系统"
+        ],
+        "sections": [
+          "4.1 指令系统"
+        ]
+      },
+      {
+        "topic": "数据通路结构与微操作",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2019,
+          2021,
+          2023
+        ],
+        "refs": [
+          "2019-Q15",
+          "2021-Q14",
+          "2023-Q13"
+        ],
+        "chapters": [
+          "第5章 中央处理器"
+        ],
+        "sections": [
+          "5.3 数据通路的功能和基本结构"
+        ]
+      },
+      {
+        "topic": "流水线冒险与转发",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2019,
+          2023,
+          2024
+        ],
+        "refs": [
+          "2019-Q18",
+          "2023-Q16",
+          "2024-Q16"
+        ],
+        "chapters": [
+          "第5章 中央处理器"
+        ],
+        "sections": [
+          "5.6 指令流水线"
+        ]
+      },
+      {
+        "topic": "Cache 映射、替换与写策略",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2021,
+          2022
+        ],
+        "refs": [
+          "2021-Q21",
+          "2022-Q19"
+        ],
+        "chapters": [
+          "第3章 存储系统"
+        ],
+        "sections": [
+          "3.5 高速缓冲存储器"
+        ]
+      },
+      {
+        "topic": "DRAM 刷新与特性",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2018,
+          2022
+        ],
+        "refs": [
+          "2018-Q21",
+          "2022-Q20"
+        ],
+        "chapters": [
+          "第3章 存储系统"
+        ],
+        "sections": [
+          "3.2 主存储器"
+        ]
+      },
+      {
+        "topic": "MMU 检查与缺页异常",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2019,
+          2024
+        ],
+        "refs": [
+          "2019-Q14",
+          "2024-Q14"
+        ],
+        "chapters": [
+          "第3章 存储系统"
+        ],
+        "sections": [
+          "3.6 虚拟存储器"
+        ]
+      },
+      {
+        "topic": "TLB 与虚实地址转换",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2020,
+          2024
+        ],
+        "refs": [
+          "2020-Q13",
+          "2024-Q13"
+        ],
+        "chapters": [
+          "第3章 存储系统"
+        ],
+        "sections": [
+          "3.6 虚拟存储器"
+        ]
+      },
+      {
+        "topic": "主存与 CPU 连接及扩展",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2021,
+          2023
+        ],
+        "refs": [
+          "2021-Q13",
+          "2023-Q12"
+        ],
+        "chapters": [
+          "第3章 存储系统"
+        ],
+        "sections": [
+          "3.3 主存储器与 CPU 的连接"
+        ]
+      },
+      {
+        "topic": "基址与变址寻址",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2018,
+          2019
+        ],
+        "refs": [
+          "2018-Q17",
+          "2019-Q20"
+        ],
+        "chapters": [
+          "第4章 指令系统"
+        ],
+        "sections": [
+          "4.2 寻址方式"
+        ]
+      },
+      {
+        "topic": "定点数编码与范围",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2021,
+          2022
+        ],
+        "refs": [
+          "2021-Q20",
+          "2022-Q18"
+        ],
+        "chapters": [
+          "第2章 数据的表示和运算"
+        ],
+        "sections": [
+          "2.1 数制与编码"
+        ]
+      },
+      {
+        "topic": "异常分类与处理",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2020,
+          2021
+        ],
+        "refs": [
+          "2020-Q12",
+          "2021-Q12"
+        ],
+        "chapters": [
+          "第5章 中央处理器"
+        ],
+        "sections": [
+          "5.5 异常和中断机制"
+        ]
+      },
+      {
+        "topic": "微程序控制器",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2021
+        ],
+        "refs": [
+          "2021-Q18",
+          "2021-Q19"
+        ],
+        "chapters": [
+          "第5章 中央处理器"
+        ],
+        "sections": [
+          "5.4 控制器的功能和工作原理"
+        ]
+      },
+      {
+        "topic": "总线事务、仲裁与定时",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2021,
+          2023
+        ],
+        "refs": [
+          "2021-Q17",
+          "2023-Q15"
+        ],
+        "chapters": [
+          "第6章 总线"
+        ],
+        "sections": [
+          "6.2 总线事务和定时"
+        ]
+      },
+      {
+        "topic": "指令流水线与冒险",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2018,
+          2025
+        ],
+        "refs": [
+          "2018-Q13",
+          "2025-Q16"
+        ],
+        "chapters": [
+          "第5章 中央处理器"
+        ],
+        "sections": [
+          "5.6 指令流水线"
+        ]
+      },
+      {
+        "topic": "流水线性能指标",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2020,
+          2025
+        ],
+        "refs": [
+          "2020-Q16",
+          "2025-Q15"
+        ],
+        "chapters": [
+          "第5章 中央处理器"
+        ],
+        "sections": [
+          "5.6 指令流水线"
+        ]
+      },
+      {
+        "topic": "虚拟存储器与 TLB",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2022,
+          2024
+        ],
+        "refs": [
+          "2022-Q16",
+          "2024-Q12"
+        ],
+        "chapters": [
+          "第3章 存储系统"
+        ],
+        "sections": [
+          "3.6 虚拟存储器"
+        ]
+      },
+      {
+        "topic": "C 构建四阶段与 ISA 边界",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q12"
+        ],
+        "chapters": [
+          "第1章 计算机系统概述"
+        ],
+        "sections": [
+          "1.2 计算机系统层次结构"
+        ]
+      },
+      {
+        "topic": "CISC 与 RISC 对比",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2025
+        ],
+        "refs": [
+          "2025-Q12"
+        ],
+        "chapters": [
+          "第4章 指令系统"
+        ],
+        "sections": [
+          "4.4 CISC 和 RISC 的基本概念"
+        ]
+      },
+      {
+        "topic": "CPU 功能与内部寄存器",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2020
+        ],
+        "refs": [
+          "2020-Q15"
+        ],
+        "chapters": [
+          "第5章 中央处理器"
+        ],
+        "sections": [
+          "5.1 CPU 的功能和基本结构"
+        ]
+      },
+      {
+        "topic": "I/O 接口与端口编址",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2021
+        ],
+        "refs": [
+          "2021-Q15"
+        ],
+        "chapters": [
+          "第7章 输入、输出系统"
+        ],
+        "sections": [
+          "7.2 I/O 接口"
+        ]
+      },
+      {
+        "topic": "I/O 方式（查询/中断/DMA）",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2023
+        ],
+        "refs": [
+          "2023-Q22"
+        ],
+        "chapters": [
+          "第7章 输入、输出系统"
+        ],
+        "sections": [
+          "7.3 I/O 方式"
+        ]
+      },
+      {
+        "topic": "IEEE 754 特殊值 NaN 识别",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q16"
+        ],
+        "chapters": [
+          "第2章 数据的表示和运算"
+        ],
+        "sections": [
+          "2.3 浮点数的表示与运算"
+        ]
+      },
+      {
+        "topic": "ISA 与微体系结构区分",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q20"
+        ],
+        "chapters": [
+          "第1章 计算机系统概述"
+        ],
+        "sections": [
+          "1.2 计算机系统层次结构"
+        ]
+      },
+      {
+        "topic": "主频、CPI 与指令优化耗时",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q13"
+        ],
+        "chapters": [
+          "第1章 计算机系统概述"
+        ],
+        "sections": [
+          "1.3 计算机的性能指标"
+        ]
+      },
+      {
+        "topic": "五段转发流水线数据/控制冒险",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q22"
+        ],
+        "chapters": [
+          "第5章 中央处理器"
+        ],
+        "sections": [
+          "5.6 指令流水线"
+        ]
+      },
+      {
+        "topic": "分支相对寻址立即数补码",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q18"
+        ],
+        "chapters": [
+          "第4章 指令系统"
+        ],
+        "sections": [
+          "4.2 寻址方式"
+        ]
+      },
+      {
+        "topic": "多体交叉编址与非对齐访存",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q17"
+        ],
+        "chapters": [
+          "第3章 存储系统"
+        ],
+        "sections": [
+          "3.2 主存储器"
+        ]
+      },
+      {
+        "topic": "多处理器与硬件多线程",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2022
+        ],
+        "refs": [
+          "2022-Q12"
+        ],
+        "chapters": [
+          "第5章 中央处理器"
+        ],
+        "sections": [
+          "5.7 多处理器的基本概念"
+        ]
+      },
+      {
+        "topic": "定点数乘除法",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2024
+        ],
+        "refs": [
+          "2024-Q18"
+        ],
+        "chapters": [
+          "第2章 数据的表示和运算"
+        ],
+        "sections": [
+          "2.2 运算方法和运算电路"
+        ]
+      },
+      {
+        "topic": "带符号减法与四标志位分工",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q15"
+        ],
+        "chapters": [
+          "第2章 数据的表示和运算"
+        ],
+        "sections": [
+          "2.2 运算方法和运算电路"
+        ]
+      },
+      {
+        "topic": "总线定时方式",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2018
+        ],
+        "refs": [
+          "2018-Q12"
+        ],
+        "chapters": [
+          "第6章 总线"
+        ],
+        "sections": [
+          "6.2 总线事务和定时"
+        ]
+      },
+      {
+        "topic": "指令寻址方式",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2023
+        ],
+        "refs": [
+          "2023-Q18"
+        ],
+        "chapters": [
+          "第4章 指令系统"
+        ],
+        "sections": [
+          "4.2 寻址方式"
+        ]
+      },
+      {
+        "topic": "控制器（硬布线/微程序）",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2019
+        ],
+        "refs": [
+          "2019-Q17"
+        ],
+        "chapters": [
+          "第5章 中央处理器"
+        ],
+        "sections": [
+          "5.4 控制器的功能和工作原理"
+        ]
+      },
+      {
+        "topic": "整数除零异常规范设计",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q21"
+        ],
+        "chapters": [
+          "第5章 中央处理器"
+        ],
+        "sections": [
+          "5.5 异常和中断机制"
+        ]
+      },
+      {
+        "topic": "无符号转有符号与小端字节序",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q14"
+        ],
+        "chapters": [
+          "第2章 数据的表示和运算"
+        ],
+        "sections": [
+          "2.1 数制与编码"
+        ]
+      },
+      {
+        "topic": "磁盘结构与存取时间",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2019
+        ],
+        "refs": [
+          "2019-Q12"
+        ],
+        "chapters": [
+          "第3章 存储系统"
+        ],
+        "sections": [
+          "3.4 外部存储器"
+        ]
+      },
+      {
+        "topic": "程序构建四阶段",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2022
+        ],
+        "refs": [
+          "2022-Q13"
+        ],
+        "chapters": [
+          "第1章 计算机系统概述"
+        ],
+        "sections": [
+          "1.2 计算机系统层次结构"
+        ]
+      },
+      {
+        "topic": "系统层次结构与程序构建",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2019
+        ],
+        "refs": [
+          "2019-Q13"
+        ],
+        "chapters": [
+          "第1章 计算机系统概述"
+        ],
+        "sections": [
+          "1.2 计算机系统层次结构"
+        ]
+      },
+      {
+        "topic": "过程调用压栈与返回 PC",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q19"
+        ],
+        "chapters": [
+          "第4章 指令系统"
+        ],
+        "sections": [
+          "4.3 程序的机器级代码表示"
+        ]
+      },
+      {
+        "topic": "间接寻址",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2020
+        ],
+        "refs": [
+          "2020-Q17"
+        ],
+        "chapters": [
+          "第4章 指令系统"
+        ],
+        "sections": [
+          "4.2 寻址方式"
+        ]
+      }
+    ],
+    "os": [
+      {
+        "topic": "典型 CPU 调度计算",
+        "count": 7,
+        "choice_count": 7,
+        "comp_count": 0,
+        "total_score": 14,
+        "years": [
+          2018,
+          2019,
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "refs": [
+          "2018-Q28",
+          "2019-Q26",
+          "2021-Q28",
+          "2021-Q29",
+          "2022-Q29",
+          "2023-Q27",
+          "2024-Q26"
+        ],
+        "chapters": [
+          "第2章 进程与线程"
+        ],
+        "sections": [
+          "2.2 CPU 调度"
+        ]
+      },
+      {
+        "topic": "页面置换算法与缺页率",
+        "count": 6,
+        "choice_count": 6,
+        "comp_count": 0,
+        "total_score": 12,
+        "years": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2025
+        ],
+        "refs": [
+          "2019-Q27",
+          "2020-Q27",
+          "2021-Q30",
+          "2022-Q30",
+          "2022-Q31",
+          "2025-Q28"
+        ],
+        "chapters": [
+          "第3章 内存管理"
+        ],
+        "sections": [
+          "3.2 虚拟内存管理"
+        ]
+      },
+      {
+        "topic": "目录、文件共享与保护",
+        "count": 4,
+        "choice_count": 4,
+        "comp_count": 0,
+        "total_score": 8,
+        "years": [
+          2020,
+          2023,
+          2024
+        ],
+        "refs": [
+          "2020-Q30",
+          "2020-Q31",
+          "2023-Q29",
+          "2024-Q28"
+        ],
+        "chapters": [
+          "第4章 文件管理"
+        ],
+        "sections": [
+          "4.2 目录与文件"
+        ]
+      },
+      {
+        "topic": "系统调用与态切换",
+        "count": 4,
+        "choice_count": 4,
+        "comp_count": 0,
+        "total_score": 8,
+        "years": [
+          2019,
+          2021,
+          2022,
+          2024
+        ],
+        "refs": [
+          "2019-Q24",
+          "2021-Q25",
+          "2022-Q26",
+          "2024-Q23"
+        ],
+        "chapters": [
+          "第1章 计算机系统概述"
+        ],
+        "sections": [
+          "1.3 操作系统的运行环境"
+        ]
+      },
+      {
+        "topic": "进程与线程模型",
+        "count": 4,
+        "choice_count": 4,
+        "comp_count": 0,
+        "total_score": 8,
+        "years": [
+          2019,
+          2020,
+          2023,
+          2024
+        ],
+        "refs": [
+          "2019-Q28",
+          "2020-Q32",
+          "2023-Q30",
+          "2024-Q29"
+        ],
+        "chapters": [
+          "第2章 进程与线程"
+        ],
+        "sections": [
+          "2.1 进程与线程简介"
+        ]
+      },
+      {
+        "topic": "进程状态转换",
+        "count": 4,
+        "choice_count": 4,
+        "comp_count": 0,
+        "total_score": 8,
+        "years": [
+          2018,
+          2021,
+          2022,
+          2023
+        ],
+        "refs": [
+          "2018-Q32",
+          "2021-Q32",
+          "2022-Q32",
+          "2023-Q31"
+        ],
+        "chapters": [
+          "第2章 进程与线程"
+        ],
+        "sections": [
+          "2.1 进程与线程简介"
+        ]
+      },
+      {
+        "topic": "两级页表自映射与二维数组缺页",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 8,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q45"
+        ],
+        "chapters": [
+          "第3章 内存管理"
+        ],
+        "sections": [
+          "3.2 虚拟内存管理"
+        ]
+      },
+      {
+        "topic": "二级页表与页面置换",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 8,
+        "years": [
+          2020
+        ],
+        "refs": [
+          "2020-Q45"
+        ],
+        "chapters": [
+          "第3章 内存管理"
+        ],
+        "sections": [
+          "3.2 虚拟内存管理"
+        ]
+      },
+      {
+        "topic": "大页表项与页式虚存",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 8,
+        "years": [
+          2024
+        ],
+        "refs": [
+          "2024-Q44"
+        ],
+        "chapters": [
+          "第3章 内存管理"
+        ],
+        "sections": [
+          "3.2 虚拟内存管理"
+        ]
+      },
+      {
+        "topic": "混合索引文件系统",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 8,
+        "years": [
+          2018
+        ],
+        "refs": [
+          "2018-Q45"
+        ],
+        "chapters": [
+          "第4章 文件管理"
+        ],
+        "sections": [
+          "4.2 目录与文件"
+        ]
+      },
+      {
+        "topic": "磁盘容量与调度",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 8,
+        "years": [
+          2019
+        ],
+        "refs": [
+          "2019-Q45"
+        ],
+        "chapters": [
+          "第5章 输入、输出管理"
+        ],
+        "sections": [
+          "5.3 磁盘和固态硬盘"
+        ]
+      },
+      {
+        "topic": "磁盘引导与 MBR 分区",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 8,
+        "years": [
+          2021
+        ],
+        "refs": [
+          "2021-Q46"
+        ],
+        "chapters": [
+          "第5章 输入、输出管理"
+        ],
+        "sections": [
+          "5.3 磁盘和固态硬盘"
+        ]
+      },
+      {
+        "topic": "系统调用与键盘中断时序",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 8,
+        "years": [
+          2023
+        ],
+        "refs": [
+          "2023-Q45"
+        ],
+        "chapters": [
+          "第5章 输入、输出管理"
+        ],
+        "sections": [
+          "5.2 设备独立性软件"
+        ]
+      },
+      {
+        "topic": "索引节点与硬链接/目录",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 8,
+        "years": [
+          2022
+        ],
+        "refs": [
+          "2022-Q45"
+        ],
+        "chapters": [
+          "第4章 文件管理"
+        ],
+        "sections": [
+          "4.2 目录与文件"
+        ]
+      },
+      {
+        "topic": "进程地址空间与动态内存",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 8,
+        "years": [
+          2025
+        ],
+        "refs": [
+          "2025-Q45"
+        ],
+        "chapters": [
+          "第2章 进程与线程"
+        ],
+        "sections": [
+          "2.1 进程与线程简介"
+        ]
+      },
+      {
+        "topic": "Swap 指令互斥伪代码纠错",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 7,
+        "years": [
+          2023
+        ],
+        "refs": [
+          "2023-Q46"
+        ],
+        "chapters": [
+          "第2章 进程与线程"
+        ],
+        "sections": [
+          "2.3 同步与互斥"
+        ]
+      },
+      {
+        "topic": "二级页表地址变换",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 7,
+        "years": [
+          2018
+        ],
+        "refs": [
+          "2018-Q46"
+        ],
+        "chapters": [
+          "第3章 内存管理"
+        ],
+        "sections": [
+          "3.2 虚拟内存管理"
+        ]
+      },
+      {
+        "topic": "关中断实现信号量互斥",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 7,
+        "years": [
+          2021
+        ],
+        "refs": [
+          "2021-Q47"
+        ],
+        "chapters": [
+          "第2章 进程与线程"
+        ],
+        "sections": [
+          "2.3 同步与互斥"
+        ]
+      },
+      {
+        "topic": "前趋图同步 PV",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 7,
+        "years": [
+          2020
+        ],
+        "refs": [
+          "2020-Q46"
+        ],
+        "chapters": [
+          "第2章 进程与线程"
+        ],
+        "sections": [
+          "2.3 同步与互斥"
+        ]
+      },
+      {
+        "topic": "哲学家进餐变形 PV",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 7,
+        "years": [
+          2019
+        ],
+        "refs": [
+          "2019-Q46"
+        ],
+        "chapters": [
+          "第2章 进程与线程"
+        ],
+        "sections": [
+          "2.3 同步与互斥"
+        ]
+      },
+      {
+        "topic": "多操作协作同步 PV",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 7,
+        "years": [
+          2024
+        ],
+        "refs": [
+          "2024-Q45"
+        ],
+        "chapters": [
+          "第2章 进程与线程"
+        ],
+        "sections": [
+          "2.3 同步与互斥"
+        ]
+      },
+      {
+        "topic": "多线程前趋约束 PV",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 7,
+        "years": [
+          2022
+        ],
+        "refs": [
+          "2022-Q46"
+        ],
+        "chapters": [
+          "第2章 进程与线程"
+        ],
+        "sections": [
+          "2.3 同步与互斥"
+        ]
+      },
+      {
+        "topic": "多线程售票原子互斥与终止同步",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 7,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q46"
+        ],
+        "chapters": [
+          "第2章 进程与线程"
+        ],
+        "sections": [
+          "2.3 同步与互斥"
+        ]
+      },
+      {
+        "topic": "限量工具协作植树 PV",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 7,
+        "years": [
+          2025
+        ],
+        "refs": [
+          "2025-Q46"
+        ],
+        "chapters": [
+          "第2章 进程与线程"
+        ],
+        "sections": [
+          "2.3 同步与互斥"
+        ]
+      },
+      {
+        "topic": "CPU 调度算法与指标",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2024,
+          2025
+        ],
+        "refs": [
+          "2024-Q27",
+          "2025-Q26",
+          "2025-Q27"
+        ],
+        "chapters": [
+          "第2章 进程与线程"
+        ],
+        "sections": [
+          "2.2 CPU 调度"
+        ]
+      },
+      {
+        "topic": "OS 中断与异常处理",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2018,
+          2020,
+          2023
+        ],
+        "refs": [
+          "2018-Q24",
+          "2020-Q23",
+          "2023-Q25"
+        ],
+        "chapters": [
+          "第1章 计算机系统概述"
+        ],
+        "sections": [
+          "1.3 操作系统的运行环境"
+        ]
+      },
+      {
+        "topic": "内存管理与分页/分段",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2019,
+          2023,
+          2024
+        ],
+        "refs": [
+          "2019-Q32",
+          "2023-Q32",
+          "2024-Q30"
+        ],
+        "chapters": [
+          "第3章 内存管理"
+        ],
+        "sections": [
+          "3.1 内存管理概念"
+        ]
+      },
+      {
+        "topic": "同步与互斥机制",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2018,
+          2020
+        ],
+        "refs": [
+          "2018-Q29",
+          "2018-Q31",
+          "2020-Q28"
+        ],
+        "chapters": [
+          "第2章 进程与线程"
+        ],
+        "sections": [
+          "2.3 同步与互斥"
+        ]
+      },
+      {
+        "topic": "目录结构与索引节点",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2020,
+          2021,
+          2025
+        ],
+        "refs": [
+          "2020-Q29",
+          "2021-Q31",
+          "2025-Q32"
+        ],
+        "chapters": [
+          "第4章 文件管理"
+        ],
+        "sections": [
+          "4.2 目录与文件"
+        ]
+      },
+      {
+        "topic": "磁盘调度算法与耗时",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2018,
+          2021,
+          2024
+        ],
+        "refs": [
+          "2018-Q26",
+          "2021-Q26",
+          "2024-Q24"
+        ],
+        "chapters": [
+          "第5章 输入、输出管理"
+        ],
+        "sections": [
+          "5.3 磁盘和固态硬盘"
+        ]
+      },
+      {
+        "topic": "虚拟内存与页面置换",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2023,
+          2025
+        ],
+        "refs": [
+          "2023-Q28",
+          "2025-Q29",
+          "2025-Q30"
+        ],
+        "chapters": [
+          "第3章 内存管理"
+        ],
+        "sections": [
+          "3.2 虚拟内存管理"
+        ]
+      },
+      {
+        "topic": "虚拟机概念",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2022,
+          2023,
+          2025
+        ],
+        "refs": [
+          "2022-Q24",
+          "2023-Q24",
+          "2025-Q24"
+        ],
+        "chapters": [
+          "第1章 计算机系统概述"
+        ],
+        "sections": [
+          "1.6 虚拟机"
+        ]
+      },
+      {
+        "topic": "OS 发展历程",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2018,
+          2022
+        ],
+        "refs": [
+          "2018-Q23",
+          "2022-Q23"
+        ],
+        "chapters": [
+          "第1章 计算机系统概述"
+        ],
+        "sections": [
+          "1.2 操作系统发展历程"
+        ]
+      },
+      {
+        "topic": "OS 运行环境与双态切换",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2021,
+          2022
+        ],
+        "refs": [
+          "2021-Q24",
+          "2022-Q25"
+        ],
+        "chapters": [
+          "第1章 计算机系统概述"
+        ],
+        "sections": [
+          "1.3 操作系统的运行环境"
+        ]
+      },
+      {
+        "topic": "死锁检测与解除",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2018,
+          2020
+        ],
+        "refs": [
+          "2018-Q27",
+          "2020-Q24"
+        ],
+        "chapters": [
+          "第2章 进程与线程"
+        ],
+        "sections": [
+          "2.4 死锁"
+        ]
+      },
+      {
+        "topic": "死锁避免与银行家算法",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2019,
+          2022
+        ],
+        "refs": [
+          "2019-Q25",
+          "2022-Q28"
+        ],
+        "chapters": [
+          "第2章 进程与线程"
+        ],
+        "sections": [
+          "2.4 死锁"
+        ]
+      },
+      {
+        "topic": "空闲空间管理",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2023,
+          2024
+        ],
+        "refs": [
+          "2023-Q23",
+          "2024-Q22"
+        ],
+        "chapters": [
+          "第4章 文件管理"
+        ],
+        "sections": [
+          "4.3 文件系统"
+        ]
+      },
+      {
+        "topic": "线程模型与切换",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2019,
+          2024
+        ],
+        "refs": [
+          "2019-Q29",
+          "2024-Q31"
+        ],
+        "chapters": [
+          "第2章 进程与线程"
+        ],
+        "sections": [
+          "2.1 进程与线程简介"
+        ]
+      },
+      {
+        "topic": "设备分配与驱动",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2022,
+          2023
+        ],
+        "refs": [
+          "2022-Q27",
+          "2023-Q26"
+        ],
+        "chapters": [
+          "第5章 输入、输出管理"
+        ],
+        "sections": [
+          "5.2 设备独立性软件"
+        ]
+      },
+      {
+        "topic": "设备独立性软件与缓冲",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2020,
+          2024
+        ],
+        "refs": [
+          "2020-Q25",
+          "2024-Q25"
+        ],
+        "chapters": [
+          "第5章 输入、输出管理"
+        ],
+        "sections": [
+          "5.2 设备独立性软件"
+        ]
+      },
+      {
+        "topic": "页式存储与地址变换",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2019,
+          2021
+        ],
+        "refs": [
+          "2019-Q31",
+          "2021-Q33"
+        ],
+        "chapters": [
+          "第3章 内存管理"
+        ],
+        "sections": [
+          "3.1 内存管理概念"
+        ]
+      },
+      {
+        "topic": "FAT 文件分配表",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2019
+        ],
+        "refs": [
+          "2019-Q23"
+        ],
+        "chapters": [
+          "第4章 文件管理"
+        ],
+        "sections": [
+          "4.3 文件系统"
+        ]
+      },
+      {
+        "topic": "FAT32 表项位宽与最大簇数",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q31"
+        ],
+        "chapters": [
+          "第4章 文件管理"
+        ],
+        "sections": [
+          "4.3 文件系统"
+        ]
+      },
+      {
+        "topic": "SSD 与磨损均衡",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2025
+        ],
+        "refs": [
+          "2025-Q25"
+        ],
+        "chapters": [
+          "第5章 输入、输出管理"
+        ],
+        "sections": [
+          "5.3 磁盘和固态硬盘"
+        ]
+      },
+      {
+        "topic": "中断隐指令与 ISR 分工",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q24"
+        ],
+        "chapters": [
+          "第1章 计算机系统概述"
+        ],
+        "sections": [
+          "1.3 操作系统的运行环境"
+        ]
+      },
+      {
+        "topic": "写时复制（COW）触发机制",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q26"
+        ],
+        "chapters": [
+          "第3章 内存管理"
+        ],
+        "sections": [
+          "3.2 虚拟内存管理"
+        ]
+      },
+      {
+        "topic": "分时操作系统演进脉络",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q23"
+        ],
+        "chapters": [
+          "第1章 计算机系统概述"
+        ],
+        "sections": [
+          "1.2 操作系统发展历程"
+        ]
+      },
+      {
+        "topic": "周期实时调度切换开销上限",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q27"
+        ],
+        "chapters": [
+          "第2章 进程与线程"
+        ],
+        "sections": [
+          "2.2 CPU调度"
+        ]
+      },
+      {
+        "topic": "多级反馈队列调度",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2020
+        ],
+        "refs": [
+          "2020-Q26"
+        ],
+        "chapters": [
+          "第2章 进程与线程"
+        ],
+        "sections": [
+          "2.2 CPU 调度"
+        ]
+      },
+      {
+        "topic": "异构协处理器驱动与系统调用",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q32"
+        ],
+        "chapters": [
+          "第5章 输入、输出管理"
+        ],
+        "sections": [
+          "5.2 设备独立性软件"
+        ]
+      },
+      {
+        "topic": "微内核 IPC 模式切换次数",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q25"
+        ],
+        "chapters": [
+          "第1章 计算机系统概述"
+        ],
+        "sections": [
+          "1.4 操作系统结构"
+        ]
+      },
+      {
+        "topic": "打开文件表与访问控制",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2025
+        ],
+        "refs": [
+          "2025-Q31"
+        ],
+        "chapters": [
+          "第4章 文件管理"
+        ],
+        "sections": [
+          "4.2 目录与文件"
+        ]
+      },
+      {
+        "topic": "文件物理结构与空闲管理",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2025
+        ],
+        "refs": [
+          "2025-Q23"
+        ],
+        "chapters": [
+          "第4章 文件管理"
+        ],
+        "sections": [
+          "4.3 文件系统"
+        ]
+      },
+      {
+        "topic": "死锁与银行家算法",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2021
+        ],
+        "refs": [
+          "2021-Q27"
+        ],
+        "chapters": [
+          "第2章 进程与线程"
+        ],
+        "sections": [
+          "2.4 死锁"
+        ]
+      },
+      {
+        "topic": "段式与段页式存储",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2019
+        ],
+        "refs": [
+          "2019-Q30"
+        ],
+        "chapters": [
+          "第3章 内存管理"
+        ],
+        "sections": [
+          "3.1 内存管理概念"
+        ]
+      },
+      {
+        "topic": "磁盘调度与 SSD 管理",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2018
+        ],
+        "refs": [
+          "2018-Q25"
+        ],
+        "chapters": [
+          "第5章 输入、输出管理"
+        ],
+        "sections": [
+          "5.3 磁盘和固态硬盘"
+        ]
+      },
+      {
+        "topic": "管程机制",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2018
+        ],
+        "refs": [
+          "2018-Q30"
+        ],
+        "chapters": [
+          "第2章 进程与线程"
+        ],
+        "sections": [
+          "2.3 同步与互斥"
+        ]
+      },
+      {
+        "topic": "索引节点删文件安全时序",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q30"
+        ],
+        "chapters": [
+          "第4章 文件管理"
+        ],
+        "sections": [
+          "4.2 目录与文件"
+        ]
+      },
+      {
+        "topic": "进程切换与线程切换寄存器差异",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q28"
+        ],
+        "chapters": [
+          "第2章 进程与线程"
+        ],
+        "sections": [
+          "2.1 进程与线程简介"
+        ]
+      },
+      {
+        "topic": "页缓冲队列缩短缺页开销",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q29"
+        ],
+        "chapters": [
+          "第3章 内存管理"
+        ],
+        "sections": [
+          "3.2 虚拟内存管理"
+        ]
+      }
+    ],
+    "cn": [
+      {
+        "topic": "子网划分与 CIDR 聚合",
+        "count": 6,
+        "choice_count": 6,
+        "comp_count": 0,
+        "total_score": 12,
+        "years": [
+          2018,
+          2019,
+          2021,
+          2022,
+          2023
+        ],
+        "refs": [
+          "2018-Q39",
+          "2019-Q40",
+          "2021-Q40",
+          "2022-Q39",
+          "2022-Q40",
+          "2023-Q40"
+        ],
+        "chapters": [
+          "第4章 网络层"
+        ],
+        "sections": [
+          "4.2 IPv4"
+        ]
+      },
+      {
+        "topic": "TCP 连接管理",
+        "count": 5,
+        "choice_count": 5,
+        "comp_count": 0,
+        "total_score": 10,
+        "years": [
+          2019,
+          2020,
+          2021,
+          2022,
+          2024
+        ],
+        "refs": [
+          "2019-Q39",
+          "2020-Q40",
+          "2021-Q37",
+          "2022-Q38",
+          "2024-Q38"
+        ],
+        "chapters": [
+          "第5章 传输层"
+        ],
+        "sections": [
+          "5.3 TCP"
+        ]
+      },
+      {
+        "topic": "ARP/交换机/HTTP 全流程",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 9,
+        "years": [
+          2021
+        ],
+        "refs": [
+          "2021-Q48"
+        ],
+        "chapters": [
+          "第6章 应用层"
+        ],
+        "sections": [
+          "6.5 万维网"
+        ]
+      },
+      {
+        "topic": "AS 间路由协议 RIP/OSPF/BGP",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 9,
+        "years": [
+          2024
+        ],
+        "refs": [
+          "2024-Q46"
+        ],
+        "chapters": [
+          "第4章 网络层"
+        ],
+        "sections": [
+          "4.4 路由算法与路由协议"
+        ]
+      },
+      {
+        "topic": "CIDR 路由聚合/DHCP/NAT",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 9,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q47"
+        ],
+        "chapters": [
+          "第4章 网络层"
+        ],
+        "sections": [
+          "4.2 IPv4"
+        ]
+      },
+      {
+        "topic": "FTP 与 TCP 拥塞控制",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 9,
+        "years": [
+          2023
+        ],
+        "refs": [
+          "2023-Q47"
+        ],
+        "chapters": [
+          "第6章 应用层"
+        ],
+        "sections": [
+          "6.3 文件传输协议"
+        ]
+      },
+      {
+        "topic": "冲突域/广播域与 DHCP",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 9,
+        "years": [
+          2022
+        ],
+        "refs": [
+          "2022-Q47"
+        ],
+        "chapters": [
+          "第4章 网络层"
+        ],
+        "sections": [
+          "4.2 IPv4"
+        ]
+      },
+      {
+        "topic": "子网划分与 IP 分片",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 9,
+        "years": [
+          2018
+        ],
+        "refs": [
+          "2018-Q47"
+        ],
+        "chapters": [
+          "第4章 网络层"
+        ],
+        "sections": [
+          "4.2 IPv4"
+        ]
+      },
+      {
+        "topic": "广域卫星链路 IP 与路由",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 9,
+        "years": [
+          2025
+        ],
+        "refs": [
+          "2025-Q47"
+        ],
+        "chapters": [
+          "第4章 网络层"
+        ],
+        "sections": [
+          "4.2 IPv4"
+        ]
+      },
+      {
+        "topic": "校园网 IP 配置与转发",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 9,
+        "years": [
+          2020
+        ],
+        "refs": [
+          "2020-Q47"
+        ],
+        "chapters": [
+          "第4章 网络层"
+        ],
+        "sections": [
+          "4.2 IPv4"
+        ]
+      },
+      {
+        "topic": "网段规划与设备选型",
+        "count": 1,
+        "choice_count": 0,
+        "comp_count": 1,
+        "total_score": 9,
+        "years": [
+          2019
+        ],
+        "refs": [
+          "2019-Q47"
+        ],
+        "chapters": [
+          "第4章 网络层"
+        ],
+        "sections": [
+          "4.7 网络层设备"
+        ]
+      },
+      {
+        "topic": "基带编码与调制",
+        "count": 4,
+        "choice_count": 4,
+        "comp_count": 0,
+        "total_score": 8,
+        "years": [
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "refs": [
+          "2021-Q34",
+          "2022-Q35",
+          "2023-Q36",
+          "2024-Q35"
+        ],
+        "chapters": [
+          "第2章 物理层"
+        ],
+        "sections": [
+          "2.1 通信基础"
+        ]
+      },
+      {
+        "topic": "局域网（以太网/802.11/VLAN）",
+        "count": 4,
+        "choice_count": 4,
+        "comp_count": 0,
+        "total_score": 8,
+        "years": [
+          2019,
+          2023,
+          2025
+        ],
+        "refs": [
+          "2019-Q36",
+          "2019-Q37",
+          "2023-Q38",
+          "2025-Q37"
+        ],
+        "chapters": [
+          "第3章 数据链路层"
+        ],
+        "sections": [
+          "3.6 局域网"
+        ]
+      },
+      {
+        "topic": "802.11 无线局域网",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2018,
+          2020,
+          2024
+        ],
+        "refs": [
+          "2018-Q38",
+          "2020-Q38",
+          "2024-Q37"
+        ],
+        "chapters": [
+          "第3章 数据链路层"
+        ],
+        "sections": [
+          "3.6 局域网"
+        ]
+      },
+      {
+        "topic": "OSI/TCP-IP 分层模型",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2019,
+          2021,
+          2022
+        ],
+        "refs": [
+          "2019-Q35",
+          "2021-Q36",
+          "2022-Q36"
+        ],
+        "chapters": [
+          "第1章 计算机网络体系结构"
+        ],
+        "sections": [
+          "1.2 计算机网络体系结构与参考模型"
+        ]
+      },
+      {
+        "topic": "TCP 拥塞控制",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2020,
+          2022,
+          2025
+        ],
+        "refs": [
+          "2020-Q39",
+          "2022-Q37",
+          "2025-Q38"
+        ],
+        "chapters": [
+          "第5章 传输层"
+        ],
+        "sections": [
+          "5.3 TCP"
+        ]
+      },
+      {
+        "topic": "UDP 协议与校验和",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2018,
+          2024,
+          2025
+        ],
+        "refs": [
+          "2018-Q36",
+          "2024-Q33",
+          "2025-Q36"
+        ],
+        "chapters": [
+          "第5章 传输层"
+        ],
+        "sections": [
+          "5.2 UDP"
+        ]
+      },
+      {
+        "topic": "三种交换方式与时延",
+        "count": 3,
+        "choice_count": 3,
+        "comp_count": 0,
+        "total_score": 6,
+        "years": [
+          2023,
+          2024,
+          2025
+        ],
+        "refs": [
+          "2023-Q35",
+          "2024-Q32",
+          "2025-Q35"
+        ],
+        "chapters": [
+          "第1章 计算机网络体系结构"
+        ],
+        "sections": [
+          "1.1 计算机网络概述"
+        ]
+      },
+      {
+        "topic": "DNS 域名解析",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2018,
+          2020
+        ],
+        "refs": [
+          "2018-Q35",
+          "2020-Q33"
+        ],
+        "chapters": [
+          "第6章 应用层"
+        ],
+        "sections": [
+          "6.2 域名系统"
+        ]
+      },
+      {
+        "topic": "HTTP 与万维网",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2022,
+          2024
+        ],
+        "refs": [
+          "2022-Q33",
+          "2024-Q34"
+        ],
+        "chapters": [
+          "第6章 应用层"
+        ],
+        "sections": [
+          "6.5 万维网"
+        ]
+      },
+      {
+        "topic": "TCP 可靠传输与流量控制",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2019,
+          2021
+        ],
+        "refs": [
+          "2019-Q38",
+          "2021-Q39"
+        ],
+        "chapters": [
+          "第5章 传输层"
+        ],
+        "sections": [
+          "5.3 TCP"
+        ]
+      },
+      {
+        "topic": "TCP 首部、连接与拥塞控制",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2021,
+          2025
+        ],
+        "refs": [
+          "2021-Q38",
+          "2025-Q39"
+        ],
+        "chapters": [
+          "第5章 传输层"
+        ],
+        "sections": [
+          "5.3 TCP"
+        ]
+      },
+      {
+        "topic": "停止-等待协议与利用率",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2018,
+          2020
+        ],
+        "refs": [
+          "2018-Q37",
+          "2020-Q36"
+        ],
+        "chapters": [
+          "第3章 数据链路层"
+        ],
+        "sections": [
+          "3.4 流量控制与可靠传输机制"
+        ]
+      },
+      {
+        "topic": "电子邮件（SMTP/POP3/IMAP）",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2018,
+          2025
+        ],
+        "refs": [
+          "2018-Q33",
+          "2025-Q34"
+        ],
+        "chapters": [
+          "第6章 应用层"
+        ],
+        "sections": [
+          "6.4 电子邮件"
+        ]
+      },
+      {
+        "topic": "选择重传（SR）协议",
+        "count": 2,
+        "choice_count": 2,
+        "comp_count": 0,
+        "total_score": 4,
+        "years": [
+          2023,
+          2024
+        ],
+        "refs": [
+          "2023-Q37",
+          "2024-Q36"
+        ],
+        "chapters": [
+          "第3章 数据链路层"
+        ],
+        "sections": [
+          "3.4 流量控制与可靠传输机制"
+        ]
+      },
+      {
+        "topic": "802.11 三地址帧与跨网段 ARP",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q35"
+        ],
+        "chapters": [
+          "第3章 数据链路层"
+        ],
+        "sections": [
+          "3.6 局域网"
+        ]
+      },
+      {
+        "topic": "ARP 地址解析",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2024
+        ],
+        "refs": [
+          "2024-Q39"
+        ],
+        "chapters": [
+          "第4章 网络层"
+        ],
+        "sections": [
+          "4.2 IPv4"
+        ]
+      },
+      {
+        "topic": "ARQ 与滑动窗口流量控制",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2019
+        ],
+        "refs": [
+          "2019-Q34"
+        ],
+        "chapters": [
+          "第3章 数据链路层"
+        ],
+        "sections": [
+          "3.4 流量控制与可靠传输机制"
+        ]
+      },
+      {
+        "topic": "CRC 循环冗余校验",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2023
+        ],
+        "refs": [
+          "2023-Q34"
+        ],
+        "chapters": [
+          "第3章 数据链路层"
+        ],
+        "sections": [
+          "3.3 差错控制"
+        ]
+      },
+      {
+        "topic": "DHCP 动态地址配置",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2025
+        ],
+        "refs": [
+          "2025-Q40"
+        ],
+        "chapters": [
+          "第4章 网络层"
+        ],
+        "sections": [
+          "4.2 IPv4"
+        ]
+      },
+      {
+        "topic": "DNS over UDP 与 TCP 时延对比",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q40"
+        ],
+        "chapters": [
+          "第6章 应用层"
+        ],
+        "sections": [
+          "6.2 域名系统"
+        ]
+      },
+      {
+        "topic": "IPv4 数据报分片",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2021
+        ],
+        "refs": [
+          "2021-Q41"
+        ],
+        "chapters": [
+          "第4章 网络层"
+        ],
+        "sections": [
+          "4.2 IPv4"
+        ]
+      },
+      {
+        "topic": "IPv4、CIDR、分片与 NAT",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2018
+        ],
+        "refs": [
+          "2018-Q40"
+        ],
+        "chapters": [
+          "第4章 网络层"
+        ],
+        "sections": [
+          "4.2 IPv4"
+        ]
+      },
+      {
+        "topic": "IPv6 地址与过渡技术",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2023
+        ],
+        "refs": [
+          "2023-Q33"
+        ],
+        "chapters": [
+          "第4章 网络层"
+        ],
+        "sections": [
+          "4.3 IPv6"
+        ]
+      },
+      {
+        "topic": "NAT 网络地址转换",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2023
+        ],
+        "refs": [
+          "2023-Q39"
+        ],
+        "chapters": [
+          "第4章 网络层"
+        ],
+        "sections": [
+          "4.2 IPv4"
+        ]
+      },
+      {
+        "topic": "RIP 距离向量协议",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2021
+        ],
+        "refs": [
+          "2021-Q35"
+        ],
+        "chapters": [
+          "第4章 网络层"
+        ],
+        "sections": [
+          "4.4 路由算法与路由协议"
+        ]
+      },
+      {
+        "topic": "SDN 架构与流表",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2022
+        ],
+        "refs": [
+          "2022-Q34"
+        ],
+        "chapters": [
+          "第4章 网络层"
+        ],
+        "sections": [
+          "4.1 网络层的功能"
+        ]
+      },
+      {
+        "topic": "TCP 三次握手与序号消耗规则",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q38"
+        ],
+        "chapters": [
+          "第5章 传输层"
+        ],
+        "sections": [
+          "5.3 TCP"
+        ]
+      },
+      {
+        "topic": "TCP 四次挥手确认号与 seq",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q39"
+        ],
+        "chapters": [
+          "第5章 传输层"
+        ],
+        "sections": [
+          "5.3 TCP"
+        ]
+      },
+      {
+        "topic": "TCP/IP 与 OSI 分层服务边界",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q33"
+        ],
+        "chapters": [
+          "第1章 计算机网络体系结构"
+        ],
+        "sections": [
+          "1.2 计算机网络体系结构与参考模型"
+        ]
+      },
+      {
+        "topic": "交换机自学习过滤与集线器广播",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q37"
+        ],
+        "chapters": [
+          "第3章 数据链路层"
+        ],
+        "sections": [
+          "3.8 数据链路层设备"
+        ]
+      },
+      {
+        "topic": "传输介质特性",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2018
+        ],
+        "refs": [
+          "2018-Q34"
+        ],
+        "chapters": [
+          "第2章 物理层"
+        ],
+        "sections": [
+          "2.2 传输介质"
+        ]
+      },
+      {
+        "topic": "卫星存储转发分组流水线时延",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q34"
+        ],
+        "chapters": [
+          "第1章 计算机网络体系结构"
+        ],
+        "sections": [
+          "1.1 计算机网络概述"
+        ]
+      },
+      {
+        "topic": "差错控制（CRC/海明）",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2025
+        ],
+        "refs": [
+          "2025-Q33"
+        ],
+        "chapters": [
+          "第3章 数据链路层"
+        ],
+        "sections": [
+          "3.3 差错控制"
+        ]
+      },
+      {
+        "topic": "网络体系结构与参考模型",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2020
+        ],
+        "refs": [
+          "2020-Q37"
+        ],
+        "chapters": [
+          "第1章 计算机网络体系结构"
+        ],
+        "sections": [
+          "1.2 计算机网络体系结构与参考模型"
+        ]
+      },
+      {
+        "topic": "网络层设备与路由器",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2020
+        ],
+        "refs": [
+          "2020-Q35"
+        ],
+        "chapters": [
+          "第4章 网络层"
+        ],
+        "sections": [
+          "4.7 网络层设备"
+        ]
+      },
+      {
+        "topic": "网络应用模型（C/S 与 P2P）",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2019
+        ],
+        "refs": [
+          "2019-Q33"
+        ],
+        "chapters": [
+          "第6章 应用层"
+        ],
+        "sections": [
+          "6.1 网络应用模型"
+        ]
+      },
+      {
+        "topic": "虚电路与数据报",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2020
+        ],
+        "refs": [
+          "2020-Q34"
+        ],
+        "chapters": [
+          "第4章 网络层"
+        ],
+        "sections": [
+          "4.1 网络层的功能"
+        ]
+      },
+      {
+        "topic": "选择重传（SR）旧帧重传与窗口",
+        "count": 1,
+        "choice_count": 1,
+        "comp_count": 0,
+        "total_score": 2,
+        "years": [
+          2027
+        ],
+        "refs": [
+          "2027-Q36"
+        ],
+        "chapters": [
+          "第3章 数据链路层"
+        ],
+        "sections": [
+          "3.4 流量控制与可靠传输机制"
+        ]
+      }
+    ]
+  }
+}

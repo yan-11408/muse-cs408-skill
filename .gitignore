@@ -1,0 +1,8 @@
+private/
+__pycache__/
+*.py[cod]
+*.log
+.cs408-muse/
+progress.json
+.DS_Store
+Thumbs.db

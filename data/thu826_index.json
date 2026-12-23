@@ -1,0 +1,1647 @@
+{
+  "schema_version": "1.0",
+  "scope": "清华大学计算机专业基础综合（912 → 826 → 408）近十年（2017–2026 招生年度）结构化考点元数据（不含题干、代码、选项与解析原文）",
+  "exam_code_history": [
+    {
+      "period": "历史—2024 招生年度",
+      "code": "912",
+      "name": "计算机专业基础综合（自命题）",
+      "evidence": "stellarkey/912_project 2017–2024 真题回忆版"
+    },
+    {
+      "period": "2025—2026 招生年度",
+      "code": "826",
+      "name": "计算机专业基础综合（自命题，内容体系延续 912）",
+      "evidence": "stellarkey/912_project 2025 年 826 回忆版 PDF 与清华相关招生公告"
+    },
+    {
+      "period": "2027 招生年度起",
+      "code": "408",
+      "name": "计算机学科专业基础（全国统考）",
+      "evidence": "多篇搜索引擎收录的 cs.tsinghua.edu.cn / insc.tsinghua.edu.cn / gix.tsinghua.edu.cn / sigs.tsinghua.edu.cn 公告（标注：待官网原文二次核验精确 URL 与发布日）"
+    }
+  ],
+  "official_status": {
+    "latest_code_2027": "408",
+    "adjusted_from": "826",
+    "announced_around": "2026-06（待官网原文精确日期核验）",
+    "affected_units": [
+      "清华大学计算机科学与技术系（电子信息 085400）",
+      "清华大学网络科学与网络空间研究院（电子信息 085400）",
+      "清华大学全球创新学院 GIX（数据科学和信息技术 0812J3）",
+      "清华大学深圳国际研究生院（部分电子信息方向，待核当年具体方向）"
+    ],
+    "status_2028": "预计继续采用全国统考 408，但请以当年 9–10 月清华大学研究生招生网正式专业目录为准（待核）。",
+    "official_portals": [
+      "https://yz.tsinghua.edu.cn/",
+      "https://www.cs.tsinghua.edu.cn/zszp/zsxx.htm"
+    ],
+    "subject_score_split_826": {
+      "ds": 70,
+      "co": 30,
+      "os": 30,
+      "cn": 20,
+      "total": 150
+    },
+    "subject_score_split_408": {
+      "ds": 45,
+      "co": 45,
+      "os": 35,
+      "cn": 25,
+      "total": 150
+    },
+    "verification_note": "因清华官网部分公告列表页采用动态渲染/JS 路由，本脚本抓取未获直链详情页；上述改考 408 结论来自多所清华院系域名检索摘要交叉一致，具体公告 URL 与 2028 细则请报考前在 yz.tsinghua.edu.cn 核实。"
+  },
+  "sources": [
+    {
+      "name": "stellarkey/912_project",
+      "url": "https://github.com/stellarkey/912_project",
+      "note": "开源清华 912/826 资料与回忆版合集（仅提取考点元数据，不搬运原文）"
+    },
+    {
+      "name": "Wsky51/THU-CS912-kaoyan",
+      "url": "https://github.com/Wsky51/THU-CS912-kaoyan",
+      "note": "2017–2020 回忆版交叉核对"
+    },
+    {
+      "name": "csseky/cskaoyan",
+      "url": "https://github.com/csseky/cskaoyan",
+      "note": "多校考研真题索引"
+    },
+    {
+      "name": "清华大学研究生招生网",
+      "url": "https://yz.tsinghua.edu.cn/",
+      "note": "官方专业目录查询入口"
+    }
+  ],
+  "years": {
+    "2017": {
+      "exam_code": "912",
+      "status": "complete_recalled",
+      "note": "基于公开回忆版 PDF 整理（部分判断/选择存在回忆缺项，已如实标注）。",
+      "item_count": 14,
+      "items": [
+        {
+          "kind": "judge",
+          "label": "DS-判断",
+          "subject": "ds",
+          "topic": "渐进界/散列素数/KMP/哈夫曼",
+          "pattern": "考察大 O 边界移位、素数取模散列分布、均匀随机串下 KMP 与蛮力比较及哈夫曼树权值与深度。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "choice",
+          "label": "DS-选择",
+          "subject": "ds",
+          "topic": "卡特兰数/插排/AVL/B树IO/逆波兰",
+          "pattern": "覆盖二叉树形态计数、逆序插排比较估算、AVL 最坏高度、B 树外存 I/O 次数与逆波兰反推运算符。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "algo",
+          "label": "DS-大题1",
+          "subject": "ds",
+          "topic": "BFS 求图最小环",
+          "pattern": "利用广度优先遍历求解无权图最小边数环，严格限制时间 O(n*e) 与空间 O(n)。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "algo",
+          "label": "DS-大题2",
+          "subject": "ds",
+          "topic": "带父指针二叉树后序迭代器",
+          "pattern": "设计 first 与 next 接口实现非递归后序遍历，并证明整趟遍历均摊 O(n)。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "fill",
+          "label": "CO-填空",
+          "subject": "co",
+          "topic": "指令组成/海明码/DMA方式",
+          "pattern": "考察指令两段结构、海明纠错判定及 DMA 总线使用方式。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "choice",
+          "label": "CO-选择",
+          "subject": "co",
+          "topic": "IEEE 754 最小规格化数/执行单位",
+          "pattern": "考察单精度浮点数下限与机器最小执行单位概念。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "comp",
+          "label": "CO-大题1",
+          "subject": "co",
+          "topic": "页表+Cache 串并行访存对比",
+          "pattern": "核算页表项位宽与容量、直接映射 Cache 划分、进程切换处理及虚实并行访存平均时间。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "short",
+          "label": "CO-大题2",
+          "subject": "co",
+          "topic": "流水线冲突分类与成因",
+          "pattern": "简述结构、数据、控制三类流水线冒险的产生原因。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "multi",
+          "label": "OS-多选",
+          "subject": "os",
+          "topic": "exec/中断硬件/分区分配/Belady/RAID",
+          "pattern": "覆盖系统调用状态继承、硬件中断动作、动态分区碎片、页面置换异常及 RAID 速率。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "code",
+          "label": "OS-大题1",
+          "subject": "os",
+          "topic": "uCore 中断与互斥代码填空",
+          "pattern": "结合教学内核 uCore 片段补全中断控制或软件互斥关键语句。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "comp",
+          "label": "OS-大题2",
+          "subject": "os",
+          "topic": "二级页表页面大小反推",
+          "pattern": "由虚实地址空间与页目录/页表规格反推系统页面大小。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "choice",
+          "label": "CN-选择",
+          "subject": "cn",
+          "topic": "SNMP 协议基础",
+          "pattern": "辨析网管协议 SNMP 承载的传输层协议与管理功能。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "comp",
+          "label": "CN-大题1",
+          "subject": "cn",
+          "topic": "高时延链路滑动窗口吞吐率",
+          "pattern": "给定速率、帧长与传播时延，核算不同发送窗口下的吞吐量及最小序号位数。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "comp",
+          "label": "CN-大题2",
+          "subject": "cn",
+          "topic": "RIP/LS 路由表与变长子网划分",
+          "pattern": "在同一拓扑上分别推演水平分裂距离向量、链路状态通告与 VLSM 地址分配。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        }
+      ]
+    },
+    "2018": {
+      "exam_code": "912",
+      "status": "complete_recalled",
+      "note": "基于公开回忆版 PDF 整理（题量完整度高）。",
+      "item_count": 17,
+      "items": [
+        {
+          "kind": "judge",
+          "label": "DS-判断",
+          "subject": "ds",
+          "topic": "递归界/排序下界/伸展树/双平方探测/KMP",
+          "pattern": "覆盖比较排序下界、基数排序稳定性、随机堆插、Splay 摊还界、4k+3 素数双平方探测、黄金分割查找与前缀编码。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 20
+        },
+        {
+          "kind": "choice",
+          "label": "DS-选择",
+          "subject": "ds",
+          "topic": "就地空间/后缀表达式/B树/懒惰删除/左式堆",
+          "pattern": "涵盖就地算法定义、表达式推断、B 树访存、单平方探测删除标记、AVL 对称构造与左式堆最小规模。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 24
+        },
+        {
+          "kind": "algo",
+          "label": "DS-大题1",
+          "subject": "ds",
+          "topic": "单峰向量 O(log n) 极值查找",
+          "pattern": "在先增后减数组中设计对数时间算法并证明正确性与最坏复杂度。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 13
+        },
+        {
+          "kind": "algo",
+          "label": "DS-大题2",
+          "subject": "ds",
+          "topic": "最大连续子数组和 O(n)",
+          "pattern": "要求给出线性时间算法、伪代码与时空复杂度分析（低效解法仅酌情给分）。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 13
+        },
+        {
+          "kind": "judge",
+          "label": "CO-判断",
+          "subject": "co",
+          "topic": "主频与性能/RAID6/补码取反溢出",
+          "pattern": "辨析主频误区、双盘容错及有符号最小值取反溢出边界。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "fill",
+          "label": "CO-填空",
+          "subject": "co",
+          "topic": "补码/IEEE 754/Cache映射/数据通路电路",
+          "pattern": "考察整数转补码与单精度浮点十六进制表示、Cache 映射分类及组合/时序功能部件。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "choice",
+          "label": "CO-选择",
+          "subject": "co",
+          "topic": "五段流水线/TLB/异常响应/冒险解决",
+          "pattern": "考察流水线概念、TLB 作用、异常保存内容及数据冲突化解手段。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "comp",
+          "label": "CO-大题",
+          "subject": "co",
+          "topic": "五段流水线实际耗时核算",
+          "pattern": "给定各段与级间寄存器延迟，追踪指令序列数据冒险并计算总时间。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "fill",
+          "label": "OS-填空",
+          "subject": "os",
+          "topic": "僵尸进程/HRRN/优先级反转/条件变量",
+          "pattern": "覆盖进程退出状态、高响应比公式、实时调度反转与管程条件变量语义。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 10
+        },
+        {
+          "kind": "judge",
+          "label": "OS-判断",
+          "subject": "os",
+          "topic": "管程/Buddy/COW/自旋锁公平性",
+          "pattern": "考察管程互斥、伙伴系统合并、写时复制与信号量功能等价性。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "short",
+          "label": "OS-大题1",
+          "subject": "os",
+          "topic": "Belady 异常判别与证明",
+          "pattern": "判断 LRU/OPT/CLOCK/FIFO 是否存在 Belady 异常，并给出反例或栈式证明。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 6
+        },
+        {
+          "kind": "code",
+          "label": "OS-大题2",
+          "subject": "os",
+          "topic": "uCore 宏展开与 Buddy 分配",
+          "pattern": "追踪内核链表宏 le2page 展开含义与伙伴页分配机制。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 6
+        },
+        {
+          "kind": "comp",
+          "label": "OS-大题3",
+          "subject": "os",
+          "topic": "物理地址扩容与多级页表重设计",
+          "pattern": "面对 32 位到 64GB 物理空间扩展与 64 位表项，重新规划多级页表结构。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "comp",
+          "label": "OS-大题4",
+          "subject": "os",
+          "topic": "哲学家进餐死锁与并发度分析",
+          "pattern": "分析给定加锁方案是否死锁及是否允许相邻非冲突哲学家并行就餐。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "choice",
+          "label": "CN-选择",
+          "subject": "cn",
+          "topic": "分层模型/奈奎斯特/GBN/SR窗口/DNS",
+          "pattern": "涵盖模型层级、带限信道定理、ARQ 序号位数与 CDN 场景下的 DNS 解析特性。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "comp",
+          "label": "CN-大题1",
+          "subject": "cn",
+          "topic": "透明网桥自学习转发表",
+          "pattern": "在多网桥三网段拓扑中逐帧更新各端口转发表。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "comp",
+          "label": "CN-大题2",
+          "subject": "cn",
+          "topic": "子网划分/IP 分片与 TCP 时延",
+          "pattern": "按异构 MTU 计算多跳 IP 分片字段并估算 TCP 连接建立至发送完成总 RTT。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        }
+      ]
+    },
+    "2019": {
+      "exam_code": "912",
+      "status": "complete_recalled",
+      "note": "基于公开回忆版 PDF 整理（数据结构/计组/OS/计网四科齐全）。",
+      "item_count": 14,
+      "items": [
+        {
+          "kind": "judge",
+          "label": "DS-判断",
+          "subject": "ds",
+          "topic": "阶乘渐进/Splay局部性/KMP/卡特兰/逆序对/堆插",
+          "pattern": "涵盖渐进阶对比、哈夫曼交换、伸展树访问前提、先序后序不唯一、调用栈递归与随机堆插入期望。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 24
+        },
+        {
+          "kind": "short",
+          "label": "DS-简答",
+          "subject": "ds",
+          "topic": "逆波兰/DFS边分类/插排vs选排/d叉堆/散列/败者树/红黑树/KMP",
+          "pattern": "连续 8 道原理对比简答，直击邓俊辉教材核心设计权衡（如稠密图 Dijkstra 多叉堆度选择、封闭 vs 开放散列）。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 32
+        },
+        {
+          "kind": "algo",
+          "label": "DS-大题",
+          "subject": "ds",
+          "topic": "子树规模增强二叉树后序第 k 个结点",
+          "pattern": "限 12 行代码实现 O(depth) 查找，附思路说明与复杂度证明。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 14
+        },
+        {
+          "kind": "judge",
+          "label": "CO-判断",
+          "subject": "co",
+          "topic": "MIPS 结构冲突/int 平方溢出/冯·诺依曼/磁盘顺序读/CPI",
+          "pattern": "辨析硬件基础判断与算术溢出边界。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 5
+        },
+        {
+          "kind": "choice",
+          "label": "CO-选择",
+          "subject": "co",
+          "topic": "RAID/SRAM vs DRAM/虚存/总线/RAW 冒险",
+          "pattern": "考察基础存储容错、器件刷新机制与 MIPS 五级流水数据依赖类型。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 10
+        },
+        {
+          "kind": "fill",
+          "label": "CO-填空",
+          "subject": "co",
+          "topic": "小端补码/IEEE 754/Cache 3C 缺失/冲突化解",
+          "pattern": "考察十六进制机器码转换、强制/容量/冲突三类缺失与流水线冒险对策。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 10
+        },
+        {
+          "kind": "comp",
+          "label": "CO-大题",
+          "subject": "co",
+          "topic": "MIPS 单周期/多周期/流水线延迟与主频",
+          "pattern": "由各部件与锁存器延迟计算三种处理器组织的最长指令周期与最高频率。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 5
+        },
+        {
+          "kind": "fill",
+          "label": "OS-填空",
+          "subject": "os",
+          "topic": "Stride 调度溢出/x86 特权检查/PV 代码/孤儿僵尸/CR3/硬链接",
+          "pattern": "紧扣 uCore 与 x86 保护模式核心实现。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "judge",
+          "label": "OS-判断",
+          "subject": "os",
+          "topic": "二级页表驻留/中断向量表/时钟精度/单线程/银行家",
+          "pattern": "排查页表常驻条件、中断时钟粒度与不安全状态≠死锁。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "code",
+          "label": "OS-大题1",
+          "subject": "os",
+          "topic": "uCore switch_to 与 proc_run 上下文切换",
+          "pattern": "阅读 x86 汇编与 C 源码，定位栈切换、CR3 页表切换与参数读取语句。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "comp",
+          "label": "OS-大题2",
+          "subject": "os",
+          "topic": "双进程二级页表地址翻译",
+          "pattern": "分别按不同进程的页目录追踪给定逻辑地址的物理地址及内存取值。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "choice",
+          "label": "CN-选择",
+          "subject": "cn",
+          "topic": "电路vs分组/最短帧长/蜂窝复用/停等效率/TCP吞吐公式",
+          "pattern": "考察经典物理/MAC/传输层性能估算。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 6
+        },
+        {
+          "kind": "short",
+          "label": "CN-简答",
+          "subject": "cn",
+          "topic": "URL 解析与虚拟主机 Host 头故障",
+          "pattern": "解释 URL 组成并分析按域名与按 IP 访问表现不一致的原因。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 4
+        },
+        {
+          "kind": "comp",
+          "label": "CN-大题",
+          "subject": "cn",
+          "topic": "VLSM 划分/同网段与跨网段 ARP/MAC-IP 逐跳演变",
+          "pattern": "完成子网接口地址规划并填写跨路由器多跳封装四元组变化。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 10
+        }
+      ]
+    },
+    "2020": {
+      "exam_code": "912",
+      "status": "complete_recalled",
+      "note": "结合 Wsky51 回忆 PDF 与 912_project 考点回忆 docx 交叉核对。",
+      "item_count": 14,
+      "items": [
+        {
+          "kind": "judge",
+          "label": "DS-判断",
+          "subject": "ds",
+          "topic": "快排/败者树/堆建与删/左式堆/AVL重构/红黑树黑高/选择下界/跳转表",
+          "pattern": "全面覆盖高级数据结构摊还与最坏界、DFS 后向边与环个数关系及 SkipList 期望塔高。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 24
+        },
+        {
+          "kind": "choice",
+          "label": "DS-选择",
+          "subject": "ds",
+          "topic": "DFS拓扑/基数稳定/KMP平均/逆波兰/真二叉树/Huffman/nextval",
+          "pattern": "结合 2019 变形考卡特兰映射、逆波兰与改进 next 差值。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 14
+        },
+        {
+          "kind": "proof",
+          "label": "DS-证明",
+          "subject": "ds",
+          "topic": "先序+后序能否唯一确定层次遍历",
+          "pattern": "构造反例严格说明缺失单孩子分支方向时的二义性。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 5
+        },
+        {
+          "kind": "algo",
+          "label": "DS-大题",
+          "subject": "ds",
+          "topic": "完全二叉树规模/中序第 k/ZigZag/就地完全化",
+          "pattern": "多小问递进设计并证明树旋转调整的复杂度与迭代深度上限。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 20
+        },
+        {
+          "kind": "judge",
+          "label": "CO-判断",
+          "subject": "co",
+          "topic": "浮点平方/补码取反/流水线加深/CPI 误区/局部性",
+          "pattern": "考察数值边界与性能指标常见陷阱。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 5
+        },
+        {
+          "kind": "fill",
+          "label": "CO-填空",
+          "subject": "co",
+          "topic": "RAID 有效容量/Cache 冲突循环/显存带宽",
+          "pattern": "涉及直接映射 vs 2 路组相联周期抖动与 RGB 刷新带宽。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 5
+        },
+        {
+          "kind": "choice",
+          "label": "CO-选择",
+          "subject": "co",
+          "topic": "指令构成/数据冒险/全相联命中率/MIPS 中断硬件职责",
+          "pattern": "强调硬件与软件在异常中断处理中的职责边界。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 10
+        },
+        {
+          "kind": "comp",
+          "label": "CO-大题",
+          "subject": "co",
+          "topic": "MIPS 单周期/多周期/流水线时钟周期与指令延迟",
+          "pattern": "基于给定五阶段与锁存器延迟比较三种组织性能。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "judge",
+          "label": "OS-判断",
+          "subject": "os",
+          "topic": "死锁条件/SJF饥饿/FIFO Belady/延迟写/SSD调度/CWD",
+          "pattern": "点出 SSTF 对无机械寻道的 SSD 失效及当前工作目录加速路径查找。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ],
+          "score": 10
+        },
+        {
+          "kind": "choice",
+          "label": "OS-选择",
+          "subject": "os",
+          "topic": "软硬链接引用计数/UNIX 索引位置",
+          "pattern": "考察 unlink 后硬链接与符号链接计数行为（回忆版缺 3 题）。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "code",
+          "label": "OS-大题",
+          "subject": "os",
+          "topic": "系统调用分类/getpid/x86 内联汇编传参",
+          "pattern": "结合 uCore syscall 源码解析寄存器传参上限、系统调用号与返回值寄存器。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "choice",
+          "label": "CN-选择",
+          "subject": "cn",
+          "topic": "物理层设备/调制解调/SR 否定确认/STP/DNS",
+          "pattern": "涵盖网桥环路生成树与多 IP 域名映射。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "comp",
+          "label": "CN-大题1",
+          "subject": "cn",
+          "topic": "错误掩码下的 ARP 解析与距离向量更新",
+          "pattern": "分析子网掩码错配时哪些请求可获 ARP 响应及路由器距离向量迭代。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        },
+        {
+          "kind": "comp",
+          "label": "CN-大题2",
+          "subject": "cn",
+          "topic": "TCP 慢开始/阈值/超时拥塞表推演",
+          "pattern": "按确认事件逐轮填写 cwnd、ssthresh 与发送数据量。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://github.com/Wsky51/THU-CS912-kaoyan"
+          ]
+        }
+      ]
+    },
+    "2021": {
+      "exam_code": "912",
+      "status": "complete_recalled",
+      "note": "基于 912_project 21-912-真题回忆版.pdf 整理（OS 第 2 题回忆不完整）。",
+      "item_count": 16,
+      "items": [
+        {
+          "kind": "proof",
+          "label": "DS-大题1",
+          "subject": "ds",
+          "topic": "渐进复杂度对比与递推式求解",
+          "pattern": "比较幂函数与指数/对数表达式并用主定理/代换法求解递归式。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "calc",
+          "label": "DS-大题2",
+          "subject": "ds",
+          "topic": "逆波兰表达式转换与改进 next[]",
+          "pattern": "手写中缀转后缀并计算 KMP 常规与改进失配数组。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "proof",
+          "label": "DS-大题3",
+          "subject": "ds",
+          "topic": "快排+插排混合算法复杂度分析",
+          "pattern": "分析递归子数组阈值截断后的插入排序总体耗时上界。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "short",
+          "label": "DS-大题4",
+          "subject": "ds",
+          "topic": "AVL 删除重平衡与 3+4 重构参数",
+          "pattern": "说明 g/p/v 定位规则并枚举 connect34 统一重构的参数组合数。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "proof",
+          "label": "DS-大题5",
+          "subject": "ds",
+          "topic": "DAG 的 DFS 回溯逆序与拓扑排序",
+          "pattern": "判定并严格证明有向无环图完成时间逆序即为拓扑序列。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "algo",
+          "label": "DS-大题6",
+          "subject": "ds",
+          "topic": "BST 区间计数 O(h) 时间 O(1) 空间",
+          "pattern": "禁止递归栈或 O(n) 空间，利用子树规模或前驱/后继思路实现区间统计并证明。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "judge",
+          "label": "CO-判断",
+          "subject": "co",
+          "topic": "字符编码/全相联命中率/虚存目的/DMA 总线",
+          "pattern": "澄清虚拟内存主要解决容量与隔离而非提速。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "choice",
+          "label": "CO-选择",
+          "subject": "co",
+          "topic": "IEEE 754 正负数对称/性能对比/lw 通路/TLB/数据冲突",
+          "pattern": "考察分支预测不能消除数据冒险及 TLB 职责边界。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "fill",
+          "label": "CO-填空",
+          "subject": "co",
+          "topic": "大小端有符号补码/2 路组相联地址划分/冯·诺依曼",
+          "pattern": "区分高低字节存放顺序与 Cache 索引/标记位宽。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "comp",
+          "label": "CO-大题",
+          "subject": "co",
+          "topic": "MIPS 五级流水线数据转发与气泡",
+          "pattern": "比较无转发与全转发下的停顿周期，并标出转发来源流水段寄存器。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "judge",
+          "label": "OS-判断",
+          "subject": "os",
+          "topic": "Clock访问位/OPT/孤儿僵尸/PCB/银行家/屏蔽时钟中断",
+          "pattern": "覆盖状态转换与并发队列上限细节。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "short",
+          "label": "OS-大题1",
+          "subject": "os",
+          "topic": "简单索引文件系统推导",
+          "pattern": "基于题意分析索引结构访问（回忆版题干不完整）。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "short",
+          "label": "OS-大题2",
+          "subject": "os",
+          "topic": "IPC 机制选型（信号/信号量/管道/消息队列）",
+          "pattern": "结合进程终止、shell 管道与大数据结构化传递选择合适通信方式。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "choice",
+          "label": "CN-选择",
+          "subject": "cn",
+          "topic": "CRC/CSMA-CD 距离增量/CIDR 广播地址/TSAP/DNS 双向映射",
+          "pattern": "强调一域名多 IP 与一 IP 多域名均成立。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "comp",
+          "label": "CN-大题1",
+          "subject": "cn",
+          "topic": "DV/LS 路由收敛对比与 VLSM 分配",
+          "pattern": "同时完成距离向量表更新、链路状态构建及非均等主机数子网规划。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "comp",
+          "label": "CN-大题2",
+          "subject": "cn",
+          "topic": "GBN/SR/否定确认重传总时延对比",
+          "pattern": "在长传播时延下追踪单帧出错后的三种 ARQ 协议总传输时间。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        }
+      ]
+    },
+    "2022": {
+      "exam_code": "912",
+      "status": "complete_recalled",
+      "note": "基于 912_project 22-912-真题回忆版.pdf 整理。",
+      "item_count": 14,
+      "items": [
+        {
+          "kind": "judge",
+          "label": "DS-判断",
+          "subject": "ds",
+          "topic": "阶乘渐进/列表归并/Splay势能/左式堆/关节点/AVL删除/RBT染色/希尔/BM/KR",
+          "pattern": "高密度覆盖串匹配（BM 仅 GS 策略、Karp-Rabin）与双黑修正旋转次数上限。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "fill",
+          "label": "DS-填空",
+          "subject": "ds",
+          "topic": "对称矩阵下三角地址/偶度树/卡特兰/红黑树最小节点/B树最大比较",
+          "pattern": "强调公式推导与极值结构构造。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "calc",
+          "label": "DS-大题1",
+          "subject": "ds",
+          "topic": "双向平方探测散列表构造与失败分析",
+          "pattern": "逐次插入模拟质数容量表并解释探测环路覆盖特性。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "algo",
+          "label": "DS-大题2",
+          "subject": "ds",
+          "topic": "长子-兄弟表示法非递归按原树层次遍历",
+          "pattern": "仅限队列/栈辅助空间且禁递归，要求完成正确性与 O(n) 时空证明。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "judge",
+          "label": "CO-判断",
+          "subject": "co",
+          "topic": "流水寄存器透明性/SRAM掉电/中断PC/指令重排/微程序",
+          "pattern": "辨析硬件微体系结构对系统软件的透明性。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "choice",
+          "label": "CO-选择",
+          "subject": "co",
+          "topic": "CLA进位/层次存储/缺页重执/x86 vs MIPS/总线带宽",
+          "pattern": "强调缺页异常返回后重新执行触发缺页的指令。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "fill",
+          "label": "CO-填空",
+          "subject": "co",
+          "topic": "补码与 IEEE 754 上界/直接 vs 全相联 LRU/RAID5 奇偶校验",
+          "pattern": "涵盖异或恢复与周期地址冲突。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "comp",
+          "label": "CO-大题",
+          "subject": "co",
+          "topic": "五级 MIPS 流水线有/无旁路周期核算",
+          "pattern": "统计 load-use 与 ALU-ALU 冲突指令、气泡数与总周期。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "judge",
+          "label": "OS-判断",
+          "subject": "os",
+          "topic": "关中断互斥/信号量实现管程/管道/多级页表开销/外设文件化/OPT无Belady",
+          "pattern": "辨析全地址空间占满时多级页表反而更占空间。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "fill",
+          "label": "OS-填空",
+          "subject": "os",
+          "topic": "反置页表字段与散列查找流程",
+          "pattern": "梳理反置页表键（进程 ID+虚页号）、冲突链与物理页号映射。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "code",
+          "label": "OS-大题",
+          "subject": "os",
+          "topic": "Dekker 双线程软件互斥算法填空与原理",
+          "pattern": "补全谦让标志 turn 与意愿数组 wants_to_enter 并说明防饥饿机制。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "fill",
+          "label": "CN-填空",
+          "subject": "cn",
+          "topic": "海明码距/OSI首尾封装/802.3 MAC/CIDR广播/TCP释放定时器",
+          "pattern": "考察链路层首尾同时封装与 TIME_WAIT/FIN 等待机制。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "choice",
+          "label": "CN-选择",
+          "subject": "cn",
+          "topic": "时槽 CSMA/成帧方法/网络层设备/DV 协议/电路与虚电路对比",
+          "pattern": "区分 p-坚持时槽机制与虚电路有序性。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "comp",
+          "label": "CN-大题",
+          "subject": "cn",
+          "topic": "集线器 vs 交换机效率与多源拥塞窗口",
+          "pattern": "核算停等链路效率、无拥塞最小窗口/时间及公平竞争下的最大 cwnd。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        }
+      ]
+    },
+    "2023": {
+      "exam_code": "912",
+      "status": "complete_recalled",
+      "note": "基于 912_project 清华大学-912-2023-真题回忆版.pdf（扫描版目视核验）。",
+      "item_count": 14,
+      "items": [
+        {
+          "kind": "judge",
+          "label": "DS-判断",
+          "subject": "ds",
+          "topic": "动态数组倍增减半摊还/插排就地/AVL平衡因子/RBT vs AVL/Splay/Prim vs Kruskal/SkipList/负权Dijkstra",
+          "pattern": "直击摊还分析退化反例（50% 阈值抖动）、跳转表最坏空间与 Dijkstra 负权失效。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 16
+        },
+        {
+          "kind": "fill",
+          "label": "DS-填空",
+          "subject": "ds",
+          "topic": "主定理/逆波兰/哈夫曼期望位长/左式堆最大规模/BM 坏字符/拉链散列 ASL",
+          "pattern": "融合渐进递推与概率期望计算。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 24
+        },
+        {
+          "kind": "calc",
+          "label": "DS-大题1",
+          "subject": "ds",
+          "topic": "Floyd 建大根堆逐次下滤轨迹",
+          "pattern": "按规定表格记录前三轮下滤后的数组变动。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 10
+        },
+        {
+          "kind": "algo",
+          "label": "DS-大题2",
+          "subject": "ds",
+          "topic": "仅凭先序+后序数组 O(n) 求二叉树 LCA",
+          "pattern": "不建真实树指针，直接利用序列区间划分在 O(n) 时空内求最近公共祖先并严格证明。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 20
+        },
+        {
+          "kind": "judge",
+          "label": "CO-判断",
+          "subject": "co",
+          "topic": "补码交换律/浮点结合律/I/O 统一编址/软件管理 Cache/虚存与磁盘速度",
+          "pattern": "突出浮点数加法不满足结合律等经典辨析。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 5
+        },
+        {
+          "kind": "fill",
+          "label": "CO-填空",
+          "subject": "co",
+          "topic": "海明码/三类冲突/MIPS 转发气泡/总线带宽",
+          "pattern": "考察同一周期写后读假设下的五级流水冒险。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 10
+        },
+        {
+          "kind": "choice",
+          "label": "CO-选择",
+          "subject": "co",
+          "topic": "异常返回 PC/流水段周期/闪存 FTL/DMA/UTF-8 与矢量字体",
+          "pattern": "引入闪存擦写粒度与 FTL 磨损/映射概念。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 10
+        },
+        {
+          "kind": "comp",
+          "label": "CO-大题",
+          "subject": "co",
+          "topic": "静态/1 位/2 位饱和计数分支预测准确率",
+          "pattern": "追踪循环分支在三种预测器状态机下的命中率。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 5
+        },
+        {
+          "kind": "judge",
+          "label": "OS-判断",
+          "subject": "os",
+          "topic": "QEMU RISC-V/外设中断/GDB 依赖 OS/信号量同步/无 MMU Linux/多核关中断失效",
+          "pattern": "全面转向 RISC-V 教学平台与多核并发语义。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 10
+        },
+        {
+          "kind": "choice",
+          "label": "OS-选择",
+          "subject": "os",
+          "topic": "内核组成/并发vs并行/ecall 硬件动作/进程切换态/fork 内核栈与 TrapContext",
+          "pattern": "聚焦 RISC-V U 态→S 态陷入与 fork 实现细节。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ]
+        },
+        {
+          "kind": "comp",
+          "label": "OS-大题",
+          "subject": "os",
+          "topic": "虚存功能/mmap与munmap/二级页表地址翻译绘图",
+          "pattern": "要求阐明内存映射机制并绘制 32 位虚→34 位物地址变换图与控制寄存器。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 10
+        },
+        {
+          "kind": "judge",
+          "label": "CN-判断",
+          "subject": "cn",
+          "topic": "DNS 递归/光网络介质/p-坚持时槽/802.11 暴露站 RTS-CTS/中继器",
+          "pattern": "澄清暴露站 vs 隐蔽站及 RTS/CTS 适用场景。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 5
+        },
+        {
+          "kind": "choice",
+          "label": "CN-选择",
+          "subject": "cn",
+          "topic": "STP 防环/VLAN 划分维度/SMTP/DNS 缓存一致性/统计复用",
+          "pattern": "覆盖二层交换与邮件发送协议。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 5
+        },
+        {
+          "kind": "comp",
+          "label": "CN-大题",
+          "subject": "cn",
+          "topic": "HTTP/1.0、1.1 与 2.0 下载多资源响应时间对比",
+          "pattern": "在同一 RTT 与并发约束下量化三代 HTTP 协议时延。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 10
+        }
+      ]
+    },
+    "2024": {
+      "exam_code": "912",
+      "status": "complete_recalled",
+      "note": "基于 912_project 清华大学912--2024.pdf（扫描版目视核验）。",
+      "item_count": 11,
+      "items": [
+        {
+          "kind": "judge",
+          "label": "DS-判断",
+          "subject": "ds",
+          "topic": "稳定性/向量删/冒泡就地/链栈/AVL删除旋转/B树极值/Splay势能/左式堆/胜败树/4k+1探测/拓扑/BM坏字符",
+          "pattern": "精细考察 AVL 删除 Ω(log n) 旋转与 4k+1 vs 4k+3 平方探测差别。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 12
+        },
+        {
+          "kind": "choice",
+          "label": "DS-选择",
+          "subject": "ds",
+          "topic": "逆波兰/PFC编码种数/在线插入排序/SkipList期望高度/线性探测懒惰删除/希尔增量序列",
+          "pattern": "结合前沿希尔增量下界与带墓碑散列期望复杂度。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 18
+        },
+        {
+          "kind": "fill",
+          "label": "DS-填空",
+          "subject": "ds",
+          "topic": "轻节点祖先上限/卡特兰栈混洗/AVL 平衡因子+1 计数/KMP 改进 next/移位双循环复杂度",
+          "pattern": "强调数学计数与非标准循环时间分析。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 20
+        },
+        {
+          "kind": "algo",
+          "label": "DS-大题",
+          "subject": "ds",
+          "topic": "由先序序列与度数序列 O(n) 时间 O(1) 额外空间转后序（栈版）",
+          "pattern": "给出伪代码 pre2post 并完成正确性、时间与空间三大严格证明。",
+          "confidence": "multi_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project",
+            "https://www.ssqbedu.com/"
+          ],
+          "score": 20
+        },
+        {
+          "kind": "judge",
+          "label": "CO-判断",
+          "subject": "co",
+          "topic": "补码交换律/浮点结合律/I/O 编址/软件管理 Cache/虚存速度",
+          "pattern": "延续 2023 高频概念判断题组。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 5
+        },
+        {
+          "kind": "choice",
+          "label": "CO-选择",
+          "subject": "co",
+          "topic": "扩展操作码最短指令位宽/MIPS 流水冒险/异常阶段/补码不等式/磁盘读扇区",
+          "pattern": "覆盖变长扩展编码计算与异常处理阶段辨析。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 10
+        },
+        {
+          "kind": "fill",
+          "label": "CO-填空",
+          "subject": "co",
+          "topic": "IEEE 754 最小非规格化/无法旁路指令对/RAID5 校验/AMAT/分阶段转发流水周期",
+          "pattern": "量化全转发、部分转发与无转发下的主频与总周期。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 5
+        },
+        {
+          "kind": "judge",
+          "label": "OS-判断",
+          "subject": "os",
+          "topic": "进程切换态/PCB与线程/SJF平均等待/银行家/页表项/关中断/FCB/僵尸/微内核驱动",
+          "pattern": "辨析父进程先退出产生孤儿而非僵尸进程、微内核驱动多在用户态。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 12
+        },
+        {
+          "kind": "comp",
+          "label": "OS-大题",
+          "subject": "os",
+          "topic": "小型假想机二级页表手动查内存翻译",
+          "pattern": "给定 256B 物理内存十六进制转储，完成虚→物与物→虚双向反推。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 12
+        },
+        {
+          "kind": "choice",
+          "label": "CN-选择",
+          "subject": "cn",
+          "topic": "ARP 广播/交换机洪泛/802.11 帧间间隔/最长前缀匹配/TCP 累积确认/HTTP-QUIC-SMTP",
+          "pattern": "直接纳入 QUIC 传输层协议辨析。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 12
+        },
+        {
+          "kind": "short",
+          "label": "CN-大题",
+          "subject": "cn",
+          "topic": "OSPF/BGP 可扩展性优化与 TCP Cubic/BBR 改进",
+          "pattern": "紧跟现代互联网前沿拥塞控制与域内外路由工程实践。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 8
+        }
+      ]
+    },
+    "2025": {
+      "exam_code": "826",
+      "status": "complete_recalled",
+      "note": "官方代码由 912 变为 826 的首份回忆真题（基于 912_project 清华大学826--2025.pdf 扫描版目视核验）。",
+      "item_count": 11,
+      "items": [
+        {
+          "kind": "judge",
+          "label": "DS-判断",
+          "subject": "ds",
+          "topic": "CBA中位数/多LCS/Fib递归/逆序对/置换循环节/Splay局部性/KMP未改进/行列排序不变量",
+          "pattern": "延续理论深度，融入置换循环节与矩阵双维排序保持性。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 8
+        },
+        {
+          "kind": "choice",
+          "label": "DS-选择",
+          "subject": "ds",
+          "topic": "逆波兰/合法栈混洗/真BST卡特兰数/AVL 全非零平衡因子节点数",
+          "pattern": "考察满平衡与极端不平衡 AVL 斐波那契规模。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 12
+        },
+        {
+          "kind": "fill",
+          "label": "DS-填空",
+          "subject": "ds",
+          "topic": "线性探测成功ASL/遍历还原层序/Floyd建堆/红黑树最多红节点/Splay势能/MST种数/BM坏字符/快排概率/主定理",
+          "pattern": "题量大且计算精细，包含经典期望指示变量（快排两元素比较概率）。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 36
+        },
+        {
+          "kind": "algo",
+          "label": "DS-大题",
+          "subject": "ds",
+          "topic": "强同构建大根堆与弱同构左式堆重构",
+          "pattern": "要求 O(n log n) heapify 与 O(n) leftify 两种转换并给出复杂度证明。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 14
+        },
+        {
+          "kind": "judge",
+          "label": "CO-判断",
+          "subject": "co",
+          "topic": "IEEE 754 阶码移码/编译静态调度/异常中断处理差异/菊花链公平性/RAID5 vs RAID4",
+          "pattern": "辨析异常与中断返回行为及仲裁公平性。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 5
+        },
+        {
+          "kind": "fill",
+          "label": "CO-填空",
+          "subject": "co",
+          "topic": "原/补/IEEE754 换算/海明码不等式/RISC-V 五级流水周期与寻址方式",
+          "pattern": "明确以 RISC-V 取代早期 MIPS 样例考察转发与寻址。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 10
+        },
+        {
+          "kind": "comp",
+          "label": "CO-大题",
+          "subject": "co",
+          "topic": "8 路组相联 Cache 与二维数组按列访问缺失率",
+          "pattern": "画出结构与地址切分，核算跨数组按列访问的总缺失次数与缺失率。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 15
+        },
+        {
+          "kind": "judge",
+          "label": "OS-判断",
+          "subject": "os",
+          "topic": "用户态访问/微内核/虚存大小限制/分页内外碎片/用户态特权/页表保护/CR3切换/硬件保存PC/银行家预防死锁/inode",
+          "pattern": "纠正「银行家用于预防（实为避免）」「inode 含文件名」等常见混淆。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 10
+        },
+        {
+          "kind": "code",
+          "label": "OS-大题",
+          "subject": "os",
+          "topic": "生产者-消费者条件清空缓冲区 PV 填空",
+          "pattern": "含正整数定向消费与缓冲满批量清空两支逻辑，要求填写信号量初值与 P/V 或判断不可行原因。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 20
+        },
+        {
+          "kind": "judge",
+          "label": "CN-判断",
+          "subject": "cn",
+          "topic": "IETF RFC/体系结构模型/协议三要素/面向连接可靠/香农适用介质/基带/GBN累积确认/CSMA-CD最短帧/TCP面向字节/DNS",
+          "pattern": "覆盖计网基础概念辨析 10 条。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 10
+        },
+        {
+          "kind": "comp",
+          "label": "CN-大题",
+          "subject": "cn",
+          "topic": "令牌桶流量整形发送速率折线与长期平均速率",
+          "pattern": "给定突发生包与令牌桶上限，计算 25ms 内各折点及稳态吞吐率。",
+          "confidence": "single_source",
+          "sources": [
+            "https://github.com/stellarkey/912_project"
+          ],
+          "score": 10
+        }
+      ]
+    },
+    "2026": {
+      "exam_code": "826",
+      "status": "missing",
+      "note": "未获取到可免费核验且结构完整的 2026 年（2025 年 12 月开考）826 回忆原件，严格遵守不编造原则，暂留空待补。",
+      "item_count": 0,
+      "items": []
+    }
+  }
+}
